@@ -1,0 +1,22 @@
+﻿NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [[{"type":"Double","basicValue":5}]] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [{"type":"Double","basicValue":5}] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  {"type":"Double","basicValue":5} -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [[{"type":"Double","basicType":"Double","basicValue":5}]] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [[5]] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [5] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  5 -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  "abc" -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [["abc"]] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [[{"type":"String","basicValue":"xyz"}]] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  {"type":"String","basicValue":"xyz"} -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [[{"type":"Entity","text":"T","properties":{"a":{"type":"Double","basicValue":1}}}]] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  {"type":"Entity","text":"T","properties":{"a":{"type":"Double","basicValue":1}}} -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  {"a":1,"b":"x"} -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [[{"a":1}]] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [] -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  {} -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  null -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  true -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。   -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  not json -> text=[] rich=False
+NG  1004 アプリケーション定義またはオブジェクト定義のエラーです。  [[{"type":"Double","basicValue":1},{"type":"Double","basicValue":2}],[{"type":"Double","basicValue":3},{"type":"Double","basicValue":4}]] -> text=[] rich=False

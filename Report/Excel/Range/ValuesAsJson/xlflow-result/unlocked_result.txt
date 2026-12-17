@@ -1,0 +1,99 @@
+﻿Build 16.0.20813
+
+== READ
+number A1 : [[{"type":"Double","basicType":"Double","basicValue":123}]]
+number format A2 : [[{"type":"Double","basicType":"Double","basicValue":1234.5}]]
+date A3 : [[{"type":"Double","basicType":"Double","basicValue":46373}]]
+escape A4 : [[{"type":"String","basicType":"String","basicValue":"q\"b\\\n売"}]]
+boolean A5 : [[{"type":"Boolean","basicType":"Boolean","basicValue":true}]]
+empty A6 : [[{"type":"Empty","basicType":"Empty","basicValue":""}]]
+div0 A7 : [[{"type":"Error","basicType":"Error","basicValue":"#DIV\/0!","errorType":"Div0"}]]
+n/a A8 : [[{"type":"Error","basicType":"Error","basicValue":"#N\/A","errorType":"NotAvailable"}]]
+lambda A9 : [[{"type":"Error","basicType":"Error","basicValue":"#CALC!","errorType":"Calc","errorSubType":"FunctionInCell"}]]
+entity A10 : [[{"type":"Entity","basicType":"Error","basicValue":"#VALUE!","text":"T","properties":{"a":{"type":"Double","basicType":"Double","basicValue":1},"b":{"type":"Entity","basicType":"Error","basicValue":"#VALUE!","text":"child","properties":{"x":{"type":"String","basicType":"String","basicValue":"y"}}}}}]]
+entity with array A11 : [[{"type":"Entity","basicType":"Error","basicValue":"#VALUE!","text":"T","properties":{"list":{"type":"Array","basicType":"Error","basicValue":"#VALUE!","elements":[[{"type":"Double","basicType":"Double","basicValue":1},{"type":"Double","basicType":"Double","basicValue":2}],[{"type":"Double","basicType":"Double","basicValue":3},{"type":"Double","basicType":"Double","basicValue":4}]]}}}]]
+formula A12 : [[{"type":"Double","basicType":"Double","basicValue":2}]]
+checkbox A13 : [[{"type":"Boolean","basicType":"Boolean","basicValue":true}]]
+text number A14 : [[{"type":"String","basicType":"String","basicValue":"00123"}]]
+spill anchor C1 : [[{"type":"Double","basicType":"Double","basicValue":1}]]
+2x2 C1:D2 : [[{"type":"Double","basicType":"Double","basicValue":1},{"type":"Double","basicType":"Double","basicValue":2}],[{"type":"Double","basicType":"Double","basicValue":3},{"type":"Double","basicType":"Double","basicValue":4}]]
+multi area A1,C1 : [[{"type":"Double","basicType":"Double","basicValue":123}]]
+
+== WRITE to 1 cell
+OK  [[{"type":"Double","basicType":"Double","basicValue":5}]]
+    -> text=[5] value=Double formula=False read=[[{"type":"Double","basicType":"Double","basicValue":5}]]
+OK  [[{"type":"Double","basicValue":5}]]
+    -> text=[5] value=Double formula=False read=[[{"type":"Double","basicType":"Double","basicValue":5}]]
+NG -1491992557 'ValuesAsJson' メソッドは失敗しました: 'Range' オブジェクト  [[{"basicValue":5}]]
+NG 5 プロシージャの呼び出し、または引数が不正です。  [{"type":"Double","basicValue":5}]
+OK  {"type":"Double","basicValue":5}
+    -> text=[5] value=Double formula=False read=[[{"type":"Double","basicType":"Double","basicValue":5}]]
+OK  [[5]]
+    -> text=[5] value=Double formula=False read=[[{"type":"Double","basicType":"Double","basicValue":5}]]
+OK  5
+    -> text=[5] value=Double formula=False read=[[{"type":"Double","basicType":"Double","basicValue":5}]]
+OK  [["abc"]]
+    -> text=[abc] value=String formula=False read=[[{"type":"String","basicType":"String","basicValue":"abc"}]]
+NG -1491992553 'ValuesAsJson' メソッドは失敗しました: 'Range' オブジェクト  [[{"type":"double","basicValue":5}]]
+OK  [[{"type":"Double","basicValue":5,"numberFormat":"0.00"}]]
+    -> text=[5.00] value=Double formula=False read=[[{"type":"Double","basicType":"Double","basicValue":5,"numberFormat":"0.00"}]]
+OK  [[{"type":"FormattedNumber","basicValue":5,"numberFormat":"0.00"}]]
+    -> text=[5.00] value=Double formula=False read=[[{"type":"Double","basicType":"Double","basicValue":5,"numberFormat":"0.00"}]]
+OK  [[{"type":"String","basicValue":"xyz"}]]
+    -> text=[xyz] value=String formula=False read=[[{"type":"String","basicType":"String","basicValue":"xyz"}]]
+OK  [[{"type":"String","basicValue":"=1+1"}]]
+    -> text=[=1+1] value=String formula=False read=[[{"type":"String","basicType":"String","basicValue":"=1+1"}]]
+OK  [[{"type":"String","basicValue":"00123"}]]
+    -> text=[00123] value=String formula=False read=[[{"type":"String","basicType":"String","basicValue":"00123"}]]
+OK  [[{"type":"Boolean","basicValue":true}]]
+    -> text=[TRUE] value=Boolean formula=False read=[[{"type":"Boolean","basicType":"Boolean","basicValue":true}]]
+OK  [[{"type":"Empty"}]]
+    -> text=[] value=Empty formula=False read=[[{"type":"Empty","basicType":"Empty","basicValue":""}]]
+OK  [[{"type":"Error","errorType":"NotAvailable"}]]
+    -> text=[#N/A] value=Error formula=False read=[[{"type":"Error","basicType":"Error","basicValue":"#N\/A","errorType":"NotAvailable"}]]
+OK  [[{"type":"Entity","text":"T","properties":{"a":{"type":"Double","basicValue":1}}}]]
+    -> text=[T] value=Error formula=False read=[[{"type":"Entity","basicType":"Error","basicValue":"#VALUE!","text":"T","properties":{"a":{"type":"Double","basicType":"Double","basicValue":1}}}]]
+OK  [[{"type":"Entity","text":"T","properties":{"a":1,"b":"x"}}]]
+    -> text=[T] value=Error formula=False read=[[{"type":"Entity","basicType":"Error","basicValue":"#VALUE!","text":"T","properties":{"a":{"type":"Double","basicType":"Double","basicValue":1},"b":{"type":"String","basicType":"String","basicValue":"x"}}}]]
+OK  [[{"type":"Entity","text":"T","properties":{"in":{"type":"Entity","text":"C","properties":{"x":{"type":"String","basicValue":"y"}}}}}]]
+    -> text=[T] value=Error formula=False read=[[{"type":"Entity","basicType":"Error","basicValue":"#VALUE!","text":"T","properties":{"in":{"type":"Entity","basicType":"Error","basicValue":"#VALUE!","text":"C","properties":{"x":{"type":"String","basicType":"String","basicValue":"y"}}}}}]]
+OK  [[{"type":"Entity","text":"T","properties":{"l":{"type":"Array","elements":[[{"type":"Double","basicValue":1},{"type":"Double","basicValue":2}]]}}}]]
+    -> text=[T] value=Error formula=False read=[[{"type":"Entity","basicType":"Error","basicValue":"#VALUE!","text":"T","properties":{"l":{"type":"Array","basicType":"Error","basicValue":"#VALUE!","elements":[[{"type":"Double","basicType":"Double","basicValue":1},{"type":"Double","basicType":"Double","basicValue":2}]]}}}]]
+OK  [[{"type":"String","basicValue":"s","properties":{"a":{"type":"Double","basicValue":1}}}]]
+    -> text=[s] value=String formula=False read=[[{"type":"String","basicType":"String","basicValue":"s","properties":{"a":{"type":"Double","basicType":"Double","basicValue":1}}}]]
+NG -1491992553 'ValuesAsJson' メソッドは失敗しました: 'Range' オブジェクト  [[{"type":"NoSuchType","basicValue":1}]]
+NG -1491992556 'ValuesAsJson' メソッドは失敗しました: 'Range' オブジェクト  {"a":1,"b":"x"}
+NG -1491992567 'ValuesAsJson' メソッドは失敗しました: 'Range' オブジェクト  []
+OK  null
+    -> text=[] value=Empty formula=False read=[[{"type":"Empty","basicType":"Empty","basicValue":""}]]
+NG 5 プロシージャの呼び出し、または引数が不正です。  
+NG 5 プロシージャの呼び出し、または引数が不正です。  not json
+
+== WRITE shapes
+OK  [[{"type":"Double","basicValue":1},{"type":"Double","basicValue":2}],[{"type":"Double","basicValue":3},{"type":"Double","basicValue":4}]]
+    -> text=[1] value=Double formula=False read=[[{"type":"Double","basicType":"Double","basicValue":1},{"type":"Double","basicType":"Double","basicValue":2}],[{"type":"Double","basicType":"Double","basicValue":3},{"type":"Double","basicType":"Double","basicValue":4}]]
+NG -1491992567 'ValuesAsJson' メソッドは失敗しました: 'Range' オブジェクト  [[{"type":"Double","basicValue":9}]]
+NG -1491992567 'ValuesAsJson' メソッドは失敗しました: 'Range' オブジェクト  [[{"type":"Double","basicValue":1},{"type":"Double","basicValue":2}]]
+
+== ROUND TRIP A -> F
+A1 err=0  same=True text=[123]->[123] format=G/標準 hasFormula=False
+A2 err=0  same=True text=[1,234.50]->[1234.5] format=G/標準 hasFormula=False
+A3 err=0  same=True text=[#######]->[46373] format=G/標準 hasFormula=False
+A4 err=0  same=True text=[q"b\
+売]->[q"b\
+売] format=G/標準 hasFormula=False
+A5 err=0  same=True text=[TRUE]->[TRUE] format=G/標準 hasFormula=False
+A6 err=0  same=True text=[]->[] format=G/標準 hasFormula=False
+A7 err=0  same=True text=[#DIV/0!]->[#DIV/0!] format=G/標準 hasFormula=False
+A8 err=0  same=True text=[#N/A]->[#N/A] format=G/標準 hasFormula=False
+A9 err=0  same=True text=[#CALC!]->[#CALC!] format=G/標準 hasFormula=False
+A10 err=0  same=True text=[T]->[T] format=G/標準 hasFormula=False
+A11 err=0  same=True text=[T]->[T] format=G/標準 hasFormula=False
+A12 err=0  same=True text=[2]->[2] format=G/標準 hasFormula=False
+A13 err=0  same=True text=[]->[TRUE] format=G/標準 hasFormula=False
+A14 err=0  same=True text=[00123]->[00123] format=G/標準 hasFormula=False
+FIELDVALUE(F10,a)=1 nested=y
+
+== SPEED 10000 x 10
+read 0.063 s len=5787490 head=[[{"type":"Double","basicType":"Double","basicValue":1},{"type":"Double","basicT
+write 0.367 s err=0 last=100000

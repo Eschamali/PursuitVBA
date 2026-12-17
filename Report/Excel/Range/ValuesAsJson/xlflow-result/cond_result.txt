@@ -1,0 +1,8 @@
+﻿late bound get: 1004 アプリケーション定義またはオブジェクト定義のエラーです。 src=VBAProject
+CallByName get: 1004 アプリケーション定義またはオブジェクト定義のエラーです。
+unknown member control: 438 オブジェクトは、このプロパティまたはメソッドをサポートしていません。
+Value(11) XML control: 0 len=890
+SaveAs: 0
+after SaveAs get: 1004 アプリケーション定義またはオブジェクト定義のエラーです。
+visible+selected get: 1004 アプリケーション定義またはオブジェクト定義のエラーです。
+after full calc get: 1004 アプリケーション定義またはオブジェクト定義のエラーです。

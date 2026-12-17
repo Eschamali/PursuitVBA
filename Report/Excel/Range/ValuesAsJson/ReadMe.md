@@ -182,8 +182,8 @@ Office.jsを実際に動かして比べたわけではありません。
 
 | ファイル | 内容 |
 |---|---|
-| [Probe5.bas](../../../src/modules/Probe5.bas) | 有効にした後の読み書き、往復、速度のテスト |
-| [unlocked_result.txt](../../../unlocked_result.txt) | その結果 |
-| [read_result.txt](../../../read_result.txt)、[write_result.txt](../../../write_result.txt)、[cond_result.txt](../../../cond_result.txt) | 有効にする前の結果（`ValuesAsJson`の呼び出しはすべて1004） |
+| [Probe5.bas](../../../../src/modules/Probe5.bas) | 有効にした後の読み書き、往復、速度のテスト |
+| [unlocked_result.txt](xlflow-result/unlocked_result.txt) | その結果 |
+| [read_result.txt](xlflow-result/read_result.txt)、[write_result.txt](xlflow-result/write_result.txt)、[cond_result.txt](xlflow-result/cond_result.txt) | 有効にする前の結果（`ValuesAsJson`の呼び出しはすべて1004） |
 
 「すぐ試せる例」のエンティティ、保存後の確認、「書き込み先の状態」は、上のテストとは別に、PowerShellからExcelを操作して確認しました。

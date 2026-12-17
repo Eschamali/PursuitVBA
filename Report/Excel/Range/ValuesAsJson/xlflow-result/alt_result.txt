@@ -1,0 +1,16 @@
+﻿2000 gets number Z1: 0.023 s
+2000 gets order  A4: 0.012 s
+2000 gets big    D4: 0.016 s
+2000 gets 917 cells: 0.012 s
+Text A4=ORD-00001 D4=2026年 売上データ J5=settings.sample.json
+Value2 A4=Error:エラー 2015 / Formula J5=settings.sample.json
+Evaluate FIELDVALUE(A4,uriage)=Error:エラー 2029
+Evaluate FIELDVALUE(A4)=Double:332400
+Evaluate FIELDVALUE(J5,permissions)=array Variant()
+Evaluate nested=String:disable
+Evaluate INDEX(deny,1)=array Variant()
+Evaluate ROWS(deny)=Double:9
+ENTITY via Formula2: err=0 text=T rich=True
+PasteValues: err=0 text=T rich=True hasFormula=False
+Value=Value: err=0 text=#VALUE! rich=False
+read back frozen entity Z4.b.x=String:y
