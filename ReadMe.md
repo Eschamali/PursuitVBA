@@ -9,7 +9,7 @@ Excelの型ライブラリを**VBAだけで**書き出し、新しく増えた�
 
 ## わかったこと
 
-1. `Range.ValuesAsJson`は定義だけがあり、**この環境では読み書きともに動かない**。
+1. `Range.ValuesAsJson`は**既定では無効**で、読み書きともにエラー1004になる。内部フラグをレジストリで有効にすると**動く**（[レポート](Report/Excel/Range/ValuesAsJson/ReadMe.md)）。
 2. 型ライブラリは、外部DLLも管理者権限も使わず、**VBAだけで全件読める**。
 3. 新しいメンバーは、おおむね一覧の**末尾**に、**大きい内部番号（DISPID）**で追加されている。
 4. 古いメソッドが改修されると、旧版は`_`付きの非表示メンバーとして残り、**新しい番号で作り直される**。
@@ -18,7 +18,11 @@ Excelの型ライブラリを**VBAだけで**書き出し、新しく増えた�
 
 オブジェクトブラウザーで見つけた`String`型のプロパティです。名前はOffice.jsの[`valuesAsJson`](https://learn.microsoft.com/en-us/office/dev/add-ins/excel/excel-data-types-concepts)と同じですが、VBA版の公式資料は見つかりませんでした。
 
-### 試した結果
+最初は何をしてもエラー1004でしたが、その後、内部フラグで無効にされているだけだと分かりました。有効にすると、Office.jsとほぼ同じ形のJSONを読み書きできます（16.0.20813で確認）。
+
+**有効にする手順、JSONの形、注意点は[ValuesAsJsonのレポート](Report/Excel/Range/ValuesAsJson/ReadMe.md)にまとめています。** ここには、既定の状態で調べたことを残します。
+
+### 既定の状態で試した結果
 
 | 試したこと | 結果 |
 |---|---|
@@ -27,13 +31,15 @@ Excelの型ライブラリを**VBAだけで**書き出し、新しく増えた�
 | 書き込み：Office.jsと同じ形や素のJSONなど22通り | すべてエラー1004 |
 | 遅延バインディング、保存後、画面表示中、全再計算後の読み取り | すべてエラー1004 |
 
-### 未実装か無効化中と考える理由（推測）
+### 未実装か無効化中と考えた理由
+
+当時の推測です。正解は「無効化中」でした。
 
 - ただの数値が入ったセルでも失敗する。
 - 1セルでも917セルでも、2000回の呼び出しが約0.01〜0.02秒で終わる。中身を見る前に断られているように見える。
 - 存在しない名前ならエラー438になる。1004なので、メンバー自体は存在する。
 
-### 今できる代わりの方法
+### 有効にしなくても使える代わりの方法
 
 ```vba
 ' 読む（入れ子もできる）
@@ -49,9 +55,9 @@ Range("Z4").PasteSpecial xlPasteValues
 
 `Range("Z5").Value = Range("Z3").Value`では`#VALUE!`になり、エンティティが壊れます。
 
-### 動くようになったかの確認
+### 正式に使えるようになったかの確認
 
-Excelの更新後に、次を実行します。エラーにならなければ使えるようになった合図です。
+Excelの更新後に、**レジストリの設定を外した状態**で次を実行します。エラーにならなければ、既定で使えるようになった合図です。
 
 ```vba
 Range("A1").Value = 123
@@ -144,7 +150,7 @@ git diff --no-index .\typedump.20808.tsv .\typedump.tsv
 - 例外がある。`Range.Formula2`は`1580`だが、並び位置は3299番と3300番の間。
 - `WorksheetFunction`は16000〜17000番台で、別の番号帯になっている。
 - `_Dummy`で始まるメンバーには65536番以降のものがある。新入りではない。
-- 型ライブラリに載っていても、**動くとは限らない**。
+- 型ライブラリに載っていても、**動くとは限らない**。`ValuesAsJson`のように、内部フラグで無効にされていることもある。
 
 ### DISPIDとVtableの違い
 
@@ -176,7 +182,7 @@ DISPIDが3270〜3424の範囲から抜粋しました。最後尾は`ValuesAsJso
 | 3419 | `Range.TogglePythonMarshalMode` | 未確認 |
 | 3421 | `PivotTable.AutoRefresh` | 未確認 |
 | 3423 | `Workbook.PythonRuntime` | 新規ブックではエラー445 |
-| 3424 | `Range.ValuesAsJson` | エラー1004 |
+| 3424 | `Range.ValuesAsJson` | 既定ではエラー1004。有効にすると読み書きできる（[レポート](Report/Excel/Range/ValuesAsJson/ReadMe.md)） |
 
 ほかに、共同編集用らしい`Workbook_BeforeRemoteChange`（3342）と`Workbook_AfterRemoteChange`（3343）もあります（動作は未確認）。
 
@@ -224,7 +230,9 @@ Excelのメンバーの増減をバージョンごとに公開している資料
 |---|---|
 | [TypeDump.bas](src/modules/TypeDump.bas) | 型ライブラリの書き出し |
 | [typedump.tsv](Result/FromRaw/Insider/typedump.tsv)、[typedump.vba.tsv](Result/FromRaw/Insider/typedump.vba.tsv) | 最新の書き出し結果（ExcelとVBA本体）。過去の版はgitの履歴にある |
-| [Main.bas](xlflow/src/modules/Main.bas)、[Probe2.bas](xlflow/src/modules/Probe2.bas) | `ValuesAsJson`の読み書きテスト |
-| [Probe3.bas](xlflow/src/modules/Probe3.bas) | 処理時間の計測と代替手段のテスト |
-| [Probe4.bas](xlflow/src/modules/Probe4.bas) | 新しめのメンバーの動作確認 |
-| [read_result.txt](xlflow/read_result.txt)、[write_result.txt](xlflow/write_result.txt)、[cond_result.txt](xlflow/cond_result.txt)、[alt_result.txt](xlflow/alt_result.txt)、[newcomer_result.txt](xlflow/newcomer_result.txt) | 各テストの結果 |
+| [ValuesAsJson/ReadMe.md](Report/Excel/Range/ValuesAsJson/ReadMe.md) | `ValuesAsJson`のレポート |
+| [Main.bas](src/modules/Main.bas)、[Probe2.bas](src/modules/Probe2.bas) | `ValuesAsJson`の読み書きテスト（有効にする前） |
+| [Probe3.bas](src/modules/Probe3.bas) | 処理時間の計測と代替手段のテスト |
+| [Probe4.bas](src/modules/Probe4.bas) | 新しめのメンバーの動作確認 |
+| [Probe5.bas](src/modules/Probe5.bas) | `ValuesAsJson`の読み書き、往復、速度のテスト（有効にした後） |
+| [read_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/read_result.txt)、[write_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/write_result.txt)、[cond_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/cond_result.txt)、[alt_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/alt_result.txt)、[newcomer_result.txt](newcomer_result.txt)、[unlocked_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/unlocked_result.txt) | 各テストの結果 |
