@@ -1,0 +1,45 @@
+﻿Build 16.0.20813
+
+== CELLS: address | BiDiCDPJConv type, text | WebJsonConverter type | Stringify = source
+A2 | String,  | True String | True
+A3 | WebImage,  | True WebImage | True
+A8 | LinkedEntity, Tokyo | True LinkedEntity | True
+E2 | LocalImage,  | True LocalImage | True
+E9 | WebImage,  | True WebImage | True
+A11 | Entity, settings.sample.json | True Entity | True
+J8 | Entity, Adeel Solangi | True Entity | True
+E2 cachedUid={F193B245-22A0-FBD3-2842-F0B52DDE600D}
+E9 address=https://app-pay.jp/img/1000000025/kemono-friends-3/icon_zwaMwwMoW6p.png
+
+== LINKED ENTITY
+Population: 14264798 / 14264798
+Area: 2194.05 square km
+key [Country/region] BiDiCDPJConv=False WebJsonConverter=True
+key [Country\/region] BiDiCDPJConv=True WebJsonConverter=False
+Country/region: Japan
+after Replace: BiDiCDPJConv=True Japan
+
+== REFERENCE
+matcher=Read|Grep|Glob|Edit|Write|MultiEdit|NotebookEdit|Bash|PowerShell
+hooks: Reference #0
+resolved: Array timeout=15
+
+== PARSE TIME by rows: BiDiCDPJConv | WebJsonConverter
+100 | 0.000 s | 0.336 s
+1000 | 0.031 s | 3.359 s
+2000 | 0.063 s | 6.859 s
+4000 | 0.117 s | 13.560 s (corrected: measured across midnight)
+8000 | 0.230 s | 27.087 s
+
+== TABLE 15840 rows (name, language, version)
+ValuesAsJson            0.191 s len=13004581
+BiDiCDPJConv parse      0.447 s
+BiDiCDPJConv extract    0.508 s rows=15840
+WebJsonConverter parse  53.650 s valid=True
+WebJsonConverter extract 30.408 s rows=15840
+Cell.Text loop          0.473 s
+rows where both parsers and the cell text agree: 15840 / 15840
+first: Adeel Solangi, Sindhi, 6.1  last: Bhupesh Menon, Hindi, 2.69
+
+== LOCAL IMAGE to another workbook
+err=1004 アプリケーション定義またはオブジェクト定義のエラーです。 -> [[{"type":"Empty","basicType":"Empty","basicValue":""}]]

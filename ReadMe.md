@@ -235,4 +235,6 @@ Excelのメンバーの増減をバージョンごとに公開している資料
 | [Probe3.bas](src/modules/Probe3.bas) | 処理時間の計測と代替手段のテスト |
 | [Probe4.bas](src/modules/Probe4.bas) | 新しめのメンバーの動作確認 |
 | [Probe5.bas](src/modules/Probe5.bas) | `ValuesAsJson`の読み書き、往復、速度のテスト（有効にした後） |
-| [read_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/read_result.txt)、[write_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/write_result.txt)、[cond_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/cond_result.txt)、[alt_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/alt_result.txt)、[newcomer_result.txt](newcomer_result.txt)、[unlocked_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/unlocked_result.txt) | 各テストの結果 |
+| [Probe6.bas](src/modules/Probe6.bas) | JSONパーサーで`ValuesAsJson`を読むテスト |
+| [BiDiCDPJConv.cls](src/classes/BiDiCDPJConv.cls)、[WebJsonConverter.bas](src/modules/WebJsonConverter.bas) | JSONパーサー（有志のライブラリ） |
+| [read_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/read_result.txt)、[write_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/write_result.txt)、[cond_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/cond_result.txt)、[alt_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/alt_result.txt)、[newcomer_result.txt](newcomer_result.txt)、[unlocked_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/unlocked_result.txt)、[parser_result.txt](Report/Excel/Range/ValuesAsJson/xlflow-result/parser_result.txt) | 各テストの結果 |

@@ -1,0 +1,14 @@
+﻿Application.FormatStaleValues : OK Boolean = True
+Application.MaxSupportedCompatibilityVersion : OK Long = 3
+Application.ShowConvertToDataType : OK Boolean = True
+Application.SensitivityLabelPolicy : OK SensitivityLabelPolicy = 1.0.50.0
+Workbook.CompatibilityVersion : OK Long = 2
+Workbook.PythonRuntime : NG 445 オブジェクトはこの動作をサポートしていません。
+Workbook.ExternalCodeServiceTimeout : OK Long = 30
+Workbook.AutoSaveOn : OK Boolean = False
+Worksheet.NamedSheetViews : OK NamedSheetViewCollection
+SetCheckbox err=0 
+CellControl.Type=2 value=True
+ClearContents err=0 type=2 value=[]
+ResetContents err=0 type=2 value=[False]
+RemoveControls err=0 type=0 value=[True]

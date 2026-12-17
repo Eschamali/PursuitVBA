@@ -1,6 +1,6 @@
 # Range.ValuesAsJson
 
-セルの値を、Office.jsの[`valuesAsJson`](https://learn.microsoft.com/en-us/office/dev/add-ins/excel/excel-data-types-concepts)とほぼ同じ形のJSON文字列で読み書きするプロパティです。`Value`では扱えないエンティティの中身まで、そのまま出し入れできます。
+セルの値を、Office.jsの[`valuesAsJson`](https://learn.microsoft.com/en-us/office/dev/add-ins/excel/excel-data-types-concepts)と同じ形のJSON文字列で読み書きするプロパティです。`Value`では扱えないエンティティの中身まで、そのまま出し入れできます。
 
 | 項目 | 内容 |
 |---|---|
@@ -78,16 +78,24 @@ Range("B2").Formula2 = "=A2.価格*2"   ' → 200
 | `=LAMBDA(x,x+1)`だけのセル | `Error` | `Error` | `"#CALC!"` | `errorType`：`Calc`、`errorSubType`：`FunctionInCell` |
 | エンティティ | `Entity` | `Error` | `"#VALUE!"` | `text`、`properties`、`layouts` |
 | エンティティ内の配列 | `Array` | `Error` | `"#VALUE!"` | `elements`（二次元配列） |
+| 地理などのリンクされたデータ型 | `LinkedEntity` | `Error` | `"#VALUE!"` | `text`、`id`、`properties`、`layouts`、`provider` |
+| `IMAGE`関数、Web由来のセル内画像 | `WebImage` | `Error` | `"#VALUE!"` | `address`（画像のURL）、`altText` |
+| PC内の画像を埋め込んだセル | `LocalImage` | `Error` | `"#VALUE!"` | `image`の中の`cachedUid`（画像の参照番号）。画像データそのものは入らない |
+| 同じ値の使い回し（エンティティ内） | `Reference` | `Error` | `"#VALUE!"` | `reference`（`referencedValues`の何番目か） |
+| 値を取得できない項目（リンクされたデータ型内） | `NotAvailable` | `Error` | `"#VALUE!"` | |
 
 - `/`は`\/`として出力されます（例：`"#DIV\/0!"`）。JSONとしては正しい書き方なので、パーサーを通せば`/`に戻ります。
 - 日本語はそのまま出力されます。
 - エンティティの中のエンティティも、最後まで展開されます。
+- 同じ値を何度も使うエンティティでは、本体が`referencedValues`にまとめられ、使う場所には`Reference`が入ることがあります。中身をたどるときは、`reference`の番号で引き直す必要があります。
+- 出典（`attribution`）や単位（`sublabel`）などの補足は、`propertyMetadata`に入ります。
 
 ## 読み取りで注意すること
 
 | 場面 | 動作 |
 |---|---|
-| 数式のセル | 計算結果だけが返る。数式は含まれない |
+| 数式のセル | 計算結果だけが返る。数式は含まれない。`IMAGE`関数も`WebImage`になる |
+| 読み込み中のWeb画像 | `Error`（`errorType`：`Placeholder`）になり、本来の値は`target`に入る |
 | 表示形式を付けたセル | 表示形式は含まれない。日付もただの数値になる |
 | チェックボックスのセル | `Boolean`になる。チェックボックスかどうかは分からない |
 | 離れた複数範囲（`Range("A1,C1")`） | 最初の範囲だけが返る |
@@ -140,26 +148,102 @@ Range("B2").Formula2 = "=A2.価格*2"   ' → 200
 
 読み取ったJSONを別のセルに書き、もう一度読んで比べました。数値、日付、文字列（改行や引用符を含む）、真偽値、空セル、エラー3種、入れ子のエンティティ、配列入りのエンティティなど、**14種類すべてでJSONが一致**しました。
 
+[Test.xlsx](Test.xlsx)の次のセルも、コピーしたブックで試して**すべて一致**しました。
+
+| セル | 内容 |
+|---|---|
+| A3 | `IMAGE`関数の画像 |
+| A8 | 地理データ型（Tokyo）。書き戻しても、リンクされたデータ型のまま |
+| E2 | PC内の画像を埋め込んだセル。**同じブックの中だけ**で、別のブックに書くとエラー1004になる |
+| E9 | Web由来のセル内画像 |
+| A11 | Officeアドインで入れたエンティティ（`referencedValues`付き） |
+| J7:J15847 | Power Queryのデータ型（見出しを含む15,841行） |
+
 JSONに含まれない数式、セルの表示形式、チェックボックスは引き継がれません。
 
 ## 速度
 
-10,000行×10列（10万セル、すべて数値）を1回ずつ測りました。
+1回ずつ測りました。
 
-| 操作 | 時間 |
-|---|---|
-| 読み取り（約579万文字） | 0.063秒 |
-| 書き込み | 0.367秒 |
+| 対象 | 文字数 | 読み取り | 書き込み |
+|---|---|---|---|
+| 10,000行×10列の数値（10万セル） | 約579万 | 0.063秒 | 0.367秒 |
+| Power Queryのデータ型15,841行 | 約1,300万 | 0.318秒 | 0.414秒 |
 
-## Office.jsとの違い
+## Office.jsとの比較
 
-[Office.jsの型定義](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/office-js/index.d.ts)（2026年12月17日時点）と、名前を見比べました。
+同じブック（[Test.xlsx](Test.xlsx)）を両方で読み、JSONを比べました。**違いは`/`の書き方だけ**で、それ以外は項目の並び順も含めて1文字単位で一致しました。
 
-- 試した範囲の`type`、`basicType`、`errorType`の名前は、すべて型定義にありました。
-- `LAMBDA`だけのセルの`errorSubType`は、VBA版では`FunctionInCell`でした。型定義にあるのは`LambdaInCell`です。
-- VBA版は`String`を返すので、中身を取り出すには別にJSONパーサーが必要です。
+| セル | 内容 | VBA版の文字数 | 結果 |
+|---|---|---|---|
+| A2 | 文字列 | 65 | 完全一致 |
+| A3 | `IMAGE`関数 | 158 | `\/`を`/`に直すと完全一致 |
+| A8 | 地理データ型 | 5,570 | 同上 |
+| E2 | PC内の画像を埋め込んだセル | 131 | 完全一致 |
+| E9 | Web由来のセル内画像 | 156 | `\/`を`/`に直すと完全一致 |
+| A11 | アドイン製のエンティティ | 2,719 | 同上 |
+| J7:J15847 | Power Queryのデータ型 | 13,004,642 | 完全一致 |
 
-Office.jsを実際に動かして比べたわけではありません。
+Office.js側は、同じバージョンのExcelで`Test.xlsx`を開き、次の値を使いました。
+
+```js
+JSON.stringify(range.valuesAsJson)
+```
+
+VBA側は、`Test.xlsx`のコピーを別に開いて読みました。数値、真偽値、エラー値、空セルだけのセルは、Office.jsと直接は比べていません。
+
+### 使い方の違い
+
+- VBA版が返すのは`String`です。中身を取り出すには、別にJSONパーサーが必要です（次の章）。
+- Office.js版はオブジェクトを返すので、そのまま`.properties`などをたどれます。
+- `LAMBDA`だけのセルで出る`FunctionInCell`は、公開されている[型定義ファイル](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/office-js/index.d.ts)には見当たりません。ただし、Office.jsの実行環境の列挙型には入っていました。
+
+## JSONパーサーで中身を取り出す
+
+このプロジェクトにある2つのパーサーで試しました。どちらも、画像、地理データ型、アドイン製のエンティティ、Power Queryのデータ型を正しく読めました。
+
+| | [BiDiCDPJConv](../../../../src/classes/BiDiCDPJConv.cls) | [WebJsonConverter](../../../../src/modules/WebJsonConverter.bas) |
+|---|---|---|
+| 元のライブラリ | [vbacollective/json](https://github.com/vbacollective/json) | [VBA-FastJSON](https://github.com/cristianbuse/VBA-FastJSON) |
+| 配列の番号 | 0から | 1から（`Collection`） |
+| 参照設定 | 不要 | Microsoft Scripting Runtimeが必要だった |
+| `/`を含むキー | そのままでは引けない（後述） | そのまま引ける |
+| 15,840行の解析 | **0.45秒** | 54秒 |
+| 15,840行から3項目を取り出す | **0.51秒** | 30秒 |
+
+**件数が多いなら`BiDiCDPJConv`がおすすめです。** `WebJsonConverter`の解析時間は件数にほぼ比例し、100行で0.34秒、1,000行で3.4秒でした。遅い原因は調べていません。どちらもこの端末で測った値です。
+
+`WebJsonConverter`は、今のソースのままだとxlflowで取り込めません。テストでは次の2つをして動かしました。
+
+- 1179行目からの`If … Then … _`と`Else:`の2行を、1行の`If … Then … Else …`にまとめる（xlflowのlintが`VB014`で止めるため。動作は同じ）。テスト後、ソースは元に戻した
+- ブックの参照設定に、Microsoft Scripting Runtimeを足す（ブックは保存していない）
+
+### 使い方
+
+```vba
+Dim cell As BiDiCDPJConv
+Set cell = BiDiCDPJConv.Parse(Replace(Range("A8").ValuesAsJson, "\/", "/")).NodeAt(0).NodeAt(0)
+
+Debug.Print cell.StringKey("type")                                        ' LinkedEntity
+Debug.Print cell.NodeKey("properties").NodeKey("Population").NumberKey("basicValue")
+Debug.Print cell.NodeKey("properties").NodeKey("Country/region").StringKey("text")   ' Japan
+```
+
+最初の`NodeAt(0)`が行、次の`NodeAt(0)`が列です。
+
+### 注意：`/`を含むキー
+
+`ValuesAsJson`は`/`を`\/`と書きます。`BiDiCDPJConv`はキーをJSONに書かれたままの文字で探すので、`"Country/region"`では見つかりません。上の例のように、**解析の前に`\/`を`/`へ置き換えて**ください。値のほうは、置き換えなくても正しく読めます。
+
+### 注意：`Reference`
+
+`"type":"Reference"`が出てきたら、セルの一番外側にある`referencedValues`から、`reference`の番号（0から）で引き直します。
+
+```vba
+If n.StringKey("type") = "Reference" Then
+  Set n = cell.NodeKey("referencedValues").NodeAt(CLng(n.NumberKey("reference")))
+End If
+```
 
 ## 見つけるまでの流れ
 
@@ -173,9 +257,8 @@ Office.jsを実際に動かして比べたわけではありません。
 
 ## まだ試していないこと
 
-- [ ] 画像（`WebImage`、セル内画像）
-- [ ] 株価や地理などのリンクされたデータ型（`LinkedEntity`）
-- [ ] Python in Excelのオブジェクト
+- [ ] 株価など、地理以外のリンクされたデータ型
+- [ ] Python in Excelのオブジェクト（ライセンスがないため試せない）
 - [ ] 32bit版Excel、Insider以外のチャネル
 
 ## 検証に使ったもの
@@ -184,6 +267,9 @@ Office.jsを実際に動かして比べたわけではありません。
 |---|---|
 | [Probe5.bas](../../../../src/modules/Probe5.bas) | 有効にした後の読み書き、往復、速度のテスト |
 | [unlocked_result.txt](xlflow-result/unlocked_result.txt) | その結果 |
+| [Probe6.bas](../../../../src/modules/Probe6.bas) | JSONパーサー2つでの読み取りと速度のテスト |
+| [parser_result.txt](xlflow-result/parser_result.txt) | その結果 |
+| [Test.xlsx](Test.xlsx) | 画像、リンクされたデータ型、アドイン製のエンティティ、Power Queryのデータ型 |
 | [read_result.txt](xlflow-result/read_result.txt)、[write_result.txt](xlflow-result/write_result.txt)、[cond_result.txt](xlflow-result/cond_result.txt) | 有効にする前の結果（`ValuesAsJson`の呼び出しはすべて1004） |
 
-「すぐ試せる例」のエンティティ、保存後の確認、「書き込み先の状態」は、上のテストとは別に、PowerShellからExcelを操作して確認しました。
+「すぐ試せる例」のエンティティ、保存後の確認、「書き込み先の状態」、`Test.xlsx`を使った確認は、上のテストとは別に、PowerShellからExcelを操作して確認しました。
