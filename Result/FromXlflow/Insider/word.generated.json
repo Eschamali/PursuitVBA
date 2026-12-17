@@ -65362,6 +65362,15 @@
       "summary": null
     },
     {
+      "name": "wdFormatMarkdown",
+      "library": "Word",
+      "kind": "constant",
+      "type": "Long",
+      "value": "28",
+      "enum_group": "WdSaveFormat",
+      "summary": null
+    },
+    {
       "name": "wdFormatOpenDocumentText",
       "library": "Word",
       "kind": "constant",
@@ -73224,6 +73233,15 @@
       "kind": "constant",
       "type": "Long",
       "value": "5",
+      "enum_group": "WdOpenFormat",
+      "summary": null
+    },
+    {
+      "name": "wdOpenFormatMarkdown",
+      "library": "Word",
+      "kind": "constant",
+      "type": "Long",
+      "value": "26",
       "enum_group": "WdOpenFormat",
       "summary": null
     },

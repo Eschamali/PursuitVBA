@@ -83608,6 +83608,18 @@
               "param_array": null
             }
           ]
+        },
+        {
+          "name": "ValuesAsJson",
+          "return_type": "HRESULT",
+          "parameters": [
+            {
+              "name": "RHS",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
         }
       ],
       "methods": [
@@ -144753,6 +144765,11 @@
         {
           "name": "CellControl",
           "return_type": "Excel.CellControl",
+          "parameters": []
+        },
+        {
+          "name": "ValuesAsJson",
+          "return_type": "String",
           "parameters": []
         }
       ],
