@@ -1,0 +1,631 @@
+﻿#build	16.0.20813	x64	16.0.20813.20006
+#lib	VBA	4.2	{000204EF-0000-0000-C000-000000000046}
+T	VbVarType	0	0	19	0	{ED822010-6D7F-11CF-B949-00AA004455EA}
+E	VbVarType	0	vbEmpty	0	0
+E	VbVarType	1	vbNull	1	0
+E	VbVarType	2	vbInteger	2	0
+E	VbVarType	3	vbLong	3	0
+E	VbVarType	4	vbLongLong	20	0
+E	VbVarType	5	vbSingle	4	0
+E	VbVarType	6	vbDouble	5	0
+E	VbVarType	7	vbCurrency	6	0
+E	VbVarType	8	vbDate	7	0
+E	VbVarType	9	vbString	8	0
+E	VbVarType	10	vbObject	9	0
+E	VbVarType	11	vbError	10	0
+E	VbVarType	12	vbBoolean	11	0
+E	VbVarType	13	vbVariant	12	0
+E	VbVarType	14	vbDataObject	13	0
+E	VbVarType	15	vbDecimal	14	0
+E	VbVarType	16	vbByte	17	0
+E	VbVarType	17	vbUserDefinedType	36	0
+E	VbVarType	18	vbArray	8192	0
+T	VbMsgBoxStyle	0	0	20	0	{ED822011-6D7F-11CF-B949-00AA004455EA}
+E	VbMsgBoxStyle	0	vbOKOnly	0	0
+E	VbMsgBoxStyle	1	vbOKCancel	1	0
+E	VbMsgBoxStyle	2	vbAbortRetryIgnore	2	0
+E	VbMsgBoxStyle	3	vbYesNoCancel	3	0
+E	VbMsgBoxStyle	4	vbYesNo	4	0
+E	VbMsgBoxStyle	5	vbRetryCancel	5	0
+E	VbMsgBoxStyle	6	vbCritical	16	0
+E	VbMsgBoxStyle	7	vbQuestion	32	0
+E	VbMsgBoxStyle	8	vbExclamation	48	0
+E	VbMsgBoxStyle	9	vbInformation	64	0
+E	VbMsgBoxStyle	10	vbDefaultButton1	0	0
+E	VbMsgBoxStyle	11	vbDefaultButton2	256	0
+E	VbMsgBoxStyle	12	vbDefaultButton3	512	0
+E	VbMsgBoxStyle	13	vbDefaultButton4	768	0
+E	VbMsgBoxStyle	14	vbApplicationModal	0	0
+E	VbMsgBoxStyle	15	vbSystemModal	4096	0
+E	VbMsgBoxStyle	16	vbMsgBoxHelpButton	16384	0
+E	VbMsgBoxStyle	17	vbMsgBoxRight	524288	0
+E	VbMsgBoxStyle	18	vbMsgBoxRtlReading	1048576	0
+E	VbMsgBoxStyle	19	vbMsgBoxSetForeground	65536	0
+T	VbMsgBoxResult	0	0	7	0	{ED822012-6D7F-11CF-B949-00AA004455EA}
+E	VbMsgBoxResult	0	vbOK	1	0
+E	VbMsgBoxResult	1	vbCancel	2	0
+E	VbMsgBoxResult	2	vbAbort	3	0
+E	VbMsgBoxResult	3	vbRetry	4	0
+E	VbMsgBoxResult	4	vbIgnore	5	0
+E	VbMsgBoxResult	5	vbYes	6	0
+E	VbMsgBoxResult	6	vbNo	7	0
+T	VbFileAttribute	0	0	8	0	{ED822013-6D7F-11CF-B949-00AA004455EA}
+E	VbFileAttribute	0	vbNormal	0	0
+E	VbFileAttribute	1	vbReadOnly	1	0
+E	VbFileAttribute	2	vbHidden	2	0
+E	VbFileAttribute	3	vbSystem	4	0
+E	VbFileAttribute	4	vbVolume	8	0
+E	VbFileAttribute	5	vbDirectory	16	0
+E	VbFileAttribute	6	vbArchive	32	0
+E	VbFileAttribute	7	vbAlias	64	0
+T	VbStrConv	0	0	9	0	{ED822014-6D7F-11CF-B949-00AA004455EA}
+E	VbStrConv	0	vbUpperCase	1	0
+E	VbStrConv	1	vbLowerCase	2	0
+E	VbStrConv	2	vbProperCase	3	0
+E	VbStrConv	3	vbWide	4	0
+E	VbStrConv	4	vbNarrow	8	0
+E	VbStrConv	5	vbKatakana	16	0
+E	VbStrConv	6	vbHiragana	32	0
+E	VbStrConv	7	vbUnicode	64	0
+E	VbStrConv	8	vbFromUnicode	128	0
+T	VbDayOfWeek	0	0	8	0	{ED822015-6D7F-11CF-B949-00AA004455EA}
+E	VbDayOfWeek	0	vbUseSystemDayOfWeek	0	0
+E	VbDayOfWeek	1	vbSunday	1	0
+E	VbDayOfWeek	2	vbMonday	2	0
+E	VbDayOfWeek	3	vbTuesday	3	0
+E	VbDayOfWeek	4	vbWednesday	4	0
+E	VbDayOfWeek	5	vbThursday	5	0
+E	VbDayOfWeek	6	vbFriday	6	0
+E	VbDayOfWeek	7	vbSaturday	7	0
+T	VbFirstWeekOfYear	0	0	4	0	{ED822016-6D7F-11CF-B949-00AA004455EA}
+E	VbFirstWeekOfYear	0	vbUseSystem	0	0
+E	VbFirstWeekOfYear	1	vbFirstJan1	1	0
+E	VbFirstWeekOfYear	2	vbFirstFourDays	2	0
+E	VbFirstWeekOfYear	3	vbFirstFullWeek	3	0
+T	VbIMEStatus	0	0	20	0	{ED822017-6D7F-11CF-B949-00AA004455EA}
+E	VbIMEStatus	0	vbIMENoOp	0	0
+E	VbIMEStatus	1	vbIMEModeNoControl	0	0
+E	VbIMEStatus	2	vbIMEOn	1	0
+E	VbIMEStatus	3	vbIMEModeOn	1	0
+E	VbIMEStatus	4	vbIMEOff	2	0
+E	VbIMEStatus	5	vbIMEModeOff	2	0
+E	VbIMEStatus	6	vbIMEDisable	3	0
+E	VbIMEStatus	7	vbIMEModeDisable	3	0
+E	VbIMEStatus	8	vbIMEHiragana	4	0
+E	VbIMEStatus	9	vbIMEModeHiragana	4	0
+E	VbIMEStatus	10	vbIMEKatakanaDbl	5	0
+E	VbIMEStatus	11	vbIMEModeKatakana	5	0
+E	VbIMEStatus	12	vbIMEKatakanaSng	6	0
+E	VbIMEStatus	13	vbIMEModeKatakanaHalf	6	0
+E	VbIMEStatus	14	vbIMEAlphaDbl	7	0
+E	VbIMEStatus	15	vbIMEModeAlphaFull	7	0
+E	VbIMEStatus	16	vbIMEAlphaSng	8	0
+E	VbIMEStatus	17	vbIMEModeAlpha	8	0
+E	VbIMEStatus	18	vbIMEModeHangulFull	9	0
+E	VbIMEStatus	19	vbIMEModeHangul	10	0
+T	VbAppWinStyle	0	0	6	0	{ED822018-6D7F-11CF-B949-00AA004455EA}
+E	VbAppWinStyle	0	vbHide	0	0
+E	VbAppWinStyle	1	vbNormalFocus	1	0
+E	VbAppWinStyle	2	vbMinimizedFocus	2	0
+E	VbAppWinStyle	3	vbMaximizedFocus	3	0
+E	VbAppWinStyle	4	vbNormalNoFocus	4	0
+E	VbAppWinStyle	5	vbMinimizedNoFocus	6	0
+T	VbCompareMethod	0	0	3	0	{ED822019-6D7F-11CF-B949-00AA004455EA}
+E	VbCompareMethod	0	vbBinaryCompare	0	0
+E	VbCompareMethod	1	vbTextCompare	1	0
+E	VbCompareMethod	2	vbDatabaseCompare	2	0
+T	VbCalendar	0	0	2	0	{ED822020-6D7F-11CF-B949-00AA004455EA}
+E	VbCalendar	0	vbCalGreg	0	0
+E	VbCalendar	1	vbCalHijri	1	0
+T	VbDateTimeFormat	0	0	5	0	{07D7F561-A08E-11D0-9706-00A0C911004E}
+E	VbDateTimeFormat	0	vbGeneralDate	0	0
+E	VbDateTimeFormat	1	vbLongDate	1	0
+E	VbDateTimeFormat	2	vbShortDate	2	0
+E	VbDateTimeFormat	3	vbLongTime	3	0
+E	VbDateTimeFormat	4	vbShortTime	4	0
+T	VbTriState	0	0	3	0	{07D7F562-A08E-11D0-9706-00A0C911004E}
+E	VbTriState	0	vbUseDefault	-2	0
+E	VbTriState	1	vbTrue	-1	0
+E	VbTriState	2	vbFalse	0	0
+T	VbCallType	0	0	4	0	{07D7F563-A08E-11D0-9706-00A0C911004E}
+E	VbCallType	0	VbMethod	1	0
+E	VbCallType	1	VbGet	2	0
+E	VbCallType	2	VbLet	4	0
+E	VbCallType	3	VbSet	8	0
+T	Constants	2	0	11	0	{343DB180-2BCC-1069-82D4-00DD010EDFAA}
+E	Constants	0	vbObjectError	-2147221504	0
+E	Constants	1	vbNullString	""	0
+E	Constants	2	vbNullChar	"\x00"	0
+E	Constants	3	vbCrLf	"\x0D\x0A"	0
+E	Constants	4	vbNewLine	"\x0D\x0A"	0
+E	Constants	5	vbCr	"\x0D"	0
+E	Constants	6	vbLf	"\x0A"	0
+E	Constants	7	vbBack	"\x08"	0
+E	Constants	8	vbFormFeed	"\x0C"	0
+E	Constants	9	vbTab	"\x09"	0
+E	Constants	10	vbVerticalTab	"\x0B"	0
+T	Strings	2	55	0	0	{35BFBDA0-2BCC-1069-82D5-00DD010EDFAA}
+F	Strings	0	Asc	1	1610612736	0	0	String:String	Integer
+F	Strings	1	_B_str_Chr	1	1610612737	0	0	CharCode:Long	String
+F	Strings	2	_B_var_Chr	1	1610612738	0	0	CharCode:Long	Variant
+F	Strings	3	_B_str_LCase	1	1610612739	0	0	String:String	String
+F	Strings	4	_B_var_LCase	1	1610612740	0	0	String:Variant*	Variant
+F	Strings	5	_B_str_Mid	1	1610612741	0	0	String:String, Start:Long, Length?:Variant*	String
+F	Strings	6	_B_var_Mid	1	1610612742	0	0	String:Variant*, Start:Long, Length?:Variant*	Variant
+F	Strings	7	_B_str_MidB	1	1610612743	0	0	String:String, Start:Long, Length?:Variant*	String
+F	Strings	8	_B_var_MidB	1	1610612744	0	0	String:Variant*, Start:Long, Length?:Variant*	Variant
+F	Strings	9	InStr	1	1610612745	0	0	Start?:Variant*, String1?:Variant*, String2?:Variant*, Compare?:VbCompareMethod=0	Variant
+F	Strings	10	InStrB	1	1610612746	0	0	Start?:Variant*, String1?:Variant*, String2?:Variant*, Compare?:VbCompareMethod=0	Variant
+F	Strings	11	_B_str_Left	1	1610612747	0	0	String:String, Length:Long	String
+F	Strings	12	_B_var_Left	1	1610612748	0	0	String:Variant*, Length:Long	Variant
+F	Strings	13	_B_str_LeftB	1	1610612749	0	0	String:String, Length:Long	String
+F	Strings	14	_B_var_LeftB	1	1610612750	0	0	String:Variant*, Length:Long	Variant
+F	Strings	15	_B_str_LTrim	1	1610612751	0	0	String:String	String
+F	Strings	16	_B_var_LTrim	1	1610612752	0	0	String:Variant*	Variant
+F	Strings	17	_B_str_RightB	1	1610612753	0	0	String:String, Length:Long	String
+F	Strings	18	_B_var_RightB	1	1610612754	0	0	String:Variant*, Length:Long	Variant
+F	Strings	19	_B_str_Right	1	1610612755	0	0	String:String, Length:Long	String
+F	Strings	20	_B_var_Right	1	1610612756	0	0	String:Variant*, Length:Long	Variant
+F	Strings	21	_B_str_RTrim	1	1610612757	0	0	String:String	String
+F	Strings	22	_B_var_RTrim	1	1610612758	0	0	String:Variant*	Variant
+F	Strings	23	_B_str_Space	1	1610612759	0	0	Number:Long	String
+F	Strings	24	_B_var_Space	1	1610612760	0	0	Number:Long	Variant
+F	Strings	25	_B_var_StrConv	1	1610612761	0	0	String:Variant*, Conversion:VbStrConv, LocaleID?:Long=0	Variant
+F	Strings	26	_B_str_String	1	1610612762	0	0	Number:Long, Character:Variant*	String
+F	Strings	27	_B_var_String	1	1610612763	0	0	Number:Long, Character:Variant*	Variant
+F	Strings	28	_B_str_Trim	1	1610612764	0	0	String:String	String
+F	Strings	29	_B_var_Trim	1	1610612765	0	0	String:Variant*	Variant
+F	Strings	30	_B_str_UCase	1	1610612766	0	0	String:String	String
+F	Strings	31	_B_var_UCase	1	1610612767	0	0	String:Variant*	Variant
+F	Strings	32	StrComp	1	1610612768	0	0	String1:Variant*, String2:Variant*, Compare?:VbCompareMethod=0	Variant
+F	Strings	33	_B_str_Format	1	1610612769	0	0	Expression:Variant*, Format?:Variant*, FirstDayOfWeek?:VbDayOfWeek=1, FirstWeekOfYear?:VbFirstWeekOfYear=1	String
+F	Strings	34	_B_var_Format	1	1610612770	0	0	Expression:Variant*, Format?:Variant*, FirstDayOfWeek?:VbDayOfWeek=1, FirstWeekOfYear?:VbFirstWeekOfYear=1	Variant
+F	Strings	35	Len	1	1610612771	0	0	Expression:Variant*	Variant
+F	Strings	36	LenB	1	1610612772	0	0	Expression:Variant*	Variant
+F	Strings	37	AscB	1	1610612773	0	0	String:String	Byte
+F	Strings	38	_B_str_ChrB	1	1610612774	0	0	CharCode:Byte	String
+F	Strings	39	_B_var_ChrB	1	1610612775	0	0	CharCode:Byte	Variant
+F	Strings	40	AscW	1	1610612776	0	0	String:String	Integer
+F	Strings	41	_B_str_ChrW	1	1610612777	0	0	CharCode:Long	String
+F	Strings	42	_B_var_ChrW	1	1610612778	0	0	CharCode:Long	Variant
+F	Strings	43	FormatDateTime	1	1610612779	0	0	Expression:Variant*, NamedFormat?:VbDateTimeFormat=0	String
+F	Strings	44	FormatNumber	1	1610612780	0	0	Expression:Variant*, NumDigitsAfterDecimal?:Int=-1, IncludeLeadingDigit?:VbTriState=-2, UseParensForNegativeNumbers?:VbTriState=-2, GroupDigits?:VbTriState=-2	String
+F	Strings	45	FormatPercent	1	1610612781	0	0	Expression:Variant*, NumDigitsAfterDecimal?:Int=-1, IncludeLeadingDigit?:VbTriState=-2, UseParensForNegativeNumbers?:VbTriState=-2, GroupDigits?:VbTriState=-2	String
+F	Strings	46	FormatCurrency	1	1610612782	0	0	Expression:Variant*, NumDigitsAfterDecimal?:Int=-1, IncludeLeadingDigit?:VbTriState=-2, UseParensForNegativeNumbers?:VbTriState=-2, GroupDigits?:VbTriState=-2	String
+F	Strings	47	WeekdayName	1	1610612783	0	0	Weekday:Int, Abbreviate?:Boolean=False, FirstDayOfWeek?:VbDayOfWeek=0	String
+F	Strings	48	MonthName	1	1610612784	0	0	Month:Int, Abbreviate?:Boolean=False	String
+F	Strings	49	Replace	1	1610612785	0	0	Expression:String, Find:String, Replace:String, Start?:Long=1, Count?:Long=-1, Compare?:VbCompareMethod=0	String
+F	Strings	50	StrReverse	1	1610612786	0	0	Expression:String	String
+F	Strings	51	Join	1	1610612787	0	0	SourceArray:Variant*, Delimiter?:Variant*	String
+F	Strings	52	Filter	1	1610612788	0	0	SourceArray:Variant*, Match:String, Include?:Boolean=True, Compare?:VbCompareMethod=0	Variant
+F	Strings	53	InStrRev	1	1610612789	0	0	StringCheck:String, StringMatch:String, Start?:Long=-1, Compare?:VbCompareMethod=0	Long
+F	Strings	54	Split	1	1610612790	0	0	Expression:String, Delimiter?:Variant*, Limit?:Long=-1, Compare?:VbCompareMethod=0	Variant
+T	Conversion	2	27	0	0	{36785F40-2BCC-1069-82D6-00DD010EDFAA}
+F	Conversion	0	_B_str_Hex	1	1610612736	0	0	Number:Variant*	String
+F	Conversion	1	_B_var_Hex	1	1610612737	0	0	Number:Variant*	Variant
+F	Conversion	2	_B_str_Oct	1	1610612738	0	0	Number:Variant*	String
+F	Conversion	3	_B_var_Oct	1	1610612739	0	0	Number:Variant*	Variant
+F	Conversion	4	MacID	1	1610612740	64	0	Constant:String	Long
+F	Conversion	5	_B_str_Str	1	1610612741	0	0	Number:Variant*	String
+F	Conversion	6	_B_var_Str	1	1610612742	0	0	Number:Variant*	Variant
+F	Conversion	7	Val	1	1610612743	0	0	String:String	Double
+F	Conversion	8	CStr	1	1610612744	0	0	Expression:Variant*	String
+F	Conversion	9	CByte	1	1610612745	0	0	Expression:Variant*	Byte
+F	Conversion	10	CBool	1	1610612746	0	0	Expression:Variant*	Boolean
+F	Conversion	11	CCur	1	1610612747	0	0	Expression:Variant*	Currency
+F	Conversion	12	CDate	1	1610612748	0	0	Expression:Variant*	Date
+F	Conversion	13	CVDate	1	1610612749	0	0	Expression:Variant*	Variant
+F	Conversion	14	CInt	1	1610612750	0	0	Expression:Variant*	Integer
+F	Conversion	15	CLng	1	1610612751	0	0	Expression:Variant*	Long
+F	Conversion	16	CLngLng	1	1610612752	0	0	Expression:Variant*	LongLong
+F	Conversion	17	CLngPtr	1	1610612753	0	0	Expression:Variant*	LONG_PTR
+F	Conversion	18	CSng	1	1610612754	0	0	Expression:Variant*	Single
+F	Conversion	19	CDbl	1	1610612755	0	0	Expression:Variant*	Double
+F	Conversion	20	CVar	1	1610612756	0	0	Expression:Variant*	Variant
+F	Conversion	21	CVErr	1	1610612757	0	0	Expression:Variant*	Variant
+F	Conversion	22	_B_str_Error	1	1610612758	0	0	ErrorNumber?:Variant*	String
+F	Conversion	23	_B_var_Error	1	1610612759	0	0	ErrorNumber?:Variant*	Variant
+F	Conversion	24	Fix	1	1610612760	0	0	Number:Variant*	Variant
+F	Conversion	25	Int	1	1610612761	0	0	Number:Variant*	Variant
+F	Conversion	26	CDec	1	1610612762	0	0	Expression:Variant*, pvar:Variant*	HRESULT
+T	LONG_PTR	6	0	0	0	{00000000-0000-0000-0000-000000000000}
+T	FileSystem	2	20	0	0	{3738A200-2BCC-1069-82D7-00DD010EDFAA}
+F	FileSystem	0	ChDir	1	1610612736	0	0	Path:String	Void
+F	FileSystem	1	ChDrive	1	1610612737	0	0	Drive:String	Void
+F	FileSystem	2	EOF	1	1610612738	0	0	FileNumber:Integer	Boolean
+F	FileSystem	3	FileAttr	1	1610612739	0	0	FileNumber:Integer, ReturnType?:Integer=1	Long
+F	FileSystem	4	FileCopy	1	1610612740	0	0	Source:String, Destination:String	Void
+F	FileSystem	5	FileDateTime	1	1610612741	0	0	PathName:String	Variant
+F	FileSystem	6	FileLen	1	1610612742	0	0	PathName:String	Long
+F	FileSystem	7	GetAttr	1	1610612743	0	0	PathName:String	VbFileAttribute
+F	FileSystem	8	Kill	1	1610612744	0	0	PathName:Variant*	Void
+F	FileSystem	9	Loc	1	1610612745	0	0	FileNumber:Integer	Long
+F	FileSystem	10	LOF	1	1610612746	0	0	FileNumber:Integer	Long
+F	FileSystem	11	MkDir	1	1610612747	0	0	Path:String	Void
+F	FileSystem	12	Reset	1	1610612748	0	0		Void
+F	FileSystem	13	RmDir	1	1610612749	0	0	Path:String	Void
+F	FileSystem	14	Seek	1	1610612750	0	0	FileNumber:Integer	Long
+F	FileSystem	15	SetAttr	1	1610612751	0	0	PathName:String, Attributes:VbFileAttribute	Void
+F	FileSystem	16	_B_str_CurDir	1	1610612752	0	0	Drive?:Variant*	String
+F	FileSystem	17	_B_var_CurDir	1	1610612753	0	0	Drive?:Variant*	Variant
+F	FileSystem	18	FreeFile	1	1610612754	0	0	RangeNumber?:Variant*	Integer
+F	FileSystem	19	Dir	1	1610612755	0	0	PathName?:Variant*, Attributes?:VbFileAttribute=0	String
+T	DateTime	2	26	0	0	{37D75300-2BCC-1069-82D8-00DD010EDFAA}
+F	DateTime	0	_B_var_Date	2	1610612736	0	0		Variant
+F	DateTime	1	_B_str_Date	4	1610612737	0	0	RHS:String	Void
+F	DateTime	2	_B_var_Date	4	1610612736	0	0	RHS:Variant*	Void
+F	DateTime	3	_B_str_Date	2	1610612737	0	0		String
+F	DateTime	4	DateSerial	1	1610612740	0	0	Year:Integer, Month:Integer, Day:Integer	Variant
+F	DateTime	5	DateValue	1	1610612741	0	0	Date:String	Variant
+F	DateTime	6	Day	1	1610612742	0	0	Date:Variant*	Variant
+F	DateTime	7	Hour	1	1610612743	0	0	Time:Variant*	Variant
+F	DateTime	8	Minute	1	1610612744	0	0	Time:Variant*	Variant
+F	DateTime	9	Month	1	1610612745	0	0	Date:Variant*	Variant
+F	DateTime	10	Now	2	1610612746	0	0		Variant
+F	DateTime	11	Second	1	1610612747	0	0	Time:Variant*	Variant
+F	DateTime	12	_B_var_Time	2	1610612748	0	0		Variant
+F	DateTime	13	_B_str_Time	4	1610612749	0	0	RHS:String	Void
+F	DateTime	14	_B_var_Time	4	1610612748	0	0	RHS:Variant*	Void
+F	DateTime	15	_B_str_Time	2	1610612749	0	0		String
+F	DateTime	16	Timer	2	1610612752	0	0		Single
+F	DateTime	17	TimeSerial	1	1610612753	0	0	Hour:Integer, Minute:Integer, Second:Integer	Variant
+F	DateTime	18	TimeValue	1	1610612754	0	0	Time:String	Variant
+F	DateTime	19	Weekday	1	1610612755	0	0	Date:Variant*, FirstDayOfWeek?:VbDayOfWeek=1	Variant
+F	DateTime	20	Year	1	1610612756	0	0	Date:Variant*	Variant
+F	DateTime	21	DateAdd	1	1610612757	0	0	Interval:String, Number:Double, Date:Variant*	Variant
+F	DateTime	22	DateDiff	1	1610612758	0	0	Interval:String, Date1:Variant*, Date2:Variant*, FirstDayOfWeek?:VbDayOfWeek=1, FirstWeekOfYear?:VbFirstWeekOfYear=1	Variant
+F	DateTime	23	DatePart	1	1610612759	0	0	Interval:String, Date:Variant*, FirstDayOfWeek?:VbDayOfWeek=1, FirstWeekOfYear?:VbFirstWeekOfYear=1	Variant
+F	DateTime	24	Calendar	2	1610612760	0	0		VbCalendar
+F	DateTime	25	Calendar	4	1610612760	0	0	RHS:VbCalendar	Void
+T	Information	2	15	0	0	{38885380-2BCC-1069-82D9-00DD010EDFAA}
+F	Information	0	Erl	1	1610612736	64	0		Long
+F	Information	1	Err	1	1610612737	0	0		ErrObject*
+F	Information	2	IMEStatus	1	1610612738	0	0		VbIMEStatus
+F	Information	3	IsArray	1	1610612739	0	0	VarName:Variant*	Boolean
+F	Information	4	IsDate	1	1610612740	0	0	Expression:Variant*	Boolean
+F	Information	5	IsEmpty	1	1610612741	0	0	Expression:Variant*	Boolean
+F	Information	6	IsError	1	1610612742	0	0	Expression:Variant*	Boolean
+F	Information	7	IsMissing	1	1610612743	0	0	ArgName:Variant*	Boolean
+F	Information	8	IsNull	1	1610612744	0	0	Expression:Variant*	Boolean
+F	Information	9	IsNumeric	1	1610612745	0	0	Expression:Variant*	Boolean
+F	Information	10	IsObject	1	1610612746	0	0	Expression:Variant*	Boolean
+F	Information	11	TypeName	1	1610612747	0	0	VarName:Variant*	String
+F	Information	12	VarType	1	1610612748	0	0	VarName:Variant*	VbVarType
+F	Information	13	QBColor	1	1610612749	0	0	Color:Integer	Long
+F	Information	14	RGB	1	1610612750	0	0	Red:Integer, Green:Integer, Blue:Integer	Long
+T	ErrObject	5	0	0	2	{A4C46654-499F-101B-BB78-00AA00383CBB}
+T	_ErrObject	4	20	0	20560	{A4C466B8-499F-101B-BB78-00AA00383CBB}
+F	_ErrObject	0	QueryInterface	1	1610612736	1	0	riid:GUID*, ppvObj:Void**	Void
+F	_ErrObject	1	AddRef	1	1610612737	1	8		UInt32
+F	_ErrObject	2	Release	1	1610612738	1	16		UInt32
+F	_ErrObject	3	GetTypeInfoCount	1	1610678272	1	24	pctinfo:UInt*	Void
+F	_ErrObject	4	GetTypeInfo	1	1610678273	1	32	itinfo:UInt, lcid:UInt32, pptinfo:Void**	Void
+F	_ErrObject	5	GetIDsOfNames	1	1610678274	1	40	riid:GUID*, rgszNames:Int8**, cNames:UInt, lcid:UInt32, rgdispid:Long*	Void
+F	_ErrObject	6	Invoke	1	1610678275	1	48	dispidMember:Long, riid:GUID*, lcid:UInt32, wFlags:UInt16, pdispparams:DISPPARAMS*, pvarResult:Variant*, pexcepinfo:EXCEPINFO*, puArgErr:UInt*	Void
+F	_ErrObject	7	Number	2	0	0	56		Long
+F	_ErrObject	8	Number	4	0	0	64	RHS:Long	Void
+F	_ErrObject	9	Source	2	1610743810	0	72		String
+F	_ErrObject	10	Source	4	1610743810	0	80	RHS:String	Void
+F	_ErrObject	11	Description	2	1610743812	0	88		String
+F	_ErrObject	12	Description	4	1610743812	0	96	RHS:String	Void
+F	_ErrObject	13	HelpFile	2	1610743814	0	104		String
+F	_ErrObject	14	HelpFile	4	1610743814	0	112	RHS:String	Void
+F	_ErrObject	15	HelpContext	2	1610743816	0	120		Long
+F	_ErrObject	16	HelpContext	4	1610743816	0	128	RHS:Long	Void
+F	_ErrObject	17	Raise	1	1610743818	0	136	Number:Long, Source?:Variant*, Description?:Variant*, HelpFile?:Variant*, HelpContext?:Variant*	Void
+F	_ErrObject	18	Clear	1	1610743819	0	144		Void
+F	_ErrObject	19	LastDllError	2	1610743820	0	152		Long
+T	Interaction	2	23	0	0	{39302C40-2BCC-1069-82DA-00DD010EDFAA}
+F	Interaction	0	AppActivate	1	1610612736	0	0	Title:Variant*, Wait?:Variant*	Void
+F	Interaction	1	Beep	1	1610612737	0	0		Void
+F	Interaction	2	CreateObject	1	1610612738	0	0	Class:String, ServerName?:String=""	Variant
+F	Interaction	3	DoEvents	1	1610612739	0	0		Integer
+F	Interaction	4	GetObject	1	1610612740	0	0	PathName?:Variant*, Class?:Variant*	Variant
+F	Interaction	5	InputBox	1	1610612741	0	0	Prompt:Variant*, Title?:Variant*, Default?:Variant*, XPos?:Variant*, YPos?:Variant*, HelpFile?:Variant*, Context?:Variant*	String
+F	Interaction	6	MacScript	1	1610612742	64	0	Script:String	String
+F	Interaction	7	MsgBox	1	1610612743	0	0	Prompt:Variant*, Buttons?:VbMsgBoxStyle=0, Title?:Variant*, HelpFile?:Variant*, Context?:Variant*	VbMsgBoxResult
+F	Interaction	8	SendKeys	1	1610612744	0	0	String:String, Wait?:Variant*	Void
+F	Interaction	9	Shell	1	1610612745	0	0	PathName:Variant*, WindowStyle?:VbAppWinStyle=2	Double
+F	Interaction	10	Partition	1	1610612746	0	0	Number:Variant*, Start:Variant*, Stop:Variant*, Interval:Variant*	Variant
+F	Interaction	11	Choose	1	1610612747	0	0	Index:Single, ParamArray Choice:Variant()*	Variant
+F	Interaction	12	_B_var_Environ	1	1610612748	0	0	Expression:Variant*	Variant
+F	Interaction	13	_B_str_Environ	1	1610612749	0	0	Expression:Variant*	String
+F	Interaction	14	Switch	1	1610612750	0	0	ParamArray VarExpr:Variant()*	Variant
+F	Interaction	15	_B_var_Command	1	1610612751	0	0		Variant
+F	Interaction	16	_B_str_Command	1	1610612752	0	0		String
+F	Interaction	17	IIf	1	1610612753	0	0	Expression:Variant*, TruePart:Variant*, FalsePart:Variant*	Variant
+F	Interaction	18	GetSetting	1	1610612754	0	0	AppName:String, Section:String, Key:String, Default?:Variant	String
+F	Interaction	19	SaveSetting	1	1610612755	0	0	AppName:String, Section:String, Key:String, Setting:String	Void
+F	Interaction	20	DeleteSetting	1	1610612756	0	0	AppName:String, Section?:Variant, Key?:Variant	Void
+F	Interaction	21	GetAllSettings	1	1610612757	0	0	AppName:String, Section:String	Variant
+F	Interaction	22	CallByName	1	1610612758	0	0	Object:Object, ProcName:String, CallType:VbCallType, ParamArray Args:Variant()*, lcid:Long	Variant
+T	Math	2	12	0	0	{39D67E60-2BCC-1069-82DB-00DD010EDFAA}
+F	Math	0	Abs	1	1610612736	0	0	Number:Variant*	Variant
+F	Math	1	Atn	1	1610612737	0	0	Number:Double	Double
+F	Math	2	Cos	1	1610612738	0	0	Number:Double	Double
+F	Math	3	Exp	1	1610612739	0	0	Number:Double	Double
+F	Math	4	Log	1	1610612740	0	0	Number:Double	Double
+F	Math	5	Randomize	1	1610612741	0	0	Number?:Variant*	Void
+F	Math	6	Rnd	1	1610612742	0	0	Number?:Variant*	Single
+F	Math	7	Sin	1	1610612743	0	0	Number:Double	Double
+F	Math	8	Sqr	1	1610612744	0	0	Number:Double	Double
+F	Math	9	Tan	1	1610612745	0	0	Number:Double	Double
+F	Math	10	Sgn	1	1610612746	0	0	Number:Variant*	Variant
+F	Math	11	Round	1	1610612747	0	0	Number:Variant*, NumDigitsAfterDecimal?:Long=0	Variant
+T	Financial	2	13	0	0	{59B600C0-1C02-101B-8D72-00DD010EDFAA}
+F	Financial	0	SLN	1	1610612736	0	0	Cost:Double, Salvage:Double, Life:Double	Double
+F	Financial	1	SYD	1	1610612737	0	0	Cost:Double, Salvage:Double, Life:Double, Period:Double	Double
+F	Financial	2	DDB	1	1610612738	0	0	Cost:Double, Salvage:Double, Life:Double, Period:Double, Factor?:Variant*	Double
+F	Financial	3	IPmt	1	1610612739	0	0	Rate:Double, Per:Double, NPer:Double, PV:Double, FV?:Variant*, Due?:Variant*	Double
+F	Financial	4	PPmt	1	1610612740	0	0	Rate:Double, Per:Double, NPer:Double, PV:Double, FV?:Variant*, Due?:Variant*	Double
+F	Financial	5	Pmt	1	1610612741	0	0	Rate:Double, NPer:Double, PV:Double, FV?:Variant*, Due?:Variant*	Double
+F	Financial	6	PV	1	1610612742	0	0	Rate:Double, NPer:Double, Pmt:Double, FV?:Variant*, Due?:Variant*	Double
+F	Financial	7	FV	1	1610612743	0	0	Rate:Double, NPer:Double, Pmt:Double, PV?:Variant*, Due?:Variant*	Double
+F	Financial	8	NPer	1	1610612744	0	0	Rate:Double, Pmt:Double, PV:Double, FV?:Variant*, Due?:Variant*	Double
+F	Financial	9	Rate	1	1610612745	0	0	NPer:Double, Pmt:Double, PV:Double, FV?:Variant*, Due?:Variant*, Guess?:Variant*	Double
+F	Financial	10	IRR	1	1610612746	0	0	ValueArray:Double()*, Guess?:Variant*	Double
+F	Financial	11	MIRR	1	1610612747	0	0	ValueArray:Double()*, FinanceRate:Double, ReinvestRate:Double	Double
+F	Financial	12	NPV	1	1610612748	0	0	Rate:Double, ValueArray:Double()*	Double
+T	_HiddenModule	2	9	0	0	{CF1C2C60-0D25-1069-9427-00DD0111BF30}
+F	_HiddenModule	0	Array	1	1610612736	0	0	ParamArray ArgList:Variant()*	Variant
+F	_HiddenModule	1	_B_str_InputB	1	1610612737	0	0	Number:Long, FileNumber:Integer	String
+F	_HiddenModule	2	_B_var_InputB	1	1610612738	0	0	Number:Long, FileNumber:Integer	Variant
+F	_HiddenModule	3	_B_str_Input	1	1610612739	0	0	Number:Long, FileNumber:Integer	String
+F	_HiddenModule	4	_B_var_Input	1	1610612740	0	0	Number:Long, FileNumber:Integer	Variant
+F	_HiddenModule	5	Width	1	1610612741	0	0	FileNumber:Integer, Width:Integer	Void
+F	_HiddenModule	6	VarPtr	1	1610612742	64	0	Ptr:Void*	LONG_PTR
+F	_HiddenModule	7	StrPtr	1	1610612743	64	0	Ptr:String	LONG_PTR
+F	_HiddenModule	8	ObjPtr	1	1610612744	64	0	Ptr:Unknown	LONG_PTR
+T	_HiddenInterface	3	27	0	0	{1E196B20-1F3C-1069-996B-00DD010EF676}
+F	_HiddenInterface	0	LCase	1	1610612736	1	0		Void
+F	_HiddenInterface	1	Left	1	1610612737	1	8		Void
+F	_HiddenInterface	2	LTrim	1	1610612738	1	16		Void
+F	_HiddenInterface	3	Right	1	1610612739	1	24		Void
+F	_HiddenInterface	4	RTrim	1	1610612740	1	32		Void
+F	_HiddenInterface	5	Space	1	1610612741	1	40		Void
+F	_HiddenInterface	6	Trim	1	1610612742	1	48		Void
+F	_HiddenInterface	7	String	1	1610612743	1	56		Void
+F	_HiddenInterface	8	UCase	1	1610612744	1	64		Void
+F	_HiddenInterface	9	Str	1	1610612745	1	72		Void
+F	_HiddenInterface	10	Chr	1	1610612746	1	80		Void
+F	_HiddenInterface	11	Date	1	1610612747	1	88		Void
+F	_HiddenInterface	12	Time	1	1610612748	1	96		Void
+F	_HiddenInterface	13	Hex	1	1610612749	1	104		Void
+F	_HiddenInterface	14	Oct	1	1610612750	1	112		Void
+F	_HiddenInterface	15	LeftB	1	1610612751	1	120		Void
+F	_HiddenInterface	16	RightB	1	1610612752	1	128		Void
+F	_HiddenInterface	17	Mid	1	1610612753	1	136		Void
+F	_HiddenInterface	18	MidB	1	1610612754	1	144		Void
+F	_HiddenInterface	19	StrConv	1	1610612755	1	152		Void
+F	_HiddenInterface	20	Error	1	1610612756	1	160		Void
+F	_HiddenInterface	21	CurDir	1	1610612757	1	168		Void
+F	_HiddenInterface	22	Format	1	1610612758	1	176		Void
+F	_HiddenInterface	23	Environ	1	1610612759	1	184		Void
+F	_HiddenInterface	24	Command	1	1610612760	1	192		Void
+F	_HiddenInterface	25	ChrB	1	1610612761	1	200		Void
+F	_HiddenInterface	26	ChrW	1	1610612762	1	208		Void
+T	_Collection	4	12	0	20560	{A4C46780-499F-101B-BB78-00AA00383CBB}
+F	_Collection	0	QueryInterface	1	1610612736	1	0	riid:GUID*, ppvObj:Void**	Void
+F	_Collection	1	AddRef	1	1610612737	1	8		UInt32
+F	_Collection	2	Release	1	1610612738	1	16		UInt32
+F	_Collection	3	GetTypeInfoCount	1	1610678272	1	24	pctinfo:UInt*	Void
+F	_Collection	4	GetTypeInfo	1	1610678273	1	32	itinfo:UInt, lcid:UInt32, pptinfo:Void**	Void
+F	_Collection	5	GetIDsOfNames	1	1610678274	1	40	riid:GUID*, rgszNames:Int8**, cNames:UInt, lcid:UInt32, rgdispid:Long*	Void
+F	_Collection	6	Invoke	1	1610678275	1	48	dispidMember:Long, riid:GUID*, lcid:UInt32, wFlags:UInt16, pdispparams:DISPPARAMS*, pvarResult:Variant*, pexcepinfo:EXCEPINFO*, puArgErr:UInt*	Void
+F	_Collection	7	Item	1	0	0	56	Index:Variant*	Variant
+F	_Collection	8	Add	1	1	0	64	Item:Variant*, Key?:Variant*, Before?:Variant*, After?:Variant*	Void
+F	_Collection	9	Count	1	2	0	72		Long
+F	_Collection	10	Remove	1	3	0	80	Index:Variant*	Void
+F	_Collection	11	_NewEnum	1	-4	0	88		Unknown
+T	Collection	5	0	0	2	{A4C4671C-499F-101B-BB78-00AA00383CBB}
+T	IRegExp	4	18	0	4304	{3F4DACB0-160D-11D2-A8E9-00104B365C9F}
+F	IRegExp	0	QueryInterface	1	1610612736	1	0	riid:GUID*, ppvObj:Void**	Void
+F	IRegExp	1	AddRef	1	1610612737	1	8		UInt32
+F	IRegExp	2	Release	1	1610612738	1	16		UInt32
+F	IRegExp	3	GetTypeInfoCount	1	1610678272	1	24	pctinfo:UInt*	Void
+F	IRegExp	4	GetTypeInfo	1	1610678273	1	32	itinfo:UInt, lcid:UInt32, pptinfo:Void**	Void
+F	IRegExp	5	GetIDsOfNames	1	1610678274	1	40	riid:GUID*, rgszNames:Int8**, cNames:UInt, lcid:UInt32, rgdispid:Long*	Void
+F	IRegExp	6	Invoke	1	1610678275	1	48	dispidMember:Long, riid:GUID*, lcid:UInt32, wFlags:UInt16, pdispparams:DISPPARAMS*, pvarResult:Variant*, pexcepinfo:EXCEPINFO*, puArgErr:UInt*	Void
+F	IRegExp	7	Pattern	2	10001	0	56		String
+F	IRegExp	8	Pattern	4	10001	0	64	RHS:String	Void
+F	IRegExp	9	IgnoreCase	2	10002	0	72		Boolean
+F	IRegExp	10	IgnoreCase	4	10002	0	80	RHS:Boolean	Void
+F	IRegExp	11	Global	2	10003	0	88		Boolean
+F	IRegExp	12	Global	4	10003	0	96	RHS:Boolean	Void
+F	IRegExp	13	Multiline	2	10007	0	104		Boolean
+F	IRegExp	14	Multiline	4	10007	0	112	RHS:Boolean	Void
+F	IRegExp	15	Execute	1	10004	0	120	sourceString:String	Object
+F	IRegExp	16	Test	1	10005	0	128	sourceString:String	Boolean
+F	IRegExp	17	Replace	1	10006	0	136	sourceString:String, replaceVar:Variant	String
+T	IMatch	4	11	0	4304	{3F4DACB1-160D-11D2-A8E9-00104B365C9F}
+F	IMatch	0	QueryInterface	1	1610612736	1	0	riid:GUID*, ppvObj:Void**	Void
+F	IMatch	1	AddRef	1	1610612737	1	8		UInt32
+F	IMatch	2	Release	1	1610612738	1	16		UInt32
+F	IMatch	3	GetTypeInfoCount	1	1610678272	1	24	pctinfo:UInt*	Void
+F	IMatch	4	GetTypeInfo	1	1610678273	1	32	itinfo:UInt, lcid:UInt32, pptinfo:Void**	Void
+F	IMatch	5	GetIDsOfNames	1	1610678274	1	40	riid:GUID*, rgszNames:Int8**, cNames:UInt, lcid:UInt32, rgdispid:Long*	Void
+F	IMatch	6	Invoke	1	1610678275	1	48	dispidMember:Long, riid:GUID*, lcid:UInt32, wFlags:UInt16, pdispparams:DISPPARAMS*, pvarResult:Variant*, pexcepinfo:EXCEPINFO*, puArgErr:UInt*	Void
+F	IMatch	7	Value	2	0	0	56		String
+F	IMatch	8	FirstIndex	2	10001	0	64		Long
+F	IMatch	9	Length	2	10002	0	72		Long
+F	IMatch	10	SubMatches	2	10003	0	80		Object
+T	IMatchCollection	4	10	0	4304	{3F4DACB2-160D-11D2-A8E9-00104B365C9F}
+F	IMatchCollection	0	QueryInterface	1	1610612736	1	0	riid:GUID*, ppvObj:Void**	Void
+F	IMatchCollection	1	AddRef	1	1610612737	1	8		UInt32
+F	IMatchCollection	2	Release	1	1610612738	1	16		UInt32
+F	IMatchCollection	3	GetTypeInfoCount	1	1610678272	1	24	pctinfo:UInt*	Void
+F	IMatchCollection	4	GetTypeInfo	1	1610678273	1	32	itinfo:UInt, lcid:UInt32, pptinfo:Void**	Void
+F	IMatchCollection	5	GetIDsOfNames	1	1610678274	1	40	riid:GUID*, rgszNames:Int8**, cNames:UInt, lcid:UInt32, rgdispid:Long*	Void
+F	IMatchCollection	6	Invoke	1	1610678275	1	48	dispidMember:Long, riid:GUID*, lcid:UInt32, wFlags:UInt16, pdispparams:DISPPARAMS*, pvarResult:Variant*, pexcepinfo:EXCEPINFO*, puArgErr:UInt*	Void
+F	IMatchCollection	7	Item	2	0	0	56	Index:Long	Object
+F	IMatchCollection	8	Count	2	1	0	64		Long
+F	IMatchCollection	9	_NewEnum	2	-4	0	72		Unknown
+T	ISubMatches	4	10	0	4304	{3F4DACB3-160D-11D2-A8E9-00104B365C9F}
+F	ISubMatches	0	QueryInterface	1	1610612736	1	0	riid:GUID*, ppvObj:Void**	Void
+F	ISubMatches	1	AddRef	1	1610612737	1	8		UInt32
+F	ISubMatches	2	Release	1	1610612738	1	16		UInt32
+F	ISubMatches	3	GetTypeInfoCount	1	1610678272	1	24	pctinfo:UInt*	Void
+F	ISubMatches	4	GetTypeInfo	1	1610678273	1	32	itinfo:UInt, lcid:UInt32, pptinfo:Void**	Void
+F	ISubMatches	5	GetIDsOfNames	1	1610678274	1	40	riid:GUID*, rgszNames:Int8**, cNames:UInt, lcid:UInt32, rgdispid:Long*	Void
+F	ISubMatches	6	Invoke	1	1610678275	1	48	dispidMember:Long, riid:GUID*, lcid:UInt32, wFlags:UInt16, pdispparams:DISPPARAMS*, pvarResult:Variant*, pexcepinfo:EXCEPINFO*, puArgErr:UInt*	Void
+F	ISubMatches	7	Item	2	0	0	56	Index:Long	Variant
+F	ISubMatches	8	Count	2	1	0	64		Long
+F	ISubMatches	9	_NewEnum	2	-4	0	72		Unknown
+T	RegExp	5	0	0	2	{3F4DACA4-160D-11D2-A8E9-00104B365C9F}
+T	Match	5	0	0	0	{3F4DACA5-160D-11D2-A8E9-00104B365C9F}
+T	MatchCollection	5	0	0	0	{3F4DACA6-160D-11D2-A8E9-00104B365C9F}
+T	SubMatches	5	0	0	0	{3F4DACC0-160D-11D2-A8E9-00104B365C9F}
+T	VBEGlobal	3	3	0	0	{2C3F47C0-7132-11CF-941E-00AA00A74CD0}
+F	VBEGlobal	0	Load	1	1610678272	0	24	Object:Object	HRESULT
+F	VBEGlobal	1	Unload	1	1610678273	0	32	Object:Object	HRESULT
+F	VBEGlobal	2	UserForms	2	1610678274	0	40	pdispRetVal:Object*	HRESULT
+T	Global	5	0	0	11	{FCFB3D23-A0FA-1068-A738-08002B3371B5}
+T	VbQueryClose	0	0	5	0	{E795EEB0-C460-11CF-A9A4-00A0C90F2734}
+E	VbQueryClose	0	vbAppWindows	2	0
+E	VbQueryClose	1	vbFormMDIForm	4	0
+E	VbQueryClose	2	vbFormCode	1	0
+E	VbQueryClose	3	vbFormControlMenu	0	0
+E	VbQueryClose	4	vbAppTaskManager	3	0
+T	KeyCodeConstants	2	0	99	0	{00000000-0000-0000-0000-000000000000}
+E	KeyCodeConstants	0	vbKeyLButton	1	0
+E	KeyCodeConstants	1	vbKeyRButton	2	0
+E	KeyCodeConstants	2	vbKeyCancel	3	0
+E	KeyCodeConstants	3	vbKeyMButton	4	0
+E	KeyCodeConstants	4	vbKeyBack	8	0
+E	KeyCodeConstants	5	vbKeyTab	9	0
+E	KeyCodeConstants	6	vbKeyClear	12	0
+E	KeyCodeConstants	7	vbKeyReturn	13	0
+E	KeyCodeConstants	8	vbKeyShift	16	0
+E	KeyCodeConstants	9	vbKeyControl	17	0
+E	KeyCodeConstants	10	vbKeyMenu	18	0
+E	KeyCodeConstants	11	vbKeyPause	19	0
+E	KeyCodeConstants	12	vbKeyCapital	20	0
+E	KeyCodeConstants	13	vbKeyEscape	27	0
+E	KeyCodeConstants	14	vbKeySpace	32	0
+E	KeyCodeConstants	15	vbKeyPageUp	33	0
+E	KeyCodeConstants	16	vbKeyPageDown	34	0
+E	KeyCodeConstants	17	vbKeyEnd	35	0
+E	KeyCodeConstants	18	vbKeyHome	36	0
+E	KeyCodeConstants	19	vbKeyLeft	37	0
+E	KeyCodeConstants	20	vbKeyUp	38	0
+E	KeyCodeConstants	21	vbKeyRight	39	0
+E	KeyCodeConstants	22	vbKeyDown	40	0
+E	KeyCodeConstants	23	vbKeySelect	41	0
+E	KeyCodeConstants	24	vbKeyPrint	42	0
+E	KeyCodeConstants	25	vbKeyExecute	43	0
+E	KeyCodeConstants	26	vbKeySnapshot	44	0
+E	KeyCodeConstants	27	vbKeyInsert	45	0
+E	KeyCodeConstants	28	vbKeyDelete	46	0
+E	KeyCodeConstants	29	vbKeyHelp	47	0
+E	KeyCodeConstants	30	vbKeyNumlock	144	0
+E	KeyCodeConstants	31	vbKeyA	65	0
+E	KeyCodeConstants	32	vbKeyB	66	0
+E	KeyCodeConstants	33	vbKeyC	67	0
+E	KeyCodeConstants	34	vbKeyD	68	0
+E	KeyCodeConstants	35	vbKeyE	69	0
+E	KeyCodeConstants	36	vbKeyF	70	0
+E	KeyCodeConstants	37	vbKeyG	71	0
+E	KeyCodeConstants	38	vbKeyH	72	0
+E	KeyCodeConstants	39	vbKeyI	73	0
+E	KeyCodeConstants	40	vbKeyJ	74	0
+E	KeyCodeConstants	41	vbKeyK	75	0
+E	KeyCodeConstants	42	vbKeyL	76	0
+E	KeyCodeConstants	43	vbKeyM	77	0
+E	KeyCodeConstants	44	vbKeyN	78	0
+E	KeyCodeConstants	45	vbKeyO	79	0
+E	KeyCodeConstants	46	vbKeyP	80	0
+E	KeyCodeConstants	47	vbKeyQ	81	0
+E	KeyCodeConstants	48	vbKeyR	82	0
+E	KeyCodeConstants	49	vbKeyS	83	0
+E	KeyCodeConstants	50	vbKeyT	84	0
+E	KeyCodeConstants	51	vbKeyU	85	0
+E	KeyCodeConstants	52	vbKeyV	86	0
+E	KeyCodeConstants	53	vbKeyW	87	0
+E	KeyCodeConstants	54	vbKeyX	88	0
+E	KeyCodeConstants	55	vbKeyY	89	0
+E	KeyCodeConstants	56	vbKeyZ	90	0
+E	KeyCodeConstants	57	vbKey0	48	0
+E	KeyCodeConstants	58	vbKey1	49	0
+E	KeyCodeConstants	59	vbKey2	50	0
+E	KeyCodeConstants	60	vbKey3	51	0
+E	KeyCodeConstants	61	vbKey4	52	0
+E	KeyCodeConstants	62	vbKey5	53	0
+E	KeyCodeConstants	63	vbKey6	54	0
+E	KeyCodeConstants	64	vbKey7	55	0
+E	KeyCodeConstants	65	vbKey8	56	0
+E	KeyCodeConstants	66	vbKey9	57	0
+E	KeyCodeConstants	67	vbKeyNumpad0	96	0
+E	KeyCodeConstants	68	vbKeyNumpad1	97	0
+E	KeyCodeConstants	69	vbKeyNumpad2	98	0
+E	KeyCodeConstants	70	vbKeyNumpad3	99	0
+E	KeyCodeConstants	71	vbKeyNumpad4	100	0
+E	KeyCodeConstants	72	vbKeyNumpad5	101	0
+E	KeyCodeConstants	73	vbKeyNumpad6	102	0
+E	KeyCodeConstants	74	vbKeyNumpad7	103	0
+E	KeyCodeConstants	75	vbKeyNumpad8	104	0
+E	KeyCodeConstants	76	vbKeyNumpad9	105	0
+E	KeyCodeConstants	77	vbKeyMultiply	106	0
+E	KeyCodeConstants	78	vbKeyAdd	107	0
+E	KeyCodeConstants	79	vbKeySeparator	108	0
+E	KeyCodeConstants	80	vbKeySubtract	109	0
+E	KeyCodeConstants	81	vbKeyDecimal	110	0
+E	KeyCodeConstants	82	vbKeyDivide	111	0
+E	KeyCodeConstants	83	vbKeyF1	112	0
+E	KeyCodeConstants	84	vbKeyF2	113	0
+E	KeyCodeConstants	85	vbKeyF3	114	0
+E	KeyCodeConstants	86	vbKeyF4	115	0
+E	KeyCodeConstants	87	vbKeyF5	116	0
+E	KeyCodeConstants	88	vbKeyF6	117	0
+E	KeyCodeConstants	89	vbKeyF7	118	0
+E	KeyCodeConstants	90	vbKeyF8	119	0
+E	KeyCodeConstants	91	vbKeyF9	120	0
+E	KeyCodeConstants	92	vbKeyF10	121	0
+E	KeyCodeConstants	93	vbKeyF11	122	0
+E	KeyCodeConstants	94	vbKeyF12	123	0
+E	KeyCodeConstants	95	vbKeyF13	124	0
+E	KeyCodeConstants	96	vbKeyF14	125	0
+E	KeyCodeConstants	97	vbKeyF15	126	0
+E	KeyCodeConstants	98	vbKeyF16	127	0
+T	ColorConstants	2	0	8	0	{00000000-0000-0000-0000-000000000000}
+E	ColorConstants	0	vbBlack	0	0
+E	ColorConstants	1	vbRed	255	0
+E	ColorConstants	2	vbGreen	65280	0
+E	ColorConstants	3	vbYellow	65535	0
+E	ColorConstants	4	vbBlue	16711680	0
+E	ColorConstants	5	vbMagenta	16711935	0
+E	ColorConstants	6	vbCyan	16776960	0
+E	ColorConstants	7	vbWhite	16777215	0
+T	SystemColorConstants	2	0	29	0	{00000000-0000-0000-0000-000000000000}
+E	SystemColorConstants	0	vbScrollBars	-2147483648	0
+E	SystemColorConstants	1	vbDesktop	-2147483647	0
+E	SystemColorConstants	2	vbActiveTitleBar	-2147483646	0
+E	SystemColorConstants	3	vbInactiveTitleBar	-2147483645	0
+E	SystemColorConstants	4	vbMenuBar	-2147483644	0
+E	SystemColorConstants	5	vbWindowBackground	-2147483643	0
+E	SystemColorConstants	6	vbWindowFrame	-2147483642	0
+E	SystemColorConstants	7	vbMenuText	-2147483641	0
+E	SystemColorConstants	8	vbWindowText	-2147483640	0
+E	SystemColorConstants	9	vbTitleBarText	-2147483639	0
+E	SystemColorConstants	10	vbActiveBorder	-2147483638	0
+E	SystemColorConstants	11	vbInactiveBorder	-2147483637	0
+E	SystemColorConstants	12	vbApplicationWorkspace	-2147483636	0
+E	SystemColorConstants	13	vbHighlight	-2147483635	0
+E	SystemColorConstants	14	vbHighlightText	-2147483634	0
+E	SystemColorConstants	15	vbButtonFace	-2147483633	0
+E	SystemColorConstants	16	vbButtonShadow	-2147483632	0
+E	SystemColorConstants	17	vbGrayText	-2147483631	0
+E	SystemColorConstants	18	vbButtonText	-2147483630	0
+E	SystemColorConstants	19	vbInactiveCaptionText	-2147483629	0
+E	SystemColorConstants	20	vb3DHighlight	-2147483628	0
+E	SystemColorConstants	21	vb3DFace	-2147483633	0
+E	SystemColorConstants	22	vbMsgBox	-2147483625	0
+E	SystemColorConstants	23	vbMsgBoxText	-2147483624	0
+E	SystemColorConstants	24	vb3DShadow	-2147483632	0
+E	SystemColorConstants	25	vb3DDKShadow	-2147483627	0
+E	SystemColorConstants	26	vb3DLight	-2147483626	0
+E	SystemColorConstants	27	vbInfoText	-2147483625	0
+E	SystemColorConstants	28	vbInfoBackground	-2147483624	0
+T	_FormShowConstants	6	0	0	16	{00000000-0000-0000-0000-000000000000}
+T	FormShowConstants	0	0	2	0	{AD4EF4D8-FAC9-11CF-8425-00A0C9110056}
+E	FormShowConstants	0	vbModeless	0	0
+E	FormShowConstants	1	vbModal	1	0

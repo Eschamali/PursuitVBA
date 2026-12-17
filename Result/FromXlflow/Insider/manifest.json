@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "generator": "xlflow",
-  "generator_version": "0.39.0",
+  "generator_version": "0.40.1",
   "catalog_revision": 4,
-  "generated_at": "2026-12-10T01:14:57.1652141\u002B00:00",
+  "generated_at": "2026-12-17T13:52:13.6573889\u002B00:00",
   "platform": "windows",
   "arch": "x64",
   "libraries": [

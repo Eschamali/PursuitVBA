@@ -60,7 +60,7 @@ Debug.Print Range("A1").ValuesAsJson
 
 ## 型ライブラリをVBAで書き出す
 
-[TypeDump.bas](xlflow/src/modules/TypeDump.bas)を使います。**64bit版Excel専用**です。
+[TypeDump.bas](src/modules/TypeDump.bas)を使います。**64bit版Excel専用**です。
 
 ### 仕組み
 
@@ -69,9 +69,11 @@ Application
   └ IDispatch::GetTypeInfo            … Application自身の型情報をもらう
       └ ITypeInfo::GetContainingTypeLib … Excel全体の型ライブラリへ
           └ ITypeLib::GetTypeInfo       … 型を1つずつ取り出す
-              ├ GetFuncDesc             … メンバー（名前、番号、非表示の印）
-              └ GetVarDesc              … 列挙型の定数名
+              ├ GetFuncDesc             … メンバー（名前、番号、非表示の印、引数、戻り値の型）
+              └ GetVarDesc              … 定数（名前、値）
 ```
+
+VBA本体（`VBE7.DLL`）も同じ方法で読めます。入口を`Application`から`New Collection`に替えるだけです。
 
 Windows標準の`DispCallFunc`で、COMインターフェイスを直接呼び出しています。
 
@@ -79,21 +81,27 @@ Windows標準の`DispCallFunc`で、COMインターフェイスを直接呼び�
 
 1. 保存済みの`.xlsm`に`TypeDump.bas`をインポートする。
 2. `TypeDump.Run`を実行する。
-3. ブックがあるフォルダの**1つ上**に`typedump.tsv`ができる。
+3. ブックがあるフォルダの**1つ上**に、次の2つができる。
+   - `typedump.tsv`：Excelの型ライブラリ
+   - `typedump.vba.tsv`：VBA本体の型ライブラリ（`MsgBox`、`Collection`、`RegExp`など）
 
 > 同じ名前のファイルは**上書き**されます。比較用に残すものは、`typedump.20808.tsv`のようにビルド番号を付けてコピーしてください。
 
 ### 出力の形式
 
-タブ区切りのUTF-8です。1行目にExcelのビルド番号が入ります。
+タブ区切りのUTF-8です。1行目にExcelのビルド番号、2行目にライブラリの名前とバージョンが入ります。
 
 | 行の種類 | 列の並び |
 |---|---|
-| `T`（型） | 型名、種類、メンバー数、定数の数 |
-| `F`（メンバー） | 型名、並び位置、メンバー名、呼び出しの種類、DISPID、フラグ |
-| `E`（定数） | 列挙型名、並び位置、定数名 |
+| `T`（型） | 型名、種類、メンバー数、定数の数、**型のフラグ、GUID** |
+| `F`（メンバー） | 型名、並び位置、メンバー名、呼び出しの種類、DISPID、フラグ、**`oVft`（Vtable上の位置）、引数、戻り値の型** |
+| `E`（定数） | 型名、並び位置、定数名、**値、フラグ** |
 
-- **型の種類**：`0`＝列挙型、`3`＝インターフェイス、`4`＝ディスパッチ、`5`＝コクラス。`F`行を出すのは`4`だけです。
+太字は後から右側に足した列です。`16.0.20808`の記録（コミット`d45c5ee`）は、太字の列がない旧形式です。
+
+- **型の種類**：`0`＝列挙型、`2`＝モジュール、`3`＝インターフェイス、`4`＝ディスパッチ、`5`＝コクラス、`6`＝別名
+- **`F`行を省く型**：`IRange`のように、`Range`と同じ中身を持つインターフェイスは`T`行だけです。
+- **引数の書き方**：`名前?`＝省略可能、`=値`＝既定値、`型*`＝ポインター（参照渡しなど）、`型()`＝配列
 - **呼び出しの種類**：`1`＝メソッド、`2`＝読み取り、`4`と`8`＝書き込み
 - **フラグ**：`64`を含むものは非表示メンバー
 
@@ -103,7 +111,14 @@ Windows標準の`DispCallFunc`で、COMインターフェイスを直接呼び�
 git diff --no-index .\typedump.20808.tsv .\typedump.tsv
 ```
 
-ビルドをまたいだ比較は、まだ行っていません。
+旧形式（`16.0.20808`）と比べるときは、共通する列だけを取り出します。そのまま比べると、ほぼ全行が違って見えます。
+
+### これまでの差分
+
+| 期間 | 情報源 | 増えたもの |
+|---|---|---|
+| 2611（20606）→ 2701（20808） | xlflow版 | Excel：`Range.ValuesAsJson`<br>Word：`wdFormatMarkdown`（28）、`wdOpenFormatMarkdown`（26） |
+| 20808 → 20813 | VBA版（Excelのみ） | なし（名前、DISPID、フラグの範囲） |
 
 ## 新しさの読み方
 
@@ -175,12 +190,13 @@ DISPIDが3270〜3424の範囲から抜粋しました。最後尾は`ValuesAsJso
 | 通常のメンバー | 7415 | 7415（完全一致） |
 | 非表示メンバー | 788 | 0 |
 | 列挙型の定数 | 2333 | 2333（完全一致） |
-| 引数、戻り値の型、定数の値 | なし | **あり** |
+| 引数、戻り値の型、定数の値 | **あり**（拡張後） | **あり** |
+| Excel以外 | VBA本体のみ | **Word、PowerPoint、Officeなど** |
 | DISPID、非表示の印、読み書きの区別 | **あり** | なし |
 
 `_Application`と`Application`のような名前は同じ型として数え、`QueryInterface`などCOM共通のメンバーは除いています。
 
-**VBA版で「何が増えたか」を見つけ、xlflow版で「引数と型」を調べる**、という使い分けができます。
+**ExcelとVBA本体はVBA版で詳しく調べ、WordやPowerPointなどはxlflow版で見る**、という使い分けができます。
 
 ## ほかの情報源
 
@@ -197,8 +213,6 @@ Excelのメンバーの増減をバージョンごとに公開している資料
 
 ## まだやっていないこと
 
-- [ ] ビルドをまたいだ差分の取得
-- [ ] 引数、戻り値の型、定数の値、Vtable上の位置（`oVft`）の書き出し
 - [ ] Excelの更新を検知して自動で比べる仕組み
 - [ ] 気になるメンバーを実際に呼ぶ「産声チェック」の自動化
 - [ ] 32bit版Excelへの対応
@@ -208,8 +222,8 @@ Excelのメンバーの増減をバージョンごとに公開している資料
 
 | ファイル | 内容 |
 |---|---|
-| [TypeDump.bas](xlflow/src/modules/TypeDump.bas) | 型ライブラリの書き出し |
-| [typedump.tsv](xlflow/typedump.tsv) | 16.0.20808の書き出し結果 |
+| [TypeDump.bas](src/modules/TypeDump.bas) | 型ライブラリの書き出し |
+| [typedump.tsv](Result/FromRaw/Insider/typedump.tsv)、[typedump.vba.tsv](Result/FromRaw/Insider/typedump.vba.tsv) | 最新の書き出し結果（ExcelとVBA本体）。過去の版はgitの履歴にある |
 | [Main.bas](xlflow/src/modules/Main.bas)、[Probe2.bas](xlflow/src/modules/Probe2.bas) | `ValuesAsJson`の読み書きテスト |
 | [Probe3.bas](xlflow/src/modules/Probe3.bas) | 処理時間の計測と代替手段のテスト |
 | [Probe4.bas](xlflow/src/modules/Probe4.bas) | 新しめのメンバーの動作確認 |
