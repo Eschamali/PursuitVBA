@@ -1,0 +1,3235 @@
+{
+  "types": [
+    {
+      "name": "IWshRuntimeLibrary.CompareMethod",
+      "library": "IWshRuntimeLibrary",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.Drive",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.Drives",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.DriveTypeConst",
+      "library": "IWshRuntimeLibrary",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.File",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.FileAttribute",
+      "library": "IWshRuntimeLibrary",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.Files",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.FileSystemObject",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.Folder",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.Folders",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.IDrive",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Path",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Path",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DriveLetter",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShareName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DriveType",
+          "return_type": "IWshRuntimeLibrary.DriveTypeConst",
+          "parameters": []
+        },
+        {
+          "name": "RootFolder",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": []
+        },
+        {
+          "name": "AvailableSpace",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "FreeSpace",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "TotalSize",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "VolumeName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "FileSystem",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "SerialNumber",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "IsReady",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IDriveCollection",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "IWshRuntimeLibrary.IDrive",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "IWshRuntimeLibrary.IDrive",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IFile",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Path",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Path",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShortPath",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShortName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Drive",
+          "return_type": "IWshRuntimeLibrary.IDrive",
+          "parameters": []
+        },
+        {
+          "name": "ParentFolder",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": []
+        },
+        {
+          "name": "Attributes",
+          "return_type": "IWshRuntimeLibrary.FileAttribute",
+          "parameters": []
+        },
+        {
+          "name": "DateCreated",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "DateLastModified",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "DateLastAccessed",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "Size",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Copy",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Move",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenAsTextStream",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": [
+            {
+              "name": "IOMode",
+              "type": "IWshRuntimeLibrary.IOMode",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Format",
+              "type": "IWshRuntimeLibrary.Tristate",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IFileCollection",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "IWshRuntimeLibrary.IFile",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "IWshRuntimeLibrary.IFile",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IFileSystem",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Drives",
+          "return_type": "IWshRuntimeLibrary.IDriveCollection",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "BuildPath",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetDriveName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetParentFolderName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFileName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetBaseName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetExtensionName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetAbsolutePathName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetTempName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DriveExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "DriveSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FileExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "FileSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FolderExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "FolderSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetDrive",
+          "return_type": "IWshRuntimeLibrary.IDrive",
+          "parameters": [
+            {
+              "name": "DriveSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFile",
+          "return_type": "IWshRuntimeLibrary.IFile",
+          "parameters": [
+            {
+              "name": "FilePath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFolder",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": [
+            {
+              "name": "FolderPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetSpecialFolder",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": [
+            {
+              "name": "SpecialFolder",
+              "type": "IWshRuntimeLibrary.SpecialFolderConst",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FolderSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateFolder",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateTextFile",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Overwrite",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Unicode",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenTextFile",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "IOMode",
+              "type": "IWshRuntimeLibrary.IOMode",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Create",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Format",
+              "type": "IWshRuntimeLibrary.Tristate",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IFileSystem3",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Drives",
+          "return_type": "IWshRuntimeLibrary.IDriveCollection",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "BuildPath",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetDriveName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetParentFolderName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFileName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetBaseName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetExtensionName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetAbsolutePathName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetTempName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DriveExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "DriveSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FileExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "FileSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FolderExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "FolderSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetDrive",
+          "return_type": "IWshRuntimeLibrary.IDrive",
+          "parameters": [
+            {
+              "name": "DriveSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFile",
+          "return_type": "IWshRuntimeLibrary.IFile",
+          "parameters": [
+            {
+              "name": "FilePath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFolder",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": [
+            {
+              "name": "FolderPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetSpecialFolder",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": [
+            {
+              "name": "SpecialFolder",
+              "type": "IWshRuntimeLibrary.SpecialFolderConst",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FolderSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateFolder",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateTextFile",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Overwrite",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Unicode",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenTextFile",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "IOMode",
+              "type": "IWshRuntimeLibrary.IOMode",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Create",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Format",
+              "type": "IWshRuntimeLibrary.Tristate",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetStandardStream",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": [
+            {
+              "name": "StandardStreamType",
+              "type": "IWshRuntimeLibrary.StandardStreamTypes",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Unicode",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFileVersion",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IFolder",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Path",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Path",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShortPath",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShortName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Drive",
+          "return_type": "IWshRuntimeLibrary.IDrive",
+          "parameters": []
+        },
+        {
+          "name": "ParentFolder",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": []
+        },
+        {
+          "name": "Attributes",
+          "return_type": "IWshRuntimeLibrary.FileAttribute",
+          "parameters": []
+        },
+        {
+          "name": "DateCreated",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "DateLastModified",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "DateLastAccessed",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IsRootFolder",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Size",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "SubFolders",
+          "return_type": "IWshRuntimeLibrary.IFolderCollection",
+          "parameters": []
+        },
+        {
+          "name": "Files",
+          "return_type": "IWshRuntimeLibrary.IFileCollection",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Copy",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Move",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateTextFile",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Overwrite",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Unicode",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IFolderCollection",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "IWshRuntimeLibrary.IFolder",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Add",
+          "return_type": "IWshRuntimeLibrary.IFolder",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IOMode",
+      "library": "IWshRuntimeLibrary",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.ITextStream",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Line",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Column",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "AtEndOfStream",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "AtEndOfLine",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Read",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Characters",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReadLine",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ReadAll",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Write",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Text",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "WriteLine",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Text",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "WriteBlankLines",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Lines",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Skip",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Characters",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SkipLine",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Close",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshCollection",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "Generic Collection Object",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "length",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "_NewEnum",
+          "return_type": "Object",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshCollection_Class",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Generic Collection Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshEnvironment",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "Environment Variables Collection Object",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "length",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "_NewEnum",
+          "return_type": "Object",
+          "parameters": []
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshEnvironment_Class",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Environment Variables Collection Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshExec",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "WSH Exec Object",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Status",
+          "return_type": "IWshRuntimeLibrary.WshExecStatus",
+          "parameters": []
+        },
+        {
+          "name": "StdIn",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": []
+        },
+        {
+          "name": "StdOut",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": []
+        },
+        {
+          "name": "StdErr",
+          "return_type": "IWshRuntimeLibrary.ITextStream",
+          "parameters": []
+        },
+        {
+          "name": "ProcessID",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "ExitCode",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Terminate",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshNetwork",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "Network Object",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "UserDomain",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "UserName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ComputerName",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "MapNetworkDrive",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "LocalName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "RemoteName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "UpdateProfile",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "UserName",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Password",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RemoveNetworkDrive",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "UpdateProfile",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "EnumNetworkDrives",
+          "return_type": "IWshRuntimeLibrary.IWshCollection",
+          "parameters": []
+        },
+        {
+          "name": "AddPrinterConnection",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "LocalName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "RemoteName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "UpdateProfile",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "UserName",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Password",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RemovePrinterConnection",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "UpdateProfile",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "EnumPrinterConnections",
+          "return_type": "IWshRuntimeLibrary.IWshCollection",
+          "parameters": []
+        },
+        {
+          "name": "SetDefaultPrinter",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshNetwork_Class",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Network Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshNetwork2",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "Network Object",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "UserDomain",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "UserName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ComputerName",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "MapNetworkDrive",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "LocalName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "RemoteName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "UpdateProfile",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "UserName",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Password",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RemoveNetworkDrive",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "UpdateProfile",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "EnumNetworkDrives",
+          "return_type": "IWshRuntimeLibrary.IWshCollection",
+          "parameters": []
+        },
+        {
+          "name": "AddPrinterConnection",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "LocalName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "RemoteName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "UpdateProfile",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "UserName",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Password",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RemovePrinterConnection",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "UpdateProfile",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "EnumPrinterConnections",
+          "return_type": "IWshRuntimeLibrary.IWshCollection",
+          "parameters": []
+        },
+        {
+          "name": "SetDefaultPrinter",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AddWindowsPrinterConnection",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "PrinterName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "DriverName",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Port",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshShell",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "Shell Object Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "SpecialFolders",
+          "return_type": "IWshRuntimeLibrary.IWshCollection",
+          "parameters": []
+        },
+        {
+          "name": "Environment",
+          "return_type": "IWshRuntimeLibrary.IWshEnvironment",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ],
+      "methods": [
+        {
+          "name": "Run",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "Command",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "WindowStyle",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "WaitOnReturn",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Popup",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "Text",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "SecondsToWait",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Title",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateShortcut",
+          "return_type": "Object",
+          "parameters": [
+            {
+              "name": "PathLink",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExpandEnvironmentStrings",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Src",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegRead",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegWrite",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegDelete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshShell_Class",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Shell Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshShell2",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "Shell Object Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "SpecialFolders",
+          "return_type": "IWshRuntimeLibrary.IWshCollection",
+          "parameters": []
+        },
+        {
+          "name": "Environment",
+          "return_type": "IWshRuntimeLibrary.IWshEnvironment",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ],
+      "methods": [
+        {
+          "name": "Run",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "Command",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "WindowStyle",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "WaitOnReturn",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Popup",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "Text",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "SecondsToWait",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Title",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateShortcut",
+          "return_type": "Object",
+          "parameters": [
+            {
+              "name": "PathLink",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExpandEnvironmentStrings",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Src",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegRead",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegWrite",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegDelete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "LogEvent",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Message",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Target",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AppActivate",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "App",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Wait",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SendKeys",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Keys",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Wait",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshShell3",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "Shell Object Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "SpecialFolders",
+          "return_type": "IWshRuntimeLibrary.IWshCollection",
+          "parameters": []
+        },
+        {
+          "name": "Environment",
+          "return_type": "IWshRuntimeLibrary.IWshEnvironment",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CurrentDirectory",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Run",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "Command",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "WindowStyle",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "WaitOnReturn",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Popup",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "Text",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "SecondsToWait",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Title",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateShortcut",
+          "return_type": "Object",
+          "parameters": [
+            {
+              "name": "PathLink",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExpandEnvironmentStrings",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Src",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegRead",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegWrite",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegDelete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "LogEvent",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Message",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Target",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AppActivate",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "App",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Wait",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SendKeys",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Keys",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Wait",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Exec",
+          "return_type": "IWshRuntimeLibrary.IWshExec",
+          "parameters": [
+            {
+              "name": "Command",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshShortcut",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "Shortcut Object",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "FullName",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "FullName",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Arguments",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Description",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Hotkey",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IconLocation",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "RelativePath",
+          "write_only": true
+        },
+        {
+          "name": "TargetPath",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "WindowStyle",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "WorkingDirectory",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Save",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshShortcut_Class",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Shortcut Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshURLShortcut",
+      "library": "IWshRuntimeLibrary",
+      "kind": "interface",
+      "summary": "URLShortcut Object",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "FullName",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "FullName",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "TargetPath",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Save",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "IWshRuntimeLibrary.IWshURLShortcut_Class",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "URLShortcut Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "library": "IWshRuntimeLibrary",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.MIDL___MIDL_itf_iwshom_0000_0000_0002",
+      "library": "IWshRuntimeLibrary",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.MIDL___MIDL_itf_iwshom_0000_0000_0003",
+      "library": "IWshRuntimeLibrary",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.MIDL___MIDL_itf_iwshom_0000_0000_0004",
+      "library": "IWshRuntimeLibrary",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.MIDL___MIDL_itf_iwshom_0001_0016_0001",
+      "library": "IWshRuntimeLibrary",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.MIDL___MIDL_itf_iwshom_0001_0037_0001",
+      "library": "IWshRuntimeLibrary",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.SpecialFolderConst",
+      "library": "IWshRuntimeLibrary",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.StandardStreamTypes",
+      "library": "IWshRuntimeLibrary",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.TextStream",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.Tristate",
+      "library": "IWshRuntimeLibrary",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.WshCollection",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Generic Collection Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.WshEnvironment",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Environment Variables Collection Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.WshExec",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "WSHExec object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.WshExecStatus",
+      "library": "IWshRuntimeLibrary",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.WshNetwork",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Network Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.WshShell",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Shell Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.WshShortcut",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "Shortcut Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.WshURLShortcut",
+      "library": "IWshRuntimeLibrary",
+      "kind": "class",
+      "summary": "URLShortcut Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "IWshRuntimeLibrary.WshWindowStyle",
+      "library": "IWshRuntimeLibrary",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    }
+  ],
+  "constants": [
+    {
+      "name": "Alias",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1024",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "Archive",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "BinaryCompare",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "CompareMethod",
+      "summary": null
+    },
+    {
+      "name": "CDRom",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0002",
+      "summary": null
+    },
+    {
+      "name": "Compressed",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2048",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "DatabaseCompare",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "CompareMethod",
+      "summary": null
+    },
+    {
+      "name": "Directory",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "Fixed",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0002",
+      "summary": null
+    },
+    {
+      "name": "ForAppending",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "IOMode",
+      "summary": null
+    },
+    {
+      "name": "ForReading",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "IOMode",
+      "summary": null
+    },
+    {
+      "name": "ForWriting",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "IOMode",
+      "summary": null
+    },
+    {
+      "name": "Hidden",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "Normal",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "RamDisk",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0002",
+      "summary": null
+    },
+    {
+      "name": "ReadOnly",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "Remote",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0002",
+      "summary": null
+    },
+    {
+      "name": "Removable",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0002",
+      "summary": null
+    },
+    {
+      "name": "StdErr",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0004",
+      "summary": null
+    },
+    {
+      "name": "StdIn",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0004",
+      "summary": null
+    },
+    {
+      "name": "StdOut",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0004",
+      "summary": null
+    },
+    {
+      "name": "System",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "SystemFolder",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0003",
+      "summary": null
+    },
+    {
+      "name": "TemporaryFolder",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0003",
+      "summary": null
+    },
+    {
+      "name": "TextCompare",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "CompareMethod",
+      "summary": null
+    },
+    {
+      "name": "TristateFalse",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "Tristate",
+      "summary": null
+    },
+    {
+      "name": "TristateMixed",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2",
+      "enum_group": "Tristate",
+      "summary": null
+    },
+    {
+      "name": "TristateTrue",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-1",
+      "enum_group": "Tristate",
+      "summary": null
+    },
+    {
+      "name": "TristateUseDefault",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2",
+      "enum_group": "Tristate",
+      "summary": null
+    },
+    {
+      "name": "UnknownType",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0002",
+      "summary": null
+    },
+    {
+      "name": "Volume",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "WindowsFolder",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0000_0000_0003",
+      "summary": null
+    },
+    {
+      "name": "WshFailed",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0001_0037_0001",
+      "summary": null
+    },
+    {
+      "name": "WshFinished",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0001_0037_0001",
+      "summary": null
+    },
+    {
+      "name": "WshHide",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0001_0016_0001",
+      "summary": null
+    },
+    {
+      "name": "WshMaximizedFocus",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0001_0016_0001",
+      "summary": null
+    },
+    {
+      "name": "WshMinimizedFocus",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0001_0016_0001",
+      "summary": null
+    },
+    {
+      "name": "WshMinimizedNoFocus",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "6",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0001_0016_0001",
+      "summary": null
+    },
+    {
+      "name": "WshNormalFocus",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0001_0016_0001",
+      "summary": null
+    },
+    {
+      "name": "WshNormalNoFocus",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0001_0016_0001",
+      "summary": null
+    },
+    {
+      "name": "WshRunning",
+      "library": "IWshRuntimeLibrary",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_iwshom_0001_0037_0001",
+      "summary": null
+    }
+  ],
+  "progids": {
+    "WScript.Network": "IWshRuntimeLibrary.IWshNetwork_Class",
+    "WScript.Network.1": "IWshRuntimeLibrary.IWshNetwork_Class",
+    "WScript.Shell": "IWshRuntimeLibrary.IWshShell_Class",
+    "WScript.Shell.1": "IWshRuntimeLibrary.IWshShell_Class"
+  }
+}

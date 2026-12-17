@@ -1,0 +1,2900 @@
+{
+  "types": [
+    {
+      "name": "VBIDE.AddIn",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Description",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Description",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Collection",
+          "return_type": "VBIDE.Addins",
+          "parameters": []
+        },
+        {
+          "name": "ProgId",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Guid",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Connect",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Object",
+          "return_type": "Object",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.Addins",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.AddIns",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.AddIn",
+      "properties": [
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Parent",
+          "return_type": "Object",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.AddIn",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Update",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.Application",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Version",
+          "return_type": "String",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.CodeModule",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.VBComponent",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Lines",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "StartLine",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Count",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CountOfLines",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "ProcStartLine",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "ProcName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ProcKind",
+              "type": "VBIDE.vbext_ProcKind",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ProcCountLines",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "ProcName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ProcKind",
+              "type": "VBIDE.vbext_ProcKind",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ProcBodyLine",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "ProcName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ProcKind",
+              "type": "VBIDE.vbext_ProcKind",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ProcOfLine",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Line",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ProcKind",
+              "type": "VBIDE.vbext_ProcKind",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CountOfDeclarationLines",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "CodePane",
+          "return_type": "VBIDE.CodePane",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "AddFromString",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "String",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AddFromFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "InsertLines",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Line",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "String",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteLines",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "StartLine",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Count",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReplaceLine",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Line",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "String",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateEventProc",
+          "return_type": "Long",
+          "parameters": [
+            {
+              "name": "EventName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ObjectName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Find",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "Target",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "StartLine",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "StartColumn",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "EndLine",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "EndColumn",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "WholeWord",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "MatchCase",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "PatternSearch",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.CodeModule",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.CodePane",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Collection",
+          "return_type": "VBIDE.CodePanes",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Window",
+          "return_type": "VBIDE.Window",
+          "parameters": []
+        },
+        {
+          "name": "TopLine",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "CountOfVisibleLines",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "CodeModule",
+          "return_type": "VBIDE.CodeModule",
+          "parameters": []
+        },
+        {
+          "name": "CodePaneView",
+          "return_type": "VBIDE.vbext_CodePaneview",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "GetSelection",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "StartLine",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "StartColumn",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "EndLine",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "EndColumn",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SetSelection",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "StartLine",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "StartColumn",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "EndLine",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "EndColumn",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Show",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.CodePane",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.CodePanes",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.CodePane",
+      "properties": [
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.CodePane",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "_NewEnum",
+          "return_type": "Object",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.CodePanes",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.CommandBarControlEvents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.CommandBarEvents",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.Component",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "IsDirty",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.Component",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.Components",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Application",
+          "return_type": "VBIDE.Application",
+          "parameters": []
+        },
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.VBProject",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Component",
+              "type": "VBIDE.Component",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Add",
+          "return_type": "VBIDE.Component",
+          "parameters": [
+            {
+              "name": "ComponentType",
+              "type": "VBIDE.vbext_ComponentType",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Import",
+          "return_type": "VBIDE.Component",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.Components",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.dispCommandBarControlEvents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "methods": [
+        {
+          "name": "Click",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "CommandBarControl",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "handled",
+              "type": "Boolean",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "CancelDefault",
+              "type": "Boolean",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.dispReferences_Events",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "methods": [
+        {
+          "name": "ItemAdded",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Reference",
+              "type": "VBIDE.Reference",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "ItemRemoved",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Reference",
+              "type": "VBIDE.Reference",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.dispReferencesEvents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "methods": [
+        {
+          "name": "ItemAdded",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Reference",
+              "type": "VBIDE.Reference",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ItemRemoved",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Reference",
+              "type": "VBIDE.Reference",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.dispVBComponentsEvents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "methods": [
+        {
+          "name": "ItemAdded",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBComponent",
+              "type": "VBIDE.VBComponent",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ItemRemoved",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBComponent",
+              "type": "VBIDE.VBComponent",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ItemRenamed",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBComponent",
+              "type": "VBIDE.VBComponent",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OldName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ItemSelected",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBComponent",
+              "type": "VBIDE.VBComponent",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ItemActivated",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBComponent",
+              "type": "VBIDE.VBComponent",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ItemReloaded",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBComponent",
+              "type": "VBIDE.VBComponent",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.dispVBProjectsEvents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "methods": [
+        {
+          "name": "ItemAdded",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBProject",
+              "type": "VBIDE.VBProject",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ItemRemoved",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBProject",
+              "type": "VBIDE.VBProject",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ItemRenamed",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBProject",
+              "type": "VBIDE.VBProject",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OldName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ItemActivated",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBProject",
+              "type": "VBIDE.VBProject",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.Events",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "ReferencesEvents",
+          "return_type": "VBIDE.ReferencesEvents",
+          "parameters": [
+            {
+              "name": "VBProject",
+              "type": "VBIDE.VBProject",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CommandBarEvents",
+          "return_type": "VBIDE.CommandBarEvents",
+          "parameters": [
+            {
+              "name": "CommandBarControl",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.LinkedWindows",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.Window",
+      "properties": [
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.Window",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Window",
+              "type": "VBIDE.Window",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Add",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Window",
+              "type": "VBIDE.Window",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.LinkedWindows",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.ProjectTemplate",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.ProjectTemplate",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.Properties",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.Property",
+      "properties": [
+        {
+          "name": "Parent",
+          "return_type": "Object",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.Property",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.Properties",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.Property",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "IndexedValue",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Index1",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Index2",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Index3",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Index4",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "NumIndices",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Collection",
+          "return_type": "VBIDE.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Object",
+          "return_type": "Object",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.Reference",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Collection",
+          "return_type": "VBIDE.References",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Guid",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Major",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Minor",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "FullPath",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "BuiltIn",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "IsBroken",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "VBIDE.vbext_RefKind",
+          "parameters": []
+        },
+        {
+          "name": "Description",
+          "return_type": "String",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.References",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.Reference",
+      "properties": [
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.VBProject",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.Reference",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "_NewEnum",
+          "return_type": "Object",
+          "parameters": []
+        },
+        {
+          "name": "AddFromGuid",
+          "return_type": "VBIDE.Reference",
+          "parameters": [
+            {
+              "name": "Guid",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Major",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Minor",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AddFromFile",
+          "return_type": "VBIDE.Reference",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Reference",
+              "type": "VBIDE.Reference",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.References",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.ReferencesEvents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.ReferencesEvents",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.SelectedComponents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.Component",
+      "properties": [
+        {
+          "name": "Application",
+          "return_type": "VBIDE.Application",
+          "parameters": []
+        },
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.VBProject",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.Component",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.VBComponent",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Saved",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Designer",
+          "return_type": "Object",
+          "parameters": []
+        },
+        {
+          "name": "CodeModule",
+          "return_type": "VBIDE.CodeModule",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "VBIDE.vbext_ComponentType",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Collection",
+          "return_type": "VBIDE.VBComponents",
+          "parameters": []
+        },
+        {
+          "name": "HasOpenDesigner",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Properties",
+          "return_type": "VBIDE.Properties",
+          "parameters": []
+        },
+        {
+          "name": "DesignerID",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Export",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DesignerWindow",
+          "return_type": "VBIDE.Window",
+          "parameters": []
+        },
+        {
+          "name": "Activate",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.VBComponent",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.VBComponent_Old",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Saved",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Designer",
+          "return_type": "Object",
+          "parameters": []
+        },
+        {
+          "name": "CodeModule",
+          "return_type": "VBIDE.CodeModule",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "VBIDE.vbext_ComponentType",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Collection",
+          "return_type": "VBIDE.VBComponents",
+          "parameters": []
+        },
+        {
+          "name": "HasOpenDesigner",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Properties",
+          "return_type": "VBIDE.Properties",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Export",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DesignerWindow",
+          "return_type": "VBIDE.Window",
+          "parameters": []
+        },
+        {
+          "name": "Activate",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.VBComponents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.VBComponent",
+      "properties": [
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.VBProject",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.VBComponent",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBComponent",
+              "type": "VBIDE.VBComponent",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Add",
+          "return_type": "VBIDE.VBComponent",
+          "parameters": [
+            {
+              "name": "ComponentType",
+              "type": "VBIDE.vbext_ComponentType",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Import",
+          "return_type": "VBIDE.VBComponent",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AddCustom",
+          "return_type": "VBIDE.VBComponent",
+          "parameters": [
+            {
+              "name": "ProgId",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.VBComponents",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.VBComponents_Old",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.VBComponent",
+      "properties": [
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.VBProject",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.VBComponent",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "VBComponent",
+              "type": "VBIDE.VBComponent",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Add",
+          "return_type": "VBIDE.VBComponent",
+          "parameters": [
+            {
+              "name": "ComponentType",
+              "type": "VBIDE.vbext_ComponentType",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Import",
+          "return_type": "VBIDE.VBComponent",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.VBComponentsEvents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.VBE",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Version",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "VBProjects",
+          "return_type": "VBIDE.VBProjects",
+          "parameters": []
+        },
+        {
+          "name": "CommandBars",
+          "return_type": "Office.CommandBars",
+          "parameters": []
+        },
+        {
+          "name": "CodePanes",
+          "return_type": "VBIDE.CodePanes",
+          "parameters": []
+        },
+        {
+          "name": "Windows",
+          "return_type": "VBIDE.Windows",
+          "parameters": []
+        },
+        {
+          "name": "Events",
+          "return_type": "VBIDE.Events",
+          "parameters": []
+        },
+        {
+          "name": "ActiveVBProject",
+          "return_type": "VBIDE.VBProject",
+          "parameters": []
+        },
+        {
+          "name": "SelectedVBComponent",
+          "return_type": "VBIDE.VBComponent",
+          "parameters": []
+        },
+        {
+          "name": "MainWindow",
+          "return_type": "VBIDE.Window",
+          "parameters": []
+        },
+        {
+          "name": "ActiveWindow",
+          "return_type": "VBIDE.Window",
+          "parameters": []
+        },
+        {
+          "name": "ActiveCodePane",
+          "return_type": "VBIDE.CodePane",
+          "parameters": []
+        },
+        {
+          "name": "Addins",
+          "return_type": "VBIDE.Addins",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.vbext_CodePaneview",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.vbext_ComponentType",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.vbext_ProcKind",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.vbext_ProjectProtection",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.vbext_ProjectType",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.vbext_RefKind",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.vbext_VBAMode",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.vbext_WindowState",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.vbext_WindowType",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.vbextFileTypes",
+      "library": "VBIDE",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.VBProject",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "HelpFile",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "HelpContextID",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Description",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Mode",
+          "return_type": "VBIDE.vbext_VBAMode",
+          "parameters": []
+        },
+        {
+          "name": "References",
+          "return_type": "VBIDE.References",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Collection",
+          "return_type": "VBIDE.VBProjects",
+          "parameters": []
+        },
+        {
+          "name": "Protection",
+          "return_type": "VBIDE.vbext_ProjectProtection",
+          "parameters": []
+        },
+        {
+          "name": "Saved",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "VBComponents",
+          "return_type": "VBIDE.VBComponents",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "VBIDE.vbext_ProjectType",
+          "parameters": []
+        },
+        {
+          "name": "FileName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "BuildFileName",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "SaveAs",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MakeCompiledFile",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.VBProject",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.VBProject_Old",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "HelpFile",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "HelpContextID",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Description",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Mode",
+          "return_type": "VBIDE.vbext_VBAMode",
+          "parameters": []
+        },
+        {
+          "name": "References",
+          "return_type": "VBIDE.References",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Collection",
+          "return_type": "VBIDE.VBProjects",
+          "parameters": []
+        },
+        {
+          "name": "Protection",
+          "return_type": "VBIDE.vbext_ProjectProtection",
+          "parameters": []
+        },
+        {
+          "name": "Saved",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "VBComponents",
+          "return_type": "VBIDE.VBComponents",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.VBProjects",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.VBProject",
+      "properties": [
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.VBProject",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Add",
+          "return_type": "VBIDE.VBProject",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "VBIDE.vbext_ProjectType",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "lpc",
+              "type": "VBIDE.VBProject",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Open",
+          "return_type": "VBIDE.VBProject",
+          "parameters": [
+            {
+              "name": "bstrPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.VBProjects",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.VBProjects_Old",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.VBProject",
+      "properties": [
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.VBProject",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.VBProjectsEvents",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.Window",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Collection",
+          "return_type": "VBIDE.Windows",
+          "parameters": []
+        },
+        {
+          "name": "Caption",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Visible",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Left",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Top",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Width",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Height",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "WindowState",
+          "return_type": "VBIDE.vbext_WindowState",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "VBIDE.vbext_WindowType",
+          "parameters": []
+        },
+        {
+          "name": "LinkedWindows",
+          "return_type": "VBIDE.LinkedWindows",
+          "parameters": []
+        },
+        {
+          "name": "LinkedWindowFrame",
+          "return_type": "VBIDE.Window",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Close",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "SetFocus",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.Windows",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.Window",
+      "properties": [
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.Application",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.Window",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "CreateToolWindow",
+          "return_type": "VBIDE.Window",
+          "parameters": [
+            {
+              "name": "AddInInst",
+              "type": "VBIDE.AddIn",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ProgId",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Caption",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "GuidPosition",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "DocObj",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBIDE.Windows",
+      "library": "VBIDE",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBIDE.Windows_old",
+      "library": "VBIDE",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "VBIDE.Window",
+      "properties": [
+        {
+          "name": "VBE",
+          "return_type": "VBIDE.VBE",
+          "parameters": []
+        },
+        {
+          "name": "Parent",
+          "return_type": "VBIDE.Application",
+          "parameters": []
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "VBIDE.Window",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        }
+      ]
+    }
+  ],
+  "constants": [
+    {
+      "name": "vbext_ct_ActiveXDesigner",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "11",
+      "enum_group": "vbext_ComponentType",
+      "summary": null
+    },
+    {
+      "name": "vbext_ct_ClassModule",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "vbext_ComponentType",
+      "summary": null
+    },
+    {
+      "name": "vbext_ct_Document",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "100",
+      "enum_group": "vbext_ComponentType",
+      "summary": null
+    },
+    {
+      "name": "vbext_ct_MSForm",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "vbext_ComponentType",
+      "summary": null
+    },
+    {
+      "name": "vbext_ct_StdModule",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "vbext_ComponentType",
+      "summary": null
+    },
+    {
+      "name": "vbext_cv_FullModuleView",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "vbext_CodePaneview",
+      "summary": null
+    },
+    {
+      "name": "vbext_cv_ProcedureView",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "vbext_CodePaneview",
+      "summary": null
+    },
+    {
+      "name": "vbext_pk_Get",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "vbext_ProcKind",
+      "summary": null
+    },
+    {
+      "name": "vbext_pk_Let",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "vbext_ProcKind",
+      "summary": null
+    },
+    {
+      "name": "vbext_pk_Proc",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "vbext_ProcKind",
+      "summary": null
+    },
+    {
+      "name": "vbext_pk_Set",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "vbext_ProcKind",
+      "summary": null
+    },
+    {
+      "name": "vbext_pp_locked",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "vbext_ProjectProtection",
+      "summary": null
+    },
+    {
+      "name": "vbext_pp_none",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "vbext_ProjectProtection",
+      "summary": null
+    },
+    {
+      "name": "vbext_pt_HostProject",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "100",
+      "enum_group": "vbext_ProjectType",
+      "summary": null
+    },
+    {
+      "name": "vbext_pt_StandAlone",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "101",
+      "enum_group": "vbext_ProjectType",
+      "summary": null
+    },
+    {
+      "name": "vbext_rk_Project",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "vbext_RefKind",
+      "summary": null
+    },
+    {
+      "name": "vbext_rk_TypeLib",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "vbext_RefKind",
+      "summary": null
+    },
+    {
+      "name": "vbext_vm_Break",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "vbext_VBAMode",
+      "summary": null
+    },
+    {
+      "name": "vbext_vm_Design",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "vbext_VBAMode",
+      "summary": null
+    },
+    {
+      "name": "vbext_vm_Run",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "vbext_VBAMode",
+      "summary": null
+    },
+    {
+      "name": "vbext_ws_Maximize",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "vbext_WindowState",
+      "summary": null
+    },
+    {
+      "name": "vbext_ws_Minimize",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "vbext_WindowState",
+      "summary": null
+    },
+    {
+      "name": "vbext_ws_Normal",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "vbext_WindowState",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_Browser",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_CodeWindow",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_Designer",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_Find",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_FindReplace",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "9",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_Immediate",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_LinkedWindowFrame",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "11",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_Locals",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_MainWindow",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "12",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_ProjectWindow",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "6",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_PropertyWindow",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "7",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_Toolbox",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "10",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_ToolWindow",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "15",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbext_wt_Watch",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "vbext_WindowType",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeBinary",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "10",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeClass",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeDesigners",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "12",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeDocObject",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "9",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeExe",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeForm",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeFrx",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeGroupProject",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "11",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeModule",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeProject",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypePropertyPage",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeRes",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "6",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    },
+    {
+      "name": "vbextFileTypeUserControl",
+      "library": "VBIDE",
+      "kind": "constant",
+      "type": "Long",
+      "value": "7",
+      "enum_group": "vbextFileTypes",
+      "summary": null
+    }
+  ]
+}

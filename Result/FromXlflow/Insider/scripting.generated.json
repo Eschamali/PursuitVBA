@@ -1,0 +1,1973 @@
+{
+  "types": [
+    {
+      "name": "Scripting.CompareMethod",
+      "library": "Scripting",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.Dictionary",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "Scripting.Dictionary",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.Drive",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "Drive Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.Drives",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "Collection of drives associated with drive letters",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.DriveTypeConst",
+      "library": "Scripting",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.Encoder",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "Script Encoder Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.File",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "File object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.FileAttribute",
+      "library": "Scripting",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.Files",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "Collection of files in a folder",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.FileSystemObject",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "FileSystem Object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.Folder",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "Folder object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.Folders",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "Collection of subfolders in a folder",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.IDictionary",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "Scripting.Dictionary Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Key",
+          "write_only": true
+        },
+        {
+          "name": "CompareMode",
+          "return_type": "Scripting.CompareMethod",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Add",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Item",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Exists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Items",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Keys",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RemoveAll",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "Scripting.IDrive",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "Drive Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Path",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Path",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DriveLetter",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShareName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DriveType",
+          "return_type": "Scripting.DriveTypeConst",
+          "parameters": []
+        },
+        {
+          "name": "RootFolder",
+          "return_type": "Scripting.IFolder",
+          "parameters": []
+        },
+        {
+          "name": "AvailableSpace",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "FreeSpace",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "TotalSize",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "VolumeName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "FileSystem",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "SerialNumber",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "IsReady",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "Scripting.IDriveCollection",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "Drive Collection Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "Scripting.IDrive",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "Scripting.IDrive",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "Scripting.IFile",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "File Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Path",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Path",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShortPath",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShortName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Drive",
+          "return_type": "Scripting.IDrive",
+          "parameters": []
+        },
+        {
+          "name": "ParentFolder",
+          "return_type": "Scripting.IFolder",
+          "parameters": []
+        },
+        {
+          "name": "Attributes",
+          "return_type": "Scripting.FileAttribute",
+          "parameters": []
+        },
+        {
+          "name": "DateCreated",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "DateLastModified",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "DateLastAccessed",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "Size",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Copy",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Move",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenAsTextStream",
+          "return_type": "Scripting.ITextStream",
+          "parameters": [
+            {
+              "name": "IOMode",
+              "type": "Scripting.IOMode",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Format",
+              "type": "Scripting.Tristate",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scripting.IFileCollection",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "File Collection Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "Scripting.IFile",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "Scripting.IFile",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "Scripting.IFileSystem",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "FileSystemObject",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Drives",
+          "return_type": "Scripting.IDriveCollection",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "BuildPath",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetDriveName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetParentFolderName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFileName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetBaseName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetExtensionName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetAbsolutePathName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetTempName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DriveExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "DriveSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FileExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "FileSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FolderExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "FolderSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetDrive",
+          "return_type": "Scripting.IDrive",
+          "parameters": [
+            {
+              "name": "DriveSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFile",
+          "return_type": "Scripting.IFile",
+          "parameters": [
+            {
+              "name": "FilePath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFolder",
+          "return_type": "Scripting.IFolder",
+          "parameters": [
+            {
+              "name": "FolderPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetSpecialFolder",
+          "return_type": "Scripting.IFolder",
+          "parameters": [
+            {
+              "name": "SpecialFolder",
+              "type": "Scripting.SpecialFolderConst",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FolderSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateFolder",
+          "return_type": "Scripting.IFolder",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateTextFile",
+          "return_type": "Scripting.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Overwrite",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Unicode",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenTextFile",
+          "return_type": "Scripting.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "IOMode",
+              "type": "Scripting.IOMode",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Create",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Format",
+              "type": "Scripting.Tristate",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scripting.IFileSystem3",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "FileSystemObject",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Drives",
+          "return_type": "Scripting.IDriveCollection",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "BuildPath",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetDriveName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetParentFolderName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFileName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetBaseName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetExtensionName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetAbsolutePathName",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetTempName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DriveExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "DriveSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FileExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "FileSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FolderExists",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "FolderSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetDrive",
+          "return_type": "Scripting.IDrive",
+          "parameters": [
+            {
+              "name": "DriveSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFile",
+          "return_type": "Scripting.IFile",
+          "parameters": [
+            {
+              "name": "FilePath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFolder",
+          "return_type": "Scripting.IFolder",
+          "parameters": [
+            {
+              "name": "FolderPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetSpecialFolder",
+          "return_type": "Scripting.IFolder",
+          "parameters": [
+            {
+              "name": "SpecialFolder",
+              "type": "Scripting.SpecialFolderConst",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FolderSpec",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyFolder",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Source",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateFolder",
+          "return_type": "Scripting.IFolder",
+          "parameters": [
+            {
+              "name": "Path",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateTextFile",
+          "return_type": "Scripting.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Overwrite",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Unicode",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenTextFile",
+          "return_type": "Scripting.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "IOMode",
+              "type": "Scripting.IOMode",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Create",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Format",
+              "type": "Scripting.Tristate",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetStandardStream",
+          "return_type": "Scripting.ITextStream",
+          "parameters": [
+            {
+              "name": "StandardStreamType",
+              "type": "Scripting.StandardStreamTypes",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Unicode",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFileVersion",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scripting.IFolder",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "Folder Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Path",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Path",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShortPath",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ShortName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Drive",
+          "return_type": "Scripting.IDrive",
+          "parameters": []
+        },
+        {
+          "name": "ParentFolder",
+          "return_type": "Scripting.IFolder",
+          "parameters": []
+        },
+        {
+          "name": "Attributes",
+          "return_type": "Scripting.FileAttribute",
+          "parameters": []
+        },
+        {
+          "name": "DateCreated",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "DateLastModified",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "DateLastAccessed",
+          "return_type": "Date",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IsRootFolder",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Size",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "SubFolders",
+          "return_type": "Scripting.IFolderCollection",
+          "parameters": []
+        },
+        {
+          "name": "Files",
+          "return_type": "Scripting.IFileCollection",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Copy",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "OverWriteFiles",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Move",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Destination",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateTextFile",
+          "return_type": "Scripting.ITextStream",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Overwrite",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Unicode",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scripting.IFolderCollection",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "Folder Collection Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "Scripting.IFolder",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "Scripting.IFolder",
+          "parameters": [
+            {
+              "name": "Key",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Add",
+          "return_type": "Scripting.IFolder",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scripting.IOMode",
+      "library": "Scripting",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.IScriptEncoder",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "Script Encoder Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "EncodeScriptFile",
+      "default_member_type": "String",
+      "methods": [
+        {
+          "name": "EncodeScriptFile",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "szExt",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bstrStreamIn",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "cFlags",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bstrDefaultLang",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        }
+      ]
+    },
+    {
+      "name": "Scripting.ITextStream",
+      "library": "Scripting",
+      "kind": "interface",
+      "summary": "Scripting.TextStream Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Line",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Column",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "AtEndOfStream",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "AtEndOfLine",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Read",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Characters",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReadLine",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ReadAll",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Write",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Text",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "WriteLine",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Text",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "WriteBlankLines",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Lines",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Skip",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Characters",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SkipLine",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Close",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "Scripting.MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "library": "Scripting",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.MIDL___MIDL_itf_scrrun_0001_0001_0001",
+      "library": "Scripting",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.MIDL___MIDL_itf_scrrun_0001_0001_0002",
+      "library": "Scripting",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.MIDL___MIDL_itf_scrrun_0001_0001_0003",
+      "library": "Scripting",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.SpecialFolderConst",
+      "library": "Scripting",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.StandardStreamTypes",
+      "library": "Scripting",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.TextStream",
+      "library": "Scripting",
+      "kind": "class",
+      "summary": "TextStream object",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "Scripting.Tristate",
+      "library": "Scripting",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    }
+  ],
+  "constants": [
+    {
+      "name": "Alias",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1024",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "Archive",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "BinaryCompare",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "CompareMethod",
+      "summary": null
+    },
+    {
+      "name": "CDRom",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0001",
+      "summary": null
+    },
+    {
+      "name": "Compressed",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2048",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "DatabaseCompare",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "CompareMethod",
+      "summary": null
+    },
+    {
+      "name": "Directory",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "Fixed",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0001",
+      "summary": null
+    },
+    {
+      "name": "ForAppending",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "IOMode",
+      "summary": null
+    },
+    {
+      "name": "ForReading",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "IOMode",
+      "summary": null
+    },
+    {
+      "name": "ForWriting",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "IOMode",
+      "summary": null
+    },
+    {
+      "name": "Hidden",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "Normal",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "RamDisk",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0001",
+      "summary": null
+    },
+    {
+      "name": "ReadOnly",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "Remote",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0001",
+      "summary": null
+    },
+    {
+      "name": "Removable",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0001",
+      "summary": null
+    },
+    {
+      "name": "StdErr",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0003",
+      "summary": null
+    },
+    {
+      "name": "StdIn",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0003",
+      "summary": null
+    },
+    {
+      "name": "StdOut",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0003",
+      "summary": null
+    },
+    {
+      "name": "System",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "SystemFolder",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0002",
+      "summary": null
+    },
+    {
+      "name": "TemporaryFolder",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0002",
+      "summary": null
+    },
+    {
+      "name": "TextCompare",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "CompareMethod",
+      "summary": null
+    },
+    {
+      "name": "TristateFalse",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "Tristate",
+      "summary": null
+    },
+    {
+      "name": "TristateMixed",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2",
+      "enum_group": "Tristate",
+      "summary": null
+    },
+    {
+      "name": "TristateTrue",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-1",
+      "enum_group": "Tristate",
+      "summary": null
+    },
+    {
+      "name": "TristateUseDefault",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2",
+      "enum_group": "Tristate",
+      "summary": null
+    },
+    {
+      "name": "UnknownType",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0001",
+      "summary": null
+    },
+    {
+      "name": "Volume",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0000_0000_0001",
+      "summary": null
+    },
+    {
+      "name": "WindowsFolder",
+      "library": "Scripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "MIDL___MIDL_itf_scrrun_0001_0001_0002",
+      "summary": null
+    }
+  ],
+  "progids": {
+    "Scripting.Dictionary": "Scripting.Dictionary",
+    "Scripting.Encoder": "Scripting.Encoder",
+    "Scripting.FileSystemObject": "Scripting.FileSystemObject"
+  }
+}

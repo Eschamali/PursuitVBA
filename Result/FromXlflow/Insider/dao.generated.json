@@ -1,0 +1,6272 @@
+{
+  "types": [
+    {
+      "name": "DAO.CollatingOrderEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Collection",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.CommitTransOptionsEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.ComplexType",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Fields",
+      "default_member_type": "DAO.Fields",
+      "properties": [
+        {
+          "name": "Fields",
+          "default": true,
+          "return_type": "DAO.Fields",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.Connection",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "QueryDefs",
+      "default_member_type": "DAO.QueryDefs",
+      "properties": [
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Connect",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Database",
+          "return_type": "DAO.Database",
+          "parameters": []
+        },
+        {
+          "name": "QueryTimeout",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Transactions",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "RecordsAffected",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "StillExecuting",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Updatable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "QueryDefs",
+          "default": true,
+          "return_type": "DAO.QueryDefs",
+          "parameters": []
+        },
+        {
+          "name": "Recordsets",
+          "return_type": "DAO.Recordsets",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Cancel",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Close",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "CreateQueryDef",
+          "return_type": "DAO.QueryDef",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "SQLText",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Execute",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Query",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenRecordset",
+          "return_type": "DAO.Recordset",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "LockEdit",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Connections",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.Container",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Documents",
+      "default_member_type": "DAO.Documents",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Documents",
+          "default": true,
+          "return_type": "DAO.Documents",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.Containers",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.CursorDriverEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.DAO",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.DAOSuppHelp",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Database",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "TableDefs",
+      "default_member_type": "DAO.TableDefs",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "CollatingOrder",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Connect",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "QueryTimeout",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Transactions",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Updatable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Version",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "RecordsAffected",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "TableDefs",
+          "default": true,
+          "return_type": "DAO.TableDefs",
+          "parameters": []
+        },
+        {
+          "name": "QueryDefs",
+          "return_type": "DAO.QueryDefs",
+          "parameters": []
+        },
+        {
+          "name": "Relations",
+          "return_type": "DAO.Relations",
+          "parameters": []
+        },
+        {
+          "name": "Containers",
+          "return_type": "DAO.Containers",
+          "parameters": []
+        },
+        {
+          "name": "Recordsets",
+          "return_type": "DAO.Recordsets",
+          "parameters": []
+        },
+        {
+          "name": "ReplicaID",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DesignMasterID",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Connection",
+          "return_type": "DAO.Connection",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Close",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Execute",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Query",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateProperty",
+          "return_type": "DAO.Property",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "DDL",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateRelation",
+          "return_type": "DAO.Relation",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Table",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "ForeignTable",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Attributes",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateTableDef",
+          "return_type": "DAO.TableDef",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Attributes",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "SourceTableName",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Connect",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateQueryDef",
+          "return_type": "DAO.QueryDef",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "SQLText",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Synchronize",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "DbPathName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ExchangeType",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MakeReplica",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "PathName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Description",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "NewPassword",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "bstrOld",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bstrNew",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenRecordset",
+          "return_type": "DAO.Recordset",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "LockEdit",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "PopulatePartial",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "DbPathName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Databases",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.DatabaseTypeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.DataTypeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.DBEngine",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Workspaces",
+      "default_member_type": "DAO.Workspaces",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Version",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IniPath",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DefaultUser",
+          "write_only": true
+        },
+        {
+          "name": "DefaultPassword",
+          "write_only": true
+        },
+        {
+          "name": "LoginTimeout",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Workspaces",
+          "default": true,
+          "return_type": "DAO.Workspaces",
+          "parameters": []
+        },
+        {
+          "name": "Errors",
+          "return_type": "DAO.Errors",
+          "parameters": []
+        },
+        {
+          "name": "DefaultType",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Idle",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Action",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CompactDatabase",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "SrcName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "DstName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "DstLocale",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "SrcLocale",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RegisterDatabase",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Dsn",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Driver",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Silent",
+              "type": "Boolean",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Attributes",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenDatabase",
+          "return_type": "DAO.Database",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "ReadOnly",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Connect",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateDatabase",
+          "return_type": "DAO.Database",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Locale",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Option",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "BeginTrans",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "CommitTrans",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Option",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Rollback",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "CreateWorkspace",
+          "return_type": "DAO.Workspace",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "UserName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Password",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "UseType",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenConnection",
+          "return_type": "DAO.Connection",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "ReadOnly",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Connect",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SetOption",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Option",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.DBEngine",
+      "library": "DAO",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Document",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Container",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DateCreated",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "LastUpdated",
+          "return_type": "Variant",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "CreateProperty",
+          "return_type": "DAO.Property",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "DDL",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Documents",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.DriverPromptEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.DynaCollection",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.EditModeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Error",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Description",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Number",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Source",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Description",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.Errors",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.Field",
+      "library": "DAO",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Field",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "CollatingOrder",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Size",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "SourceField",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "SourceTable",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Attributes",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "OrdinalPosition",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "ValidationText",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ValidateOnSet",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "ValidationRule",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DefaultValue",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Required",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "AllowZeroLength",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "DataUpdatable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "ForeignName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "OriginalValue",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "VisibleValue",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "FieldSize",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "AppendChunk",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Val",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetChunk",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Offset",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Bytes",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateProperty",
+          "return_type": "DAO.Property",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "DDL",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Field2",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "CollatingOrder",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Size",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "SourceField",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "SourceTable",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Attributes",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "OrdinalPosition",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "ValidationText",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ValidateOnSet",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "ValidationRule",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DefaultValue",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Required",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "AllowZeroLength",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "DataUpdatable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "ForeignName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "OriginalValue",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "VisibleValue",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "FieldSize",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "ComplexType",
+          "return_type": "DAO.ComplexType",
+          "parameters": []
+        },
+        {
+          "name": "IsComplex",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "AppendOnly",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Expression",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "AppendChunk",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Val",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetChunk",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Offset",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Bytes",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateProperty",
+          "return_type": "DAO.Property",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "DDL",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "LoadFromFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SaveToFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Field3",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "CollatingOrder",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Size",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "SourceField",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "SourceTable",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Attributes",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "OrdinalPosition",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "ValidationText",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ValidateOnSet",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "ValidationRule",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DefaultValue",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Required",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "AllowZeroLength",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "DataUpdatable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "ForeignName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "OriginalValue",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "VisibleValue",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "FieldSize",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "ComplexType",
+          "return_type": "DAO.ComplexType",
+          "parameters": []
+        },
+        {
+          "name": "IsComplex",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "AppendOnly",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Expression",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Precision",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Scale",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "AppendChunk",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Val",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetChunk",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Offset",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Bytes",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateProperty",
+          "return_type": "DAO.Property",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "DDL",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "LoadFromFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SaveToFile",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "FileName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.FieldAttributeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Fields",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Group",
+      "library": "DAO",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Group",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Users",
+      "default_member_type": "DAO.Users",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "PID",
+          "write_only": true
+        },
+        {
+          "name": "Users",
+          "default": true,
+          "return_type": "DAO.Users",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.Groups",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.IdleEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Index",
+      "library": "DAO",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Index",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Foreign",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Unique",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Clustered",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Required",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "IgnoreNulls",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Primary",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "DistinctCount",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Fields",
+          "return_type": "Variant",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "CreateField",
+          "return_type": "DAO.Field",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Size",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateProperty",
+          "return_type": "DAO.Property",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "DDL",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Indexes",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.IndexFields",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Item",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.LanguageConstants",
+      "library": "DAO",
+      "kind": "module",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.LockTypeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Parameter",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Direction",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.ParameterDirectionEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Parameters",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.PermissionEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.PrivDBEngine",
+      "library": "DAO",
+      "kind": "class",
+      "summary": "DAO 3.0 DBEngine (private)",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Properties",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Property",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Inherited",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.QueryDef",
+      "library": "DAO",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.QueryDef",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Parameters",
+      "default_member_type": "DAO.Parameters",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "DateCreated",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "LastUpdated",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ODBCTimeout",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "SQL",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Updatable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Connect",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ReturnsRecords",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "RecordsAffected",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Fields",
+          "return_type": "DAO.Fields",
+          "parameters": []
+        },
+        {
+          "name": "Parameters",
+          "default": true,
+          "return_type": "DAO.Parameters",
+          "parameters": []
+        },
+        {
+          "name": "MaxRecords",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "StillExecuting",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "CacheSize",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Prepare",
+          "return_type": "Variant",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Close",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Execute",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateProperty",
+          "return_type": "DAO.Property",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "DDL",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenRecordset",
+          "return_type": "DAO.Recordset",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "LockEdit",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Cancel",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.QueryDefs",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.QueryDefStateEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.QueryDefTypeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Recordset",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Fields",
+      "default_member_type": "DAO.Fields",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "BOF",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Bookmark",
+          "return_type": "Byte",
+          "parameters": []
+        },
+        {
+          "name": "Bookmarkable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "DateCreated",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "EOF",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Filter",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Index",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "LastModified",
+          "return_type": "Byte",
+          "parameters": []
+        },
+        {
+          "name": "LastUpdated",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "LockEdits",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "NoMatch",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Sort",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Transactions",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "RecordCount",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Updatable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Restartable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "ValidationText",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ValidationRule",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "CacheStart",
+          "return_type": "Byte",
+          "parameters": []
+        },
+        {
+          "name": "CacheSize",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "PercentPosition",
+          "return_type": "Single",
+          "parameters": []
+        },
+        {
+          "name": "AbsolutePosition",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "EditMode",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Fields",
+          "default": true,
+          "return_type": "DAO.Fields",
+          "parameters": []
+        },
+        {
+          "name": "StillExecuting",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "BatchSize",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "BatchCollisionCount",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "BatchCollisions",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Connection",
+          "return_type": "DAO.Connection",
+          "parameters": []
+        },
+        {
+          "name": "RecordStatus",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "UpdateOptions",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "AddNew",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Close",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "OpenRecordset",
+          "return_type": "DAO.Recordset",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Edit",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "FindFirst",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Criteria",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FindLast",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Criteria",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FindNext",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Criteria",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FindPrevious",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Criteria",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFirst",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "MoveNext",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "MovePrevious",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Seek",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Comparison",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Key1",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Key2",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key3",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key4",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key5",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key6",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key7",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key8",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key9",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key10",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key11",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key12",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key13",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Clone",
+          "return_type": "DAO.Recordset",
+          "parameters": []
+        },
+        {
+          "name": "Requery",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "NewQueryDef",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Move",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Rows",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "StartBookmark",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FillCache",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Rows",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "StartBookmark",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyQueryDef",
+          "return_type": "DAO.QueryDef",
+          "parameters": []
+        },
+        {
+          "name": "GetRows",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "NumRows",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Cancel",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "NextRecordset",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "CancelUpdate",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "UpdateType",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Update",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "UpdateType",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveLast",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Options",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Recordset2",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Fields",
+      "default_member_type": "DAO.Fields",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "BOF",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Bookmark",
+          "return_type": "Byte",
+          "parameters": []
+        },
+        {
+          "name": "Bookmarkable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "DateCreated",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "EOF",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Filter",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Index",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "LastModified",
+          "return_type": "Byte",
+          "parameters": []
+        },
+        {
+          "name": "LastUpdated",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "LockEdits",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "NoMatch",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Sort",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Transactions",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "RecordCount",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Updatable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Restartable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "ValidationText",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ValidationRule",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "CacheStart",
+          "return_type": "Byte",
+          "parameters": []
+        },
+        {
+          "name": "CacheSize",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "PercentPosition",
+          "return_type": "Single",
+          "parameters": []
+        },
+        {
+          "name": "AbsolutePosition",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "EditMode",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Fields",
+          "default": true,
+          "return_type": "DAO.Fields",
+          "parameters": []
+        },
+        {
+          "name": "StillExecuting",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "BatchSize",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "BatchCollisionCount",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "BatchCollisions",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Connection",
+          "return_type": "DAO.Connection",
+          "parameters": []
+        },
+        {
+          "name": "RecordStatus",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "UpdateOptions",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "ParentRecordset",
+          "return_type": "DAO.Recordset",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "AddNew",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Close",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "OpenRecordset",
+          "return_type": "DAO.Recordset",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Edit",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "FindFirst",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Criteria",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FindLast",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Criteria",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FindNext",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Criteria",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FindPrevious",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Criteria",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveFirst",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "MoveNext",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "MovePrevious",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Seek",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Comparison",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Key1",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Key2",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key3",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key4",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key5",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key6",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key7",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key8",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key9",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key10",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key11",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key12",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Key13",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Clone",
+          "return_type": "DAO.Recordset",
+          "parameters": []
+        },
+        {
+          "name": "Requery",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "NewQueryDef",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Move",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Rows",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "StartBookmark",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "FillCache",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Rows",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "StartBookmark",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CopyQueryDef",
+          "return_type": "DAO.QueryDef",
+          "parameters": []
+        },
+        {
+          "name": "GetRows",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "NumRows",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Cancel",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "NextRecordset",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "CancelUpdate",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "UpdateType",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Update",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "UpdateType",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Force",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "MoveLast",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Options",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.RecordsetOptionEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Recordsets",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "DAO.RecordsetTypeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.RecordStatusEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Relation",
+      "library": "DAO",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Relation",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Fields",
+      "default_member_type": "DAO.Fields",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Table",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ForeignTable",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Attributes",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Fields",
+          "default": true,
+          "return_type": "DAO.Fields",
+          "parameters": []
+        },
+        {
+          "name": "PartialReplica",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "CreateField",
+          "return_type": "DAO.Field",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Size",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.RelationAttributeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.Relations",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.ReplicaTypeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.SetOptionEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.SynchronizeTypeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.TableDef",
+      "library": "DAO",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.TableDef",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Fields",
+      "default_member_type": "DAO.Fields",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Attributes",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Connect",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DateCreated",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "LastUpdated",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "SourceTableName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Updatable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "ValidationText",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ValidationRule",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "RecordCount",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Fields",
+          "default": true,
+          "return_type": "DAO.Fields",
+          "parameters": []
+        },
+        {
+          "name": "Indexes",
+          "return_type": "DAO.Indexes",
+          "parameters": []
+        },
+        {
+          "name": "ConflictTable",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ReplicaFilter",
+          "return_type": "Variant",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "OpenRecordset",
+          "return_type": "DAO.Recordset",
+          "parameters": [
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "RefreshLink",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "CreateField",
+          "return_type": "DAO.Field",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Size",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateIndex",
+          "return_type": "DAO.Index",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateProperty",
+          "return_type": "DAO.Property",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Type",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "DDL",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.TableDefAttributeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.TableDefs",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.UpdateCriteriaEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.UpdateTypeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.User",
+      "library": "DAO",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "DAO.User",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Groups",
+      "default_member_type": "DAO.Groups",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "PID",
+          "write_only": true
+        },
+        {
+          "name": "Password",
+          "write_only": true
+        },
+        {
+          "name": "Groups",
+          "default": true,
+          "return_type": "DAO.Groups",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "NewPassword",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "bstrOld",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bstrNew",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateGroup",
+          "return_type": "DAO.Group",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "PID",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Users",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Workspace",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Databases",
+      "default_member_type": "DAO.Databases",
+      "properties": [
+        {
+          "name": "Properties",
+          "return_type": "DAO.Properties",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IsolateODBCTrans",
+          "return_type": "Integer",
+          "parameters": []
+        },
+        {
+          "name": "Databases",
+          "default": true,
+          "return_type": "DAO.Databases",
+          "parameters": []
+        },
+        {
+          "name": "LoginTimeout",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "DefaultCursorDriver",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Type",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Connections",
+          "return_type": "DAO.Connections",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "BeginTrans",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "CommitTrans",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Options",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Close",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Rollback",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "OpenDatabase",
+          "return_type": "DAO.Database",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "ReadOnly",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Connect",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CreateDatabase",
+          "return_type": "DAO.Database",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Connect",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Option",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OpenConnection",
+          "return_type": "DAO.Connection",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Options",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "ReadOnly",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "Connect",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.Workspaces",
+      "library": "DAO",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Integer",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "Append",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Object",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DAO.WorkspaceTypeEnum",
+      "library": "DAO",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    }
+  ],
+  "constants": [
+    {
+      "name": "dbAppendOnly",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbAttachedODBC",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "536870912",
+      "enum_group": "TableDefAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbAttachedTable",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1073741824",
+      "enum_group": "TableDefAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbAttachExclusive",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "65536",
+      "enum_group": "TableDefAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbAttachment",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "101",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbAttachSavePWD",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "131072",
+      "enum_group": "TableDefAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbAutoIncrField",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "FieldAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbBigInt",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbBinary",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "9",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbBoolean",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbByte",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbChar",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "18",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbComplexByte",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "102",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbComplexDecimal",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "108",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbComplexDouble",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "106",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbComplexGUID",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "107",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbComplexInteger",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "103",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbComplexLong",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "104",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbComplexSingle",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "105",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbComplexText",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "109",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbConsistent",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbCriteriaAllCols",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "UpdateCriteriaEnum",
+      "summary": null
+    },
+    {
+      "name": "dbCriteriaDeleteInsert",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "UpdateCriteriaEnum",
+      "summary": null
+    },
+    {
+      "name": "dbCriteriaKey",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "UpdateCriteriaEnum",
+      "summary": null
+    },
+    {
+      "name": "dbCriteriaModValues",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "UpdateCriteriaEnum",
+      "summary": null
+    },
+    {
+      "name": "dbCriteriaTimestamp",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "UpdateCriteriaEnum",
+      "summary": null
+    },
+    {
+      "name": "dbCriteriaUpdate",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "UpdateCriteriaEnum",
+      "summary": null
+    },
+    {
+      "name": "dbCurrency",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDate",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDateTimeExtended",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "26",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDecimal",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "20",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDecrypt",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDenyRead",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDenyWrite",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDescending",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "FieldAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDouble",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "7",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDriverComplete",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "DriverPromptEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDriverCompleteRequired",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "DriverPromptEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDriverNoPrompt",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "DriverPromptEnum",
+      "summary": null
+    },
+    {
+      "name": "dbDriverPrompt",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "DriverPromptEnum",
+      "summary": null
+    },
+    {
+      "name": "dbEditAdd",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "EditModeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbEditInProgress",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "EditModeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbEditNone",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "EditModeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbEncrypt",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbExclusiveAsyncDelay",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "60",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbExecDirect",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2048",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbFailOnError",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "128",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbFixedField",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "FieldAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbFloat",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "21",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbFlushTransactionTimeout",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "66",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbForceOSFlush",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "CommitTransOptionsEnum",
+      "summary": null
+    },
+    {
+      "name": "dbForwardOnly",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "256",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbFreeLocks",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "IdleEnum",
+      "summary": null
+    },
+    {
+      "name": "dbGUID",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "15",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbHiddenObject",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "TableDefAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbHyperlinkField",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32768",
+      "enum_group": "FieldAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbImplicitCommitSync",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "59",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbInconsistent",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbInteger",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbLockDelay",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "63",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbLockRetry",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "57",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbLong",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbLongBinary",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "11",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbMaxBufferSize",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbMaxLocksPerFile",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "62",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbMemo",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "12",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbNumeric",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "19",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbOpenDynamic",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "RecordsetTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbOpenDynaset",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "RecordsetTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbOpenForwardOnly",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "RecordsetTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbOpenSnapshot",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "RecordsetTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbOpenTable",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "RecordsetTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbOptimistic",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "LockTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbOptimisticBatch",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "LockTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbOptimisticValue",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "LockTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbPagesLockedToTableLock",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "70",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbPageTimeout",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "6",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbParamInput",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "ParameterDirectionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbParamInputOutput",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "ParameterDirectionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbParamOutput",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "ParameterDirectionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbParamReturnValue",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "ParameterDirectionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbPasswordEncryptionAlgorithm",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "81",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbPasswordEncryptionKeyLength",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "82",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbPasswordEncryptionProvider",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "80",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbPessimistic",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "LockTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQAction",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "240",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQAppend",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "64",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQCompound",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "160",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQCrosstab",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQDDL",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "96",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQDelete",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQMakeTable",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "80",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQPrepare",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "QueryDefStateEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQProcedure",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "224",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQSelect",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQSetOperation",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "128",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQSPTBulk",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "144",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQSQLPassThrough",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "112",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQUnprepare",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "QueryDefStateEnum",
+      "summary": null
+    },
+    {
+      "name": "dbQUpdate",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "48",
+      "enum_group": "QueryDefTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbReadOnly",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRecordDBDeleted",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "RecordStatusEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRecordDeleted",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "RecordStatusEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRecordModified",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "RecordStatusEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRecordNew",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "RecordStatusEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRecordUnmodified",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "RecordStatusEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRecycleLVs",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "65",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRefreshCache",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "IdleEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRelationDeleteCascade",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4096",
+      "enum_group": "RelationAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRelationDontEnforce",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "RelationAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRelationInherited",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "RelationAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRelationLeft",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16777216",
+      "enum_group": "RelationAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRelationRight",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "33554432",
+      "enum_group": "RelationAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRelationUnique",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "RelationAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRelationUpdateCascade",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "256",
+      "enum_group": "RelationAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRepExportChanges",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "SynchronizeTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRepImpExpChanges",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "SynchronizeTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRepImportChanges",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "SynchronizeTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRepMakePartial",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "ReplicaTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRepMakeReadOnly",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "ReplicaTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRepSyncInternet",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "SynchronizeTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbRunAsync",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1024",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecCreate",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecDBAdmin",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecDBCreate",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecDBExclusive",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecDBOpen",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecDelete",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "65536",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecDeleteData",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "128",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecFullAccess",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1048575",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecInsertData",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecNoAccess",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecReadDef",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecReadSec",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "131072",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecReplaceData",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "64",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecRetrieveData",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "20",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecWriteDef",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "65548",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecWriteOwner",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "524288",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSecWriteSec",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "262144",
+      "enum_group": "PermissionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSeeChanges",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "512",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSharedAsyncDelay",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "61",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSingle",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "6",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortArabic",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1025",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortChineseSimplified",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2052",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortChineseTraditional",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1028",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortCyrillic",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1049",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortCzech",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1029",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortDutch",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1043",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortGeneral",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1033",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortGreek",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1032",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortHebrew",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1037",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortHindi",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1081",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortHungarian",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1038",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortIcelandic",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1039",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortJapanese",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1041",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortJapaneseRadicalStrokeCount",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "263185",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortKorean",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1042",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortNeutral",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1024",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortNorwdan",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1030",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortPDXIntl",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1033",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortPDXNor",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1030",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortPDXSwe",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1053",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortPolish",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1045",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortSlovenian",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1060",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortSpanish",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1034",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortSwedFin",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1053",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortThai",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1054",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortTurkish",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1055",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSortUndefined",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-1",
+      "enum_group": "CollatingOrderEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSQLPassThrough",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "64",
+      "enum_group": "RecordsetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSystemField",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8192",
+      "enum_group": "FieldAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbSystemObject",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147483646",
+      "enum_group": "TableDefAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbText",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "10",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbTime",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "22",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbTimeStamp",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "23",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUpdatableField",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "FieldAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUpdateBatch",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "UpdateTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUpdateCurrentRecord",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "UpdateTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUpdateRegular",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "UpdateTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUseClientBatchCursor",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "CursorDriverEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUseDefaultCursor",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-1",
+      "enum_group": "CursorDriverEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUseJet",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WorkspaceTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUseNoCursor",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "CursorDriverEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUseODBCCursor",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "CursorDriverEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUserCommitSync",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "58",
+      "enum_group": "SetOptionEnum",
+      "summary": null
+    },
+    {
+      "name": "dbUseServerCursor",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "CursorDriverEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVarBinary",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "17",
+      "enum_group": "DataTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVariableField",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "FieldAttributeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVersion10",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVersion11",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVersion120",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "128",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVersion140",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "256",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVersion150",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "512",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVersion167",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1024",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVersion20",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVersion30",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "dbVersion40",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "64",
+      "enum_group": "DatabaseTypeEnum",
+      "summary": null
+    },
+    {
+      "name": "KeepLocal",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "DAOSuppHelp",
+      "summary": null
+    },
+    {
+      "name": "LogMessages",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "DAOSuppHelp",
+      "summary": null
+    },
+    {
+      "name": "Replicable",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "DAOSuppHelp",
+      "summary": null
+    },
+    {
+      "name": "ReplicableBool",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "DAOSuppHelp",
+      "summary": null
+    },
+    {
+      "name": "V1xNullBehavior",
+      "library": "DAO",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "DAOSuppHelp",
+      "summary": null
+    }
+  ],
+  "progids": {
+    "DAO.DBEngine.120": "DAO.DBEngine",
+    "DAO.Field.120": "DAO.Field",
+    "DAO.Group.120": "DAO.Group",
+    "DAO.Index.120": "DAO.Index",
+    "DAO.PrivateDBEngine.120": "DAO.PrivDBEngine",
+    "DAO.QueryDef.120": "DAO.QueryDef",
+    "DAO.Relation.120": "DAO.Relation",
+    "DAO.TableDef.120": "DAO.TableDef",
+    "DAO.User.120": "DAO.User"
+  }
+}

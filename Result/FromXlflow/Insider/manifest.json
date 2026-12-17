@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "generator": "xlflow",
+  "generator_version": "0.35.0",
+  "catalog_revision": 4,
+  "generated_at": "2026-10-09T14:21:08.0073374\u002B00:00",
+  "platform": "windows",
+  "arch": "x64",
+  "libraries": [
+    {
+      "name": "Excel",
+      "libid": "{00020813-0000-0000-C000-000000000046}",
+      "major": 1,
+      "minor": 9,
+      "lcid": 0,
+      "source": "registry",
+      "output": "excel.generated.json"
+    },
+    {
+      "name": "Office",
+      "libid": "{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}",
+      "major": 2,
+      "minor": 8,
+      "lcid": 0,
+      "source": "registry",
+      "output": "office.generated.json"
+    },
+    {
+      "name": "MSForms",
+      "libid": "{0D452EE1-E08F-101A-852E-02608C4D0BB4}",
+      "major": 2,
+      "minor": 0,
+      "lcid": 0,
+      "source": "registry",
+      "output": "msforms.generated.json"
+    },
+    {
+      "name": "Scripting",
+      "libid": "{420B2830-E718-11CF-893D-00A0C9054228}",
+      "major": 1,
+      "minor": 0,
+      "lcid": 0,
+      "source": "registry",
+      "output": "scripting.generated.json"
+    },
+    {
+      "name": "ADODB",
+      "libid": "{00000205-0000-0010-8000-00AA006D2EA4}",
+      "major": 2,
+      "minor": 5,
+      "lcid": 0,
+      "source": "registry",
+      "output": "adodb.generated.json"
+    },
+    {
+      "name": "VBIDE",
+      "libid": "{0002E157-0000-0000-C000-000000000046}",
+      "major": 5,
+      "minor": 3,
+      "lcid": 0,
+      "source": "registry",
+      "output": "vbide.generated.json"
+    },
+    {
+      "name": "Outlook",
+      "libid": "{00062FFF-0000-0000-C000-000000000046}",
+      "major": 9,
+      "minor": 6,
+      "lcid": 0,
+      "source": "registry",
+      "output": "outlook.generated.json"
+    },
+    {
+      "name": "DAO",
+      "libid": "{4AC9E1DA-5BAD-4AC7-86E3-24F4CDCECA28}",
+      "major": 12,
+      "minor": 0,
+      "lcid": 0,
+      "source": "registry",
+      "output": "dao.generated.json"
+    },
+    {
+      "name": "MSXML2",
+      "libid": "{F5078F18-C551-11D3-89B9-0000F81FE221}",
+      "major": 6,
+      "minor": 0,
+      "lcid": 0,
+      "source": "registry",
+      "output": "msxml.generated.json"
+    },
+    {
+      "name": "WinHttp",
+      "libid": "{662901FC-6951-4854-9EB2-D9A2570F2B2E}",
+      "major": 5,
+      "minor": 1,
+      "lcid": 0,
+      "source": "registry",
+      "output": "winhttp.generated.json"
+    },
+    {
+      "name": "Word",
+      "libid": "{00020905-0000-0000-C000-000000000046}",
+      "major": 8,
+      "minor": 7,
+      "lcid": 0,
+      "source": "registry",
+      "output": "word.generated.json"
+    },
+    {
+      "name": "PowerPoint",
+      "libid": "{91493440-5A91-11CF-8700-00AA0060263B}",
+      "major": 2,
+      "minor": 12,
+      "lcid": 0,
+      "source": "registry",
+      "output": "powerpoint.generated.json"
+    },
+    {
+      "name": "Access",
+      "libid": "{4AFFC9A0-5F99-101B-AF4E-00AA003F0F07}",
+      "major": 9,
+      "minor": 0,
+      "lcid": 0,
+      "source": "registry",
+      "output": "access.generated.json"
+    },
+    {
+      "name": "IWshRuntimeLibrary",
+      "libid": "{F935DC20-1CF0-11D0-ADB9-00C04FD58A0B}",
+      "major": 1,
+      "minor": 0,
+      "lcid": 0,
+      "source": "registry",
+      "output": "wsh.generated.json"
+    },
+    {
+      "name": "WbemScripting",
+      "libid": "{565783C6-CB41-11D1-8B02-00600806D9B6}",
+      "major": 1,
+      "minor": 2,
+      "lcid": 0,
+      "source": "registry",
+      "output": "wmi.generated.json"
+    },
+    {
+      "name": "VBScript_RegExp_55",
+      "libid": "{3F4DACA7-160D-11D2-A8E9-00104B365C9F}",
+      "major": 5,
+      "minor": 5,
+      "lcid": 0,
+      "source": "registry",
+      "output": "vbscript-regexp.generated.json"
+    }
+  ]
+}

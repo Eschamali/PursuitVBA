@@ -1,0 +1,7123 @@
+{
+  "types": [
+    {
+      "name": "WbemScripting.ISWbemDateTime",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A Datetime",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Year",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "YearSpecified",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Month",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "MonthSpecified",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Day",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "DaySpecified",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Hours",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "HoursSpecified",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Minutes",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "MinutesSpecified",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Seconds",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "SecondsSpecified",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Microseconds",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "MicrosecondsSpecified",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "UTC",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "UTCSpecified",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "IsInterval",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "GetVarDate",
+          "return_type": "Date",
+          "parameters": [
+            {
+              "name": "bIsLocal",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SetVarDate",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "dVarDate",
+              "type": "Date",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bIsLocal",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetFileTime",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "bIsLocal",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SetFileTime",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "strFileTime",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bIsLocal",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemEventSource",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "An Event source",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Security_",
+          "return_type": "WbemScripting.ISWbemSecurity",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "NextEvent",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "iTimeoutMs",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemLastError",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "The last error on the current thread",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Qualifiers_",
+          "return_type": "WbemScripting.ISWbemQualifierSet",
+          "parameters": []
+        },
+        {
+          "name": "Properties_",
+          "return_type": "WbemScripting.ISWbemPropertySet",
+          "parameters": []
+        },
+        {
+          "name": "Methods_",
+          "return_type": "WbemScripting.ISWbemMethodSet",
+          "parameters": []
+        },
+        {
+          "name": "Derivation_",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Path_",
+          "return_type": "WbemScripting.ISWbemObjectPath",
+          "parameters": []
+        },
+        {
+          "name": "Security_",
+          "return_type": "WbemScripting.ISWbemSecurity",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Put_",
+          "return_type": "WbemScripting.ISWbemObjectPath",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "PutAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Instances_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "InstancesAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Subclasses_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SubclassesAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Associators_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AssociatorsAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "References_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReferencesAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethod_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethodAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Clone_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": []
+        },
+        {
+          "name": "GetObjectText_",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SpawnDerivedClass_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SpawnInstance_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CompareTo_",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "objWbemObject",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemLocator",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "Used to obtain Namespace connections",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Security_",
+          "return_type": "WbemScripting.ISWbemSecurity",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "ConnectServer",
+          "return_type": "WbemScripting.ISWbemServices",
+          "parameters": [
+            {
+              "name": "strServer",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strNamespace",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strUser",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strPassword",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strLocale",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strAuthority",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iSecurityFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemMethod",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A Method",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Origin",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "InParameters",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": []
+        },
+        {
+          "name": "OutParameters",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": []
+        },
+        {
+          "name": "Qualifiers_",
+          "return_type": "WbemScripting.ISWbemQualifierSet",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemMethodSet",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A collection of Methods",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "WbemScripting.ISWbemMethod",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "WbemScripting.ISWbemMethod",
+          "parameters": [
+            {
+              "name": "strName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ],
+          "default": true
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemNamedValue",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A named value",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemNamedValueSet",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A collection of named values",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "WbemScripting.ISWbemNamedValue",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "WbemScripting.ISWbemNamedValue",
+          "parameters": [
+            {
+              "name": "strName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Add",
+          "return_type": "WbemScripting.ISWbemNamedValue",
+          "parameters": [
+            {
+              "name": "strName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "varValue",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "strName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Clone",
+          "return_type": "WbemScripting.ISWbemNamedValueSet",
+          "parameters": []
+        },
+        {
+          "name": "DeleteAll",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemObject",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A Class or Instance",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Qualifiers_",
+          "return_type": "WbemScripting.ISWbemQualifierSet",
+          "parameters": []
+        },
+        {
+          "name": "Properties_",
+          "return_type": "WbemScripting.ISWbemPropertySet",
+          "parameters": []
+        },
+        {
+          "name": "Methods_",
+          "return_type": "WbemScripting.ISWbemMethodSet",
+          "parameters": []
+        },
+        {
+          "name": "Derivation_",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Path_",
+          "return_type": "WbemScripting.ISWbemObjectPath",
+          "parameters": []
+        },
+        {
+          "name": "Security_",
+          "return_type": "WbemScripting.ISWbemSecurity",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Put_",
+          "return_type": "WbemScripting.ISWbemObjectPath",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "PutAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Instances_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "InstancesAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Subclasses_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SubclassesAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Associators_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AssociatorsAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "References_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReferencesAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethod_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethodAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Clone_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": []
+        },
+        {
+          "name": "GetObjectText_",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SpawnDerivedClass_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SpawnInstance_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CompareTo_",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "objWbemObject",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemObjectEx",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A Class or Instance",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Qualifiers_",
+          "return_type": "WbemScripting.ISWbemQualifierSet",
+          "parameters": []
+        },
+        {
+          "name": "Properties_",
+          "return_type": "WbemScripting.ISWbemPropertySet",
+          "parameters": []
+        },
+        {
+          "name": "Methods_",
+          "return_type": "WbemScripting.ISWbemMethodSet",
+          "parameters": []
+        },
+        {
+          "name": "Derivation_",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Path_",
+          "return_type": "WbemScripting.ISWbemObjectPath",
+          "parameters": []
+        },
+        {
+          "name": "Security_",
+          "return_type": "WbemScripting.ISWbemSecurity",
+          "parameters": []
+        },
+        {
+          "name": "SystemProperties_",
+          "return_type": "WbemScripting.ISWbemPropertySet",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Put_",
+          "return_type": "WbemScripting.ISWbemObjectPath",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "PutAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Instances_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "InstancesAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Subclasses_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SubclassesAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Associators_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AssociatorsAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "References_",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReferencesAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethod_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethodAsync_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Clone_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": []
+        },
+        {
+          "name": "GetObjectText_",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SpawnDerivedClass_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SpawnInstance_",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "CompareTo_",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "objWbemObject",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Refresh_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetText_",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "iObjectTextFormat",
+              "type": "WbemScripting.WbemObjectTextFormatEnum",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SetFromText_",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "bsText",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iObjectTextFormat",
+              "type": "WbemScripting.WbemObjectTextFormatEnum",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemObjectPath",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "An Object path",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Path",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Path",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "RelPath",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Server",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Namespace",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ParentNamespace",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DisplayName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Class",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IsClass",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "IsSingleton",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Keys",
+          "return_type": "WbemScripting.ISWbemNamedValueSet",
+          "parameters": []
+        },
+        {
+          "name": "Security_",
+          "return_type": "WbemScripting.ISWbemSecurity",
+          "parameters": []
+        },
+        {
+          "name": "Locale",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Authority",
+          "return_type": "String",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "SetAsClass",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "SetAsSingleton",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemObjectSet",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A collection of Classes or Instances",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "WbemScripting.ISWbemObject",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Security_",
+          "return_type": "WbemScripting.ISWbemSecurity",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "ItemIndex",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "lIndex",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemPrivilege",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A Privilege Override",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "IsEnabled",
+      "default_member_type": "Boolean",
+      "properties": [
+        {
+          "name": "IsEnabled",
+          "default": true,
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "DisplayName",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Identifier",
+          "return_type": "WbemScripting.WbemPrivilegeEnum",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemPrivilegeSet",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A collection of Privilege Overrides",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "WbemScripting.ISWbemPrivilege",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "WbemScripting.ISWbemPrivilege",
+          "parameters": [
+            {
+              "name": "iPrivilege",
+              "type": "WbemScripting.WbemPrivilegeEnum",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Add",
+          "return_type": "WbemScripting.ISWbemPrivilege",
+          "parameters": [
+            {
+              "name": "iPrivilege",
+              "type": "WbemScripting.WbemPrivilegeEnum",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bIsEnabled",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iPrivilege",
+              "type": "WbemScripting.WbemPrivilegeEnum",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteAll",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "AddAsString",
+          "return_type": "WbemScripting.ISWbemPrivilege",
+          "parameters": [
+            {
+              "name": "strPrivilege",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bIsEnabled",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemProperty",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A Property",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IsLocal",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Origin",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "CIMType",
+          "return_type": "WbemScripting.WbemCimtypeEnum",
+          "parameters": []
+        },
+        {
+          "name": "Qualifiers_",
+          "return_type": "WbemScripting.ISWbemQualifierSet",
+          "parameters": []
+        },
+        {
+          "name": "IsArray",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemPropertySet",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A collection of Properties",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "WbemScripting.ISWbemProperty",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "WbemScripting.ISWbemProperty",
+          "parameters": [
+            {
+              "name": "strName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Add",
+          "return_type": "WbemScripting.ISWbemProperty",
+          "parameters": [
+            {
+              "name": "strName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iCimType",
+              "type": "WbemScripting.WbemCimtypeEnum",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bIsArray",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "strName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemQualifier",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A Qualifier",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Name",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IsLocal",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "PropagatesToSubclass",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "PropagatesToInstance",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "IsOverridable",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "IsAmended",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemQualifierSet",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A collection of Qualifiers",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "WbemScripting.ISWbemQualifier",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "WbemScripting.ISWbemQualifier",
+          "parameters": [
+            {
+              "name": "Name",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Add",
+          "return_type": "WbemScripting.ISWbemQualifier",
+          "parameters": [
+            {
+              "name": "strName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "varVal",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bPropagatesToSubclass",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bPropagatesToInstance",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bIsOverridable",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "strName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemRefreshableItem",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A single item in a Refresher",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Index",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Refresher",
+          "return_type": "WbemScripting.ISWbemRefresher",
+          "parameters": []
+        },
+        {
+          "name": "IsSet",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Object",
+          "return_type": "WbemScripting.ISWbemObjectEx",
+          "parameters": []
+        },
+        {
+          "name": "ObjectSet",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemRefresher",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A Collection of Refreshable Objects",
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "WbemScripting.ISWbemRefreshableItem",
+      "properties": [
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "AutoReconnect",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Item",
+          "return_type": "WbemScripting.ISWbemRefreshableItem",
+          "parameters": [
+            {
+              "name": "iIndex",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ],
+          "default": true
+        },
+        {
+          "name": "Add",
+          "return_type": "WbemScripting.ISWbemRefreshableItem",
+          "parameters": [
+            {
+              "name": "objWbemServices",
+              "type": "WbemScripting.ISWbemServicesEx",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bsInstancePath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AddEnum",
+          "return_type": "WbemScripting.ISWbemRefreshableItem",
+          "parameters": [
+            {
+              "name": "objWbemServices",
+              "type": "WbemScripting.ISWbemServicesEx",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "bsClassName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Remove",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iIndex",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Refresh",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteAll",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemSecurity",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A Security Configurator",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "ImpersonationLevel",
+          "return_type": "WbemScripting.WbemImpersonationLevelEnum",
+          "parameters": []
+        },
+        {
+          "name": "AuthenticationLevel",
+          "return_type": "WbemScripting.WbemAuthenticationLevelEnum",
+          "parameters": []
+        },
+        {
+          "name": "Privileges",
+          "return_type": "WbemScripting.ISWbemPrivilegeSet",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemServices",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A connection to a Namespace",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Security_",
+          "return_type": "WbemScripting.ISWbemSecurity",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Get",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "InstancesOf",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strClass",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "InstancesOfAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strClass",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SubclassesOf",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strSuperclass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SubclassesOfAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strSuperclass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecQuery",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strQuery",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQueryLanguage",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecQueryAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQuery",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQueryLanguage",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "lFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AssociatorsOf",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AssociatorsOfAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReferencesTo",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReferencesToAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecNotificationQuery",
+          "return_type": "WbemScripting.ISWbemEventSource",
+          "parameters": [
+            {
+              "name": "strQuery",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQueryLanguage",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecNotificationQueryAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQuery",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQueryLanguage",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethod",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethodAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemServicesEx",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A connection to a Namespace",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Security_",
+          "return_type": "WbemScripting.ISWbemSecurity",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Get",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "DeleteAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "InstancesOf",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strClass",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "InstancesOfAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strClass",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SubclassesOf",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strSuperclass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SubclassesOfAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strSuperclass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecQuery",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strQuery",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQueryLanguage",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecQueryAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQuery",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQueryLanguage",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "lFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AssociatorsOf",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "AssociatorsOfAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strAssocClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strResultRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredAssocQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReferencesTo",
+          "return_type": "WbemScripting.ISWbemObjectSet",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ReferencesToAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strResultClass",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRole",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bClassesOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "bSchemaOnly",
+              "type": "Boolean",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "strRequiredQualifier",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecNotificationQuery",
+          "return_type": "WbemScripting.ISWbemEventSource",
+          "parameters": [
+            {
+              "name": "strQuery",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQueryLanguage",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecNotificationQueryAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQuery",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strQueryLanguage",
+              "type": "String",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethod",
+          "return_type": "WbemScripting.ISWbemObject",
+          "parameters": [
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "ExecMethodAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "Object",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strObjectPath",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strMethodName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemInParameters",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Put",
+          "return_type": "WbemScripting.ISWbemObjectPath",
+          "parameters": [
+            {
+              "name": "objWbemObject",
+              "type": "WbemScripting.ISWbemObjectEx",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "PutAsync",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemSink",
+              "type": "WbemScripting.ISWbemSink",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemObject",
+              "type": "WbemScripting.ISWbemObjectEx",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iFlags",
+              "type": "Long",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemNamedValueSet",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "Object",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemSink",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "Asynchronous operation control",
+      "confidence": "generated",
+      "source": "typelib",
+      "methods": [
+        {
+          "name": "Cancel",
+          "return_type": "",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.ISWbemSinkEvents",
+      "library": "WbemScripting",
+      "kind": "interface",
+      "summary": "A sink for events arising from asynchronous operations",
+      "confidence": "generated",
+      "source": "typelib",
+      "methods": [
+        {
+          "name": "OnObjectReady",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemObject",
+              "type": "WbemScripting.ISWbemObject",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "WbemScripting.ISWbemNamedValueSet",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OnCompleted",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iHResult",
+              "type": "WbemScripting.WbemErrorEnum",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemErrorObject",
+              "type": "WbemScripting.ISWbemObject",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "WbemScripting.ISWbemNamedValueSet",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OnProgress",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "iUpperBound",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "iCurrent",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "strMessage",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "WbemScripting.ISWbemNamedValueSet",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OnObjectPut",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "objWbemObjectPath",
+              "type": "WbemScripting.ISWbemObjectPath",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "objWbemAsyncContext",
+              "type": "WbemScripting.ISWbemNamedValueSet",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WbemScripting.SWbemDateTime",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "Date \u0026 Time",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemEventSource",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "An Event source",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemLastError",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "The last error on the current thread",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemLocator",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "Used to obtain Namespace connections",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemMethod",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A Method",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemMethodSet",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A collection of Methods",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemNamedValue",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A named value",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemNamedValueSet",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A collection of Named Values",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemObject",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A Class or Instance",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemObjectEx",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A Class or Instance",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemObjectPath",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "Object Path",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemObjectSet",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A collection of Classes or Instances",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemPrivilege",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A Privilege Override",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemPrivilegeSet",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A collection of Privilege Overrides",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemProperty",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A Property",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemPropertySet",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A collection of Properties",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemQualifier",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A Qualifier",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemQualifierSet",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A collection of Qualifiers",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemRefreshableItem",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A single item from a Refresher",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemRefresher",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "Refresher",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemSecurity",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A Security Configurator",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemServices",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A connection to a Namespace",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemServicesEx",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A connection to a Namespace",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.SWbemSink",
+      "library": "WbemScripting",
+      "kind": "class",
+      "summary": "A sink for events arising from asynchronous operations",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemAuthenticationLevelEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines the security authentication level",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemChangeFlagEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines semantics of putting a Class or Instance",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemCimtypeEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines the valid CIM Types of a Property value",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemComparisonFlagEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines settings for object comparison",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemConnectOptionsEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Used to define connection behavior",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemErrorEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines the errors that may be returned by the WBEM Scripting library",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemFlagEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines behavior of various interface calls",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemImpersonationLevelEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines the security impersonation level",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemObjectTextFormatEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines object text formats",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemPrivilegeEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines a privilege",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemQueryFlagEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines depth of enumeration or query",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemTextFlagEnum",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines content of generated object text",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WbemScripting.WbemTimeout",
+      "library": "WbemScripting",
+      "kind": "enum",
+      "summary": "Defines timeout constants",
+      "confidence": "generated",
+      "source": "typelib"
+    }
+  ],
+  "constants": [
+    {
+      "name": "wbemAuthenticationLevelCall",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "WbemAuthenticationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemAuthenticationLevelConnect",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WbemAuthenticationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemAuthenticationLevelDefault",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemAuthenticationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemAuthenticationLevelNone",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemAuthenticationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemAuthenticationLevelPkt",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "WbemAuthenticationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemAuthenticationLevelPktIntegrity",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "WbemAuthenticationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemAuthenticationLevelPktPrivacy",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "6",
+      "enum_group": "WbemAuthenticationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemChangeFlagAdvisory",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "65536",
+      "enum_group": "WbemChangeFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemChangeFlagCreateOnly",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WbemChangeFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemChangeFlagCreateOrUpdate",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemChangeFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemChangeFlagStrongValidation",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "128",
+      "enum_group": "WbemChangeFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemChangeFlagUpdateCompatible",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemChangeFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemChangeFlagUpdateForceMode",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "64",
+      "enum_group": "WbemChangeFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemChangeFlagUpdateOnly",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemChangeFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemChangeFlagUpdateSafeMode",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "WbemChangeFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeBoolean",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "11",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeChar16",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "103",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeDatetime",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "101",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeObject",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "13",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeReal32",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeReal64",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeReference",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "102",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeSint16",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeSint32",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeSint64",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "20",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeSint8",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeString",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeUint16",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "18",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeUint32",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "19",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeUint64",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "21",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemCimtypeUint8",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "17",
+      "enum_group": "WbemCimtypeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemComparisonFlagIgnoreCase",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "WbemComparisonFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemComparisonFlagIgnoreClass",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "WbemComparisonFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemComparisonFlagIgnoreDefaultValues",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "WbemComparisonFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemComparisonFlagIgnoreFlavor",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "WbemComparisonFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemComparisonFlagIgnoreObjectSource",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WbemComparisonFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemComparisonFlagIgnoreQualifiers",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemComparisonFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemComparisonFlagIncludeAll",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemComparisonFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemConnectFlagUseMaxWait",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "128",
+      "enum_group": "WbemConnectOptionsEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrAccessDenied",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217405",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrAggregatingByObject",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217315",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrAlreadyExists",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217383",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrAmbiguousOperation",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217301",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrAmendedObject",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217306",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrBackupRestoreWinmgmtRunning",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217312",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrBufferTooSmall",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217348",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrCallCancelled",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217358",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrCannotBeAbstract",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217307",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrCannotBeKey",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217377",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrCannotBeSingleton",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217364",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrCannotChangeIndexInheritance",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217328",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrCannotChangeKeyInheritance",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217335",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrCircularReference",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217337",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrClassHasChildren",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217371",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrClassHasInstances",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217370",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrClassNameTooWide",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217292",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrClientTooSlow",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217305",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrConnectionFailed",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217295",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrCriticalError",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217398",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrDatabaseVerMismatch",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217288",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrEncryptedConnectionRequired",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217273",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrFailed",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217407",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrFatalTransportError",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217274",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrForcedRollback",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217298",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrHandleOutOfDate",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217296",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrIllegalNull",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217368",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrIllegalOperation",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217378",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrIncompleteClass",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217376",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInitializationFailure",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217388",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidAssociation",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217302",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidCimType",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217363",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidClass",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217392",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidContext",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217401",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidDuplicateParameter",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217341",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidFlavor",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217338",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidHandleRequest",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217294",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidLocale",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217280",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidMethod",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217362",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidMethodParameters",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217361",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidNamespace",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217394",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidObject",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217393",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidObjectPath",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217350",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidOperation",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217386",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidOperator",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217309",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidParameter",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217400",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidParameterId",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217353",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidProperty",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217359",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidPropertyType",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217366",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidProviderRegistration",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217390",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidQualifier",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217342",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidQualifierType",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217367",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidQuery",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217385",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidQueryType",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217384",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidStream",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217397",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidSuperclass",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217395",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrInvalidSyntax",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217375",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrLocalCredentials",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217308",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrMarshalInvalidSignature",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217343",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrMarshalVersionMismatch",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217344",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrMethodDisabled",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217322",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrMethodNameTooWide",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217291",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrMethodNotImplemented",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217323",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrMissingAggregationList",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217317",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrMissingGroupWithin",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217318",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrMissingParameter",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217354",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrNonConsecutiveParameterIds",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217352",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrNondecoratedObject",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217374",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrNoSchema",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217277",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrNotAvailable",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217399",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrNotEventClass",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217319",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrNotFound",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217406",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrNotSupported",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217396",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrNullSecurityDescriptor",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217304",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrOutOfDiskSpace",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217349",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrOutOfMemory",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217402",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrOverrideNotAllowed",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217382",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrParameterIdOnRetval",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217351",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrPrivilegeNotHeld",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217310",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrPropagatedMethod",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217356",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrPropagatedProperty",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217380",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrPropagatedQualifier",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217381",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrPropertyNameTooWide",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217293",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrPropertyNotAnObject",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217316",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrProviderAlreadyRegistered",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217276",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrProviderFailure",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217404",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrProviderLoadFailure",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217389",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrProviderNotCapable",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217372",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrProviderNotFound",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217391",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrProviderNotRegistered",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217275",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrProviderSuspended",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217279",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrQualifierNameTooWide",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217290",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrQueryNotImplemented",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217369",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrQueueOverflow",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217311",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrQuotaViolation",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217300",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrReadOnly",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217373",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrRefresherBusy",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217321",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrRegistrationTooBroad",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147213311",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrRegistrationTooPrecise",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147213310",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrRerunCommand",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217289",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrResetToDefault",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147209214",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrServerTooBusy",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217339",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrShuttingDown",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217357",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrSynchronizationRequired",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217278",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrSystemProperty",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217360",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrTimedout",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147209215",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrTimeout",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217303",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrTooManyProperties",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217327",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrTooMuchData",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217340",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrTransactionConflict",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217299",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrTransportFailure",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217387",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrTypeMismatch",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217403",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUnexpected",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217379",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUninterpretableProviderQuery",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217313",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUnknownObjectType",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217346",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUnknownPacketType",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217345",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUnparsableQuery",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217320",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUnsupportedClassUpdate",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217336",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUnsupportedLocale",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217297",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUnsupportedParameter",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217355",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUnsupportedPutExtension",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217347",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUpdateOverrideNotAllowed",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217325",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUpdatePropagatedMethod",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217324",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrUpdateTypeMismatch",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217326",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrValueOutOfRange",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217365",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrVetoDelete",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217286",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemErrVetoPut",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-2147217287",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagBidirectional",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagDirectRead",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "512",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagDontSendStatus",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagEnsureLocatable",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "256",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagForwardOnly",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagGetDefault",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagNoErrorObject",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "64",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagReturnErrorObject",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagReturnImmediately",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagReturnWhenComplete",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagSendOnlySelected",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagSendStatus",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "128",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagSpawnInstance",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagUseAmendedQualifiers",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "131072",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemFlagUseCurrentTime",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemImpersonationLevelAnonymous",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemImpersonationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemImpersonationLevelDelegate",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "WbemImpersonationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemImpersonationLevelIdentify",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WbemImpersonationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemImpersonationLevelImpersonate",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "WbemImpersonationLevelEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemNoErr",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemErrorEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemObjectTextFormatCIMDTD20",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemObjectTextFormatEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemObjectTextFormatWMIDTD20",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WbemObjectTextFormatEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeAudit",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "20",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeBackup",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeChangeNotify",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "22",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeCreatePagefile",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "14",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeCreatePermanent",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "15",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeCreateToken",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeDebug",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "19",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeEnableDelegation",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "26",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeIncreaseBasePriority",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "13",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeIncreaseQuota",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeLoadDriver",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "9",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeLockMemory",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeMachineAccount",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeManageVolume",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "27",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegePrimaryToken",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeProfileSingleProcess",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "12",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeRemoteShutdown",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "23",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeRestore",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "17",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeSecurity",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "7",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeShutdown",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "18",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeSyncAgent",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "25",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeSystemEnvironment",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "21",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeSystemProfile",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "10",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeSystemtime",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "11",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeTakeOwnership",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeTcb",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "6",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemPrivilegeUndock",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "24",
+      "enum_group": "WbemPrivilegeEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemQueryFlagDeep",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WbemQueryFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemQueryFlagPrototype",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WbemQueryFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemQueryFlagShallow",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemQueryFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemTextFlagNoFlavors",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WbemTextFlagEnum",
+      "summary": null
+    },
+    {
+      "name": "wbemTimeoutInfinite",
+      "library": "WbemScripting",
+      "kind": "constant",
+      "type": "Long",
+      "value": "-1",
+      "enum_group": "WbemTimeout",
+      "summary": null
+    }
+  ],
+  "progids": {
+    "WbemScripting.SWbemDateTime": "WbemScripting.SWbemDateTime",
+    "WbemScripting.SWbemDateTime.1": "WbemScripting.SWbemDateTime",
+    "WbemScripting.SWbemLastError": "WbemScripting.SWbemLastError",
+    "WbemScripting.SWbemLastError.1": "WbemScripting.SWbemLastError",
+    "WbemScripting.SWbemLocator": "WbemScripting.SWbemLocator",
+    "WbemScripting.SWbemLocator.1": "WbemScripting.SWbemLocator",
+    "WbemScripting.SWbemNamedValueSet": "WbemScripting.SWbemNamedValueSet",
+    "WbemScripting.SWbemNamedValueSet.1": "WbemScripting.SWbemNamedValueSet",
+    "WbemScripting.SWbemObjectPath": "WbemScripting.SWbemObjectPath",
+    "WbemScripting.SWbemObjectPath.1": "WbemScripting.SWbemObjectPath",
+    "WbemScripting.SWbemRefresher": "WbemScripting.SWbemRefresher",
+    "WbemScripting.SWbemRefresher.1": "WbemScripting.SWbemRefresher",
+    "WbemScripting.SWbemSink": "WbemScripting.SWbemSink",
+    "WbemScripting.SWbemSink.1": "WbemScripting.SWbemSink"
+  }
+}

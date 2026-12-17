@@ -1,0 +1,673 @@
+{
+  "types": [
+    {
+      "name": "WinHttp.HTTPREQUEST_PROXY_SETTING",
+      "library": "WinHttp",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WinHttp.HTTPREQUEST_SETCREDENTIALS_FLAGS",
+      "library": "WinHttp",
+      "kind": "alias",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WinHttp.IWinHttpRequest",
+      "library": "WinHttp",
+      "kind": "interface",
+      "summary": "IWinHttpRequest Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Status",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "StatusText",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ResponseText",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "ResponseBody",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "ResponseStream",
+          "return_type": "Variant",
+          "parameters": []
+        },
+        {
+          "name": "Option",
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "Option",
+              "type": "WinHttp.WinHttpRequestOption",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ],
+      "methods": [
+        {
+          "name": "SetProxy",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "ProxySetting",
+              "type": "WinHttp.HTTPREQUEST_PROXY_SETTING",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ProxyServer",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            },
+            {
+              "name": "BypassList",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SetCredentials",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "UserName",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Password",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Flags",
+              "type": "WinHttp.HTTPREQUEST_SETCREDENTIALS_FLAGS",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Open",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Method",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Url",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Async",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SetRequestHeader",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Header",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "Value",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetResponseHeader",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "Header",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "GetAllResponseHeaders",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "Send",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Body",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "WaitForResponse",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "Timeout",
+              "type": "Variant",
+              "optional": true,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Abort",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "SetTimeouts",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "ResolveTimeout",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ConnectTimeout",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "SendTimeout",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ReceiveTimeout",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SetClientCertificate",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "ClientCertificate",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "SetAutoLogonPolicy",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "AutoLogonPolicy",
+              "type": "WinHttp.WinHttpRequestAutoLogonPolicy",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WinHttp.IWinHttpRequestEvents",
+      "library": "WinHttp",
+      "kind": "interface",
+      "summary": "IWinHttpRequestEvents Interface",
+      "confidence": "generated",
+      "source": "typelib",
+      "methods": [
+        {
+          "name": "OnResponseStart",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Status",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ContentType",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OnResponseDataAvailable",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "Data",
+              "type": "Byte",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "OnResponseFinished",
+          "return_type": "",
+          "parameters": []
+        },
+        {
+          "name": "OnError",
+          "return_type": "",
+          "parameters": [
+            {
+              "name": "ErrorNumber",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "ErrorDescription",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "WinHttp.WinHttpRequest",
+      "library": "WinHttp",
+      "kind": "class",
+      "summary": "WinHttpRequest component",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WinHttp.WinHttpRequestAutoLogonPolicy",
+      "library": "WinHttp",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WinHttp.WinHttpRequestOption",
+      "library": "WinHttp",
+      "kind": "enum",
+      "summary": "WinHttpRequest Options",
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WinHttp.WinHttpRequestSecureProtocols",
+      "library": "WinHttp",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "WinHttp.WinHttpRequestSslErrorFlags",
+      "library": "WinHttp",
+      "kind": "enum",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    }
+  ],
+  "constants": [
+    {
+      "name": "AutoLogonPolicy_Always",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WinHttpRequestAutoLogonPolicy",
+      "summary": null
+    },
+    {
+      "name": "AutoLogonPolicy_Never",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WinHttpRequestAutoLogonPolicy",
+      "summary": null
+    },
+    {
+      "name": "AutoLogonPolicy_OnlyIfBypassProxy",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WinHttpRequestAutoLogonPolicy",
+      "summary": null
+    },
+    {
+      "name": "SecureProtocol_ALL",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "168",
+      "enum_group": "WinHttpRequestSecureProtocols",
+      "summary": null
+    },
+    {
+      "name": "SecureProtocol_SSL2",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "WinHttpRequestSecureProtocols",
+      "summary": null
+    },
+    {
+      "name": "SecureProtocol_SSL3",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "32",
+      "enum_group": "WinHttpRequestSecureProtocols",
+      "summary": null
+    },
+    {
+      "name": "SecureProtocol_TLS1",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "128",
+      "enum_group": "WinHttpRequestSecureProtocols",
+      "summary": null
+    },
+    {
+      "name": "SecureProtocol_TLS1_1",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "512",
+      "enum_group": "WinHttpRequestSecureProtocols",
+      "summary": null
+    },
+    {
+      "name": "SecureProtocol_TLS1_2",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2048",
+      "enum_group": "WinHttpRequestSecureProtocols",
+      "summary": null
+    },
+    {
+      "name": "SslErrorFlag_CertCNInvalid",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4096",
+      "enum_group": "WinHttpRequestSslErrorFlags",
+      "summary": null
+    },
+    {
+      "name": "SslErrorFlag_CertDateInvalid",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8192",
+      "enum_group": "WinHttpRequestSslErrorFlags",
+      "summary": null
+    },
+    {
+      "name": "SslErrorFlag_CertWrongUsage",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "512",
+      "enum_group": "WinHttpRequestSslErrorFlags",
+      "summary": null
+    },
+    {
+      "name": "SslErrorFlag_Ignore_All",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "13056",
+      "enum_group": "WinHttpRequestSslErrorFlags",
+      "summary": null
+    },
+    {
+      "name": "SslErrorFlag_UnknownCA",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "256",
+      "enum_group": "WinHttpRequestSslErrorFlags",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_EnableCertificateRevocationCheck",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "18",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_EnableHttp1_1",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "17",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_EnableHttpsToHttpRedirects",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "12",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_EnablePassportAuthentication",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "13",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_EnableRedirects",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "6",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_EnableTracing",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "10",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_EscapePercentInURL",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "3",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_MaxAutomaticRedirects",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "14",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_MaxResponseDrainSize",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "16",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_MaxResponseHeaderSize",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "15",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_RejectUserpwd",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "19",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_RevertImpersonationOverSsl",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "11",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_SecureProtocols",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "9",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_SelectCertificate",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "5",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_SslErrorIgnoreFlags",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "4",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_URL",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "1",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_URLCodePage",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "2",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_UrlEscapeDisable",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "7",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_UrlEscapeDisableQuery",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "8",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    },
+    {
+      "name": "WinHttpRequestOption_UserAgentString",
+      "library": "WinHttp",
+      "kind": "constant",
+      "type": "Long",
+      "value": "0",
+      "enum_group": "WinHttpRequestOption",
+      "summary": null
+    }
+  ],
+  "progids": {
+    "WinHttp.WinHttpRequest.5.1": "WinHttp.WinHttpRequest"
+  }
+}

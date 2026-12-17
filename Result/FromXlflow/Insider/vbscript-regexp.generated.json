@@ -1,0 +1,346 @@
+{
+  "types": [
+    {
+      "name": "VBScript_RegExp_55.IMatch",
+      "library": "VBScript_RegExp_55",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "FirstIndex",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Length",
+          "return_type": "Long",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBScript_RegExp_55.IMatch2",
+      "library": "VBScript_RegExp_55",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Value",
+      "default_member_type": "String",
+      "properties": [
+        {
+          "name": "Value",
+          "default": true,
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "FirstIndex",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "Length",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "SubMatches",
+          "return_type": "Object",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBScript_RegExp_55.IMatchCollection",
+      "library": "VBScript_RegExp_55",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Item",
+          "return_type": "Object",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "_NewEnum",
+          "return_type": "Object",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBScript_RegExp_55.IMatchCollection2",
+      "library": "VBScript_RegExp_55",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "Object",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "Object",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "_NewEnum",
+          "return_type": "Object",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBScript_RegExp_55.IRegExp",
+      "library": "VBScript_RegExp_55",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Pattern",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IgnoreCase",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Global",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Execute",
+          "return_type": "Object",
+          "parameters": [
+            {
+              "name": "sourceString",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Test",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "sourceString",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Replace",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "sourceString",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "replaceString",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBScript_RegExp_55.IRegExp2",
+      "library": "VBScript_RegExp_55",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "properties": [
+        {
+          "name": "Pattern",
+          "return_type": "String",
+          "parameters": []
+        },
+        {
+          "name": "IgnoreCase",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Global",
+          "return_type": "Boolean",
+          "parameters": []
+        },
+        {
+          "name": "Multiline",
+          "return_type": "Boolean",
+          "parameters": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "Execute",
+          "return_type": "Object",
+          "parameters": [
+            {
+              "name": "sourceString",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Test",
+          "return_type": "Boolean",
+          "parameters": [
+            {
+              "name": "sourceString",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Replace",
+          "return_type": "String",
+          "parameters": [
+            {
+              "name": "sourceString",
+              "type": "String",
+              "optional": false,
+              "param_array": null
+            },
+            {
+              "name": "replaceVar",
+              "type": "Variant",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBScript_RegExp_55.ISubMatches",
+      "library": "VBScript_RegExp_55",
+      "kind": "interface",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib",
+      "default_member": "Item",
+      "default_member_type": "Variant",
+      "properties": [
+        {
+          "name": "Item",
+          "default": true,
+          "return_type": "Variant",
+          "parameters": [
+            {
+              "name": "index",
+              "type": "Long",
+              "optional": false,
+              "param_array": null
+            }
+          ]
+        },
+        {
+          "name": "Count",
+          "return_type": "Long",
+          "parameters": []
+        },
+        {
+          "name": "_NewEnum",
+          "return_type": "Object",
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "name": "VBScript_RegExp_55.Match",
+      "library": "VBScript_RegExp_55",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBScript_RegExp_55.MatchCollection",
+      "library": "VBScript_RegExp_55",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBScript_RegExp_55.RegExp",
+      "library": "VBScript_RegExp_55",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    },
+    {
+      "name": "VBScript_RegExp_55.SubMatches",
+      "library": "VBScript_RegExp_55",
+      "kind": "class",
+      "summary": null,
+      "confidence": "generated",
+      "source": "typelib"
+    }
+  ],
+  "constants": [],
+  "progids": {
+    "VBScript.RegExp": "VBScript_RegExp_55.RegExp"
+  }
+}
